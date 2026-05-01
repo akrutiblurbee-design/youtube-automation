@@ -1,0 +1,124 @@
+Video ID: y8kneKeNyCI
+Title: Belly Button Song Dance! Learn about the Body! CoComelon #Shorts
+Source JSON: outputs/pipeline_output_20260423_142753.json
+Generated At: 2026-04-23T15:44:41.390559
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style: Bright, playful 3D preschool animation.
+
+Master Rules (Read First):
+1) Keep the same beach in all scenes (daytime, blue sky, pastel sand).
+2) Keep Liya as main character in center whenever possible.
+3) Use slow, clean kid-friendly motion. No fast camera moves.
+4) Keep faces happy and playful only.
+5) Frame is always clean: no text and no UI.
+6) 9:16 vertical video.
+
+Hard Ban (Every Frame):
+- No text.
+- No subtitles.
+- No captions.
+- No logos.
+- No watermark.
+- No icons.
+- No stickers.
+- No app UI.
+- No random letters/symbols/gibberish marks on clothes, props, or background.
+
+Scene-wise prompts:
+
+[SCENE 1]
+Title: Opening Dance
+Time Range: 0s-3s
+Visual Prompt:
+Show: Liya and one friend on a colorful round platform at sunny beach. Liya front-center, friend slightly behind on left.
+Camera: Medium shot (knees to head). Very slow left-to-right sway.
+Action: clap, clap, small bounce, small bounce. Repeat once. Keep movement big and slow.
+Mood: both smiling, mostly looking at camera.
+Background: soft blue sky, pastel sand, two small blurred beach toys.
+Do not show: any text, subtitle, caption, logo, watermark, icon, sticker, or app UI.
+Scene Rule (Must Follow): Keep frame clean. Show only characters and beach scene.
+Audio Guidance: Upbeat kids-pop intro (120-125 BPM), light ukulele + claps. Add soft giggles and tiny crowd cheer at beat 3 of each bar. Female child-friendly lead vocal, warm and clear.
+Sung Lyrics (Audio Only - Never On Screen):
+"नाचो, गाओ, ताली दो,
+धूप में हंसो, खुशियां बो!"
+Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic. Avoid: dark colors, fear cues, aggressive movement, negative emotions.
+
+[SCENE 2]
+Title: Sunny Friends Join
+Time Range: 3s-7s
+Visual Prompt:
+Show: same beach and same costumes as Scene 1. Add two more kids to form a loose semicircle around Liya.
+Camera: Start medium-wide, gently pull back to wide.
+Action: step left x2, step right x2, hand wave above shoulders. Repeat two times.
+Extra character: smiling sun icon-like character bounces once in upper background (never cover faces).
+Props: beach ball right, striped umbrella left, toy bucket near platform.
+Mood: excited and friendly.
+Do not show: any text, subtitle, caption, logo, watermark, icon, sticker, or app UI.
+Scene Rule (Must Follow): Keep frame clean. Show only characters and beach scene.
+Audio Guidance: Add tambourine and bright whistle melody layer. Include call-and-response backing vocals ("Hey!" / "Yay!"). SFX: soft bounce boings for sun character landings.
+Sung Lyrics (Audio Only - Never On Screen):
+"घूमो-घूमो, ताल मिलाओ,
+धूप में मिलकर मुस्कुराओ!"
+Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic. Avoid: dark colors, fear cues, aggressive movement, negative emotions.
+
+[SCENE 3]
+Title: Belly Button Fun
+Time Range: 7s-10s
+Visual Prompt:
+Show: medium-close shot focused on faces and torso. Liya front-center.
+Camera: gentle cuts with soft rhythm (no fast flashes).
+Action sequence:
+- Shot A (1.2s): Liya points to belly button with right finger + tiny knee bounce.
+- Shot B (0.9s): left friend copies same move.
+- Shot C (0.9s): all kids do the move together.
+FX: small floating music notes and sparkles near shoulders only.
+Mood: friendly, educational, playful.
+Background: same beach colors, lightly blurred.
+Do not show: any text, subtitle, caption, logo, watermark, icon, sticker, or app UI.
+Scene Rule (Must Follow): Keep frame clean. Show only characters and beach scene.
+Audio Guidance: Drop instruments slightly for lyric focus, then add plucky xylophone accents on each belly-point gesture. Add soft "boop" SFX synced to finger-point moments.
+Sung Lyrics (Audio Only - Never On Screen):
+"बीच में बटन छोटा प्यारा,
+टप-टप करके नाचो सारा!"
+Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic. Avoid: dark colors, fear cues, aggressive movement, negative emotions.
+
+[SCENE 4]
+Title: Group Dance
+Time Range: 10s-12s
+Visual Prompt:
+Show: medium-wide group shot. Kids form a circle with Liya as center anchor.
+Camera: slow clockwise orbit (small move, very smooth).
+Action: right tap, left tap, arms forward, arms out. Repeat once.
+Spacing: keep equal space between kids so bodies do not overlap.
+Props: two sandcastles in front corners, bucket + shovel at lower-right, smiling sun in sky.
+Mood: energetic but controlled.
+Do not show: any text, subtitle, caption, logo, watermark, icon, sticker, or app UI.
+Scene Rule (Must Follow): Keep frame clean. Show only characters and beach scene.
+Audio Guidance: Full ensemble returns: claps, ukulele, xylophone, and light kick drum. Add layered group vocals for a "friends together" feel. SFX: sand-step shuffles very subtle in mix.
+Sung Lyrics (Audio Only - Never On Screen):
+"बाएं कदम, दाएं कदम,
+साथ नाचो हरदम-हरदम!"
+Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic. Avoid: dark colors, fear cues, aggressive movement, negative emotions.
+
+[SCENE 5]
+Title: Belly Button Reveal
+Time Range: 12s-15s
+Visual Prompt:
+Show: final celebration in same beach setup and same lighting.
+Camera + action in 3 steps:
+1) 1.2s close-up: Liya + nearest friend point to belly buttons on beat.
+2) 1.0s medium shot: all kids raise both hands in happy "yay" pose.
+3) remaining time wide shot: camera slowly pulls back, soft low-density confetti falls.
+End frame: Liya centered, smiling at camera, one hand near belly and one hand waving.
+Do not show: any text, subtitle, caption, logo, watermark, icon, sticker, or app UI.
+Scene Rule (Must Follow): Keep frame clean. Show only characters and beach scene.
+Audio Guidance: Add a cheerful drum fill into final chant. Group unison vocal with a bright held note at the end. SFX: confetti flutter + child laughter (soft, non-chaotic).
+Sung Lyrics (Audio Only - Never On Screen):
+"बेली बटन, देखो भाई,
+हंसो-गाओ, खुशियां लाई!"
+Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic. Avoid: dark colors, fear cues, aggressive movement, negative emotions.
+
+[THUMBNAIL]
+Create a vibrant 9:16 thumbnail with Liya as the large center subject (upper body prominent). Pose: joyful smile, one hand gently near belly button, other hand raised in friendly wave. Background: same sunny cartoon beach with soft blue sky, pastel sand, small beach ball and toy bucket as side props. Color direction: bright yellow + sky blue + coral accents, high contrast but soft kid-friendly tones. Lighting: warm frontal sunlight with soft rim light for character separation. Composition: clean uncluttered center with Liya as focal point; avoid any text, logos, symbols, or watermark artifacts. Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic. Avoid dark colors and negative emotions.

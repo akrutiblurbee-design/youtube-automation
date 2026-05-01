@@ -1,0 +1,228 @@
+{
+  "generated_at": "2026-04-23T11:32:19.982230",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 1,
+    "filtered_shorts": 1,
+    "processed_shorts": 1,
+    "top_ranked_shorts": 1
+  },
+  "summary": {
+    "total_shorts": 1,
+    "total_views": 117877,
+    "total_likes": 1138,
+    "avg_engagement_rate": 0.0097,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+      {
+        "video_id": "MQM3S7LO_yE",
+        "title": "Car Racing Game | Kids Cartoon Videos #shorts #cars #cartoon",
+        "url": "https://www.youtube.com/watch?v=MQM3S7LO_yE",
+        "channel": "@ToonsWonderland-p1b",
+        "views": 117877,
+        "likes": 1138,
+        "comments": 0,
+        "duration": 11,
+        "upload_date": "20260418",
+        "upload_datetime": "2026-04-18T00:00:00+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/MQM3S7LO_yE/maxresdefault.jpg",
+        "description": "This car racing game is a fun and exciting cars for kids video packed with action! Enjoy this colorful cars cartoon and engaging cars video for kids full of racing fun. Perfect cartoon videos for kids who enjoy car racing for kids and colorful adventures!\n\nSubscribe For New Kids Songs Every Week----\nhttps://youtube.com/@ToonsWonderland-p1b?feature=shared\n\nPopular Preschool Nursery Song for Kids:\nNursery Rhymes Collection: https://youtu.be/7h7MWMNOb1g?si=70DtxU3bCLsQPV3f\n\nWheels on the Bus Nurser",
+        "views_per_hour": 935.2431,
+        "scene_description": "The short features a cheerful baby character driving a pink cat-themed car along a colorful, winding road. The vibrant setting is full of cartoon trees and playful structures, enhancing a cheerful vibe. The baby expresses excitement with joyful sounds, while the car’s cute design captures attention. The animation showcases smooth movements as the car traverses loops and curves, creating a sense of fun and adventure. The consistent colorful palette invites viewers in, making it visually appealing throughout the short.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with an enthusiastic baby in a pink cat car, creating an instant connection with the audience through relatable joy. As the car navigates the winding track, the visual energy builds, emphasizing movement and excitement. Midway, the rhythm of the visuals picks up, showcasing varied scenes like loops and curves, retaining viewer attention. Finally, the short wraps up on an uplifting note, emphasizing fun and happiness, leaving the audience smiling at the engaging and playful experience.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The baby appears cheerfully driving the pink car on a loop, capturing initial excitement.",
+            "Beat 2 [3-7s]: The car races through cute scenery, escalating movement speed and excitement, retaining interest.",
+            "Beat 3 [7-12s]: The car continues to navigate through diverse structures, intensifying audience anticipation and engagement.",
+            "Beat 4 [12-20s]: The short concludes with a joyous expression, creating a satisfying emotional experience."
+          ],
+          "shot_composition": "Each beat is characterized by close-up shots of the baby and wide shots of the environment, creating a vibrant and engaging atmosphere. The camera maintains a playful angle with smooth transitions that follow the car's movement, emphasizing its playful journey.",
+          "editing_and_pacing": "The edits are quick and rhythmic, matching the upbeat energy of the visuals and audio. Quick transitions between different scenes keep the audience engaged, while the pacing remains brisk to match the excitement portrayed.",
+          "on_screen_text_and_graphics": "There are no visible text overlays or graphics in the video, keeping the focus entirely on the animation and sound.",
+          "audio_and_voice_pattern": "The audio features upbeat, lively music accompanied by the baby’s joyful exclamations, syncing well with the visuals and enhancing the playful atmosphere.",
+          "recreation_blueprint": "1. Develop a colorful animated setting with playful props. 2. Create a cute character design that resonates with young audiences. 3. Use lively and upbeat music to uplift the mood. 4. Implement quick cuts between engaging scenes to sustain interest. 5. Ensure smooth transitions that follow the character's movements. 6. Focus on portraying joy and excitement through both visuals and audio."
+        },
+        "hook": "Watch this baby race a cute cat car through a colorful world!",
+        "hook_style": "curiosity",
+        "niche": "lifestyle",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "fast",
+        "has_trending_audio": false,
+        "cta_present": false,
+        "estimated_retention": "82%",
+        "strengths": [
+          "Engaging character design resonates with kids.",
+          "Vibrant visuals and joyful sounds maintain viewer interest.",
+          "Quick-paced edits keep the energy high throughout."
+        ],
+        "weaknesses": [
+          "Lack of narrative depth might limit audience connection.",
+          "No call to action may reduce engagement beyond viewing."
+        ],
+        "replication_tips": "1. Focus on creating vibrant visuals that attract younger audiences. 2. Use upbeat music and sound effects to enhance engagement.",
+        "transcript": "Woohoo! Woohoo!",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 15,
+        "viral_score": 935.24,
+        "engagement_rate": 0.009654
+      }
+    ],
+    "niche_groups": {
+      "lifestyle": {
+        "count": 1,
+        "total_views": 117877,
+        "avg_viral_score": 935.24,
+        "top_short": {
+          "video_id": "MQM3S7LO_yE",
+          "title": "Car Racing Game | Kids Cartoon Videos #shorts #cars #cartoon",
+          "url": "https://www.youtube.com/watch?v=MQM3S7LO_yE",
+          "channel": "@ToonsWonderland-p1b",
+          "views": 117877,
+          "likes": 1138,
+          "comments": 0,
+          "duration": 11,
+          "upload_date": "20260418",
+          "upload_datetime": "2026-04-18T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/MQM3S7LO_yE/maxresdefault.jpg",
+          "description": "This car racing game is a fun and exciting cars for kids video packed with action! Enjoy this colorful cars cartoon and engaging cars video for kids full of racing fun. Perfect cartoon videos for kids who enjoy car racing for kids and colorful adventures!\n\nSubscribe For New Kids Songs Every Week----\nhttps://youtube.com/@ToonsWonderland-p1b?feature=shared\n\nPopular Preschool Nursery Song for Kids:\nNursery Rhymes Collection: https://youtu.be/7h7MWMNOb1g?si=70DtxU3bCLsQPV3f\n\nWheels on the Bus Nurser",
+          "views_per_hour": 935.2431,
+          "scene_description": "The short features a cheerful baby character driving a pink cat-themed car along a colorful, winding road. The vibrant setting is full of cartoon trees and playful structures, enhancing a cheerful vibe. The baby expresses excitement with joyful sounds, while the car’s cute design captures attention. The animation showcases smooth movements as the car traverses loops and curves, creating a sense of fun and adventure. The consistent colorful palette invites viewers in, making it visually appealing throughout the short.",
+          "detailed_video_analysis": {
+            "story_arc": "The short begins with an enthusiastic baby in a pink cat car, creating an instant connection with the audience through relatable joy. As the car navigates the winding track, the visual energy builds, emphasizing movement and excitement. Midway, the rhythm of the visuals picks up, showcasing varied scenes like loops and curves, retaining viewer attention. Finally, the short wraps up on an uplifting note, emphasizing fun and happiness, leaving the audience smiling at the engaging and playful experience.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: The baby appears cheerfully driving the pink car on a loop, capturing initial excitement.",
+              "Beat 2 [3-7s]: The car races through cute scenery, escalating movement speed and excitement, retaining interest.",
+              "Beat 3 [7-12s]: The car continues to navigate through diverse structures, intensifying audience anticipation and engagement.",
+              "Beat 4 [12-20s]: The short concludes with a joyous expression, creating a satisfying emotional experience."
+            ],
+            "shot_composition": "Each beat is characterized by close-up shots of the baby and wide shots of the environment, creating a vibrant and engaging atmosphere. The camera maintains a playful angle with smooth transitions that follow the car's movement, emphasizing its playful journey.",
+            "editing_and_pacing": "The edits are quick and rhythmic, matching the upbeat energy of the visuals and audio. Quick transitions between different scenes keep the audience engaged, while the pacing remains brisk to match the excitement portrayed.",
+            "on_screen_text_and_graphics": "There are no visible text overlays or graphics in the video, keeping the focus entirely on the animation and sound.",
+            "audio_and_voice_pattern": "The audio features upbeat, lively music accompanied by the baby’s joyful exclamations, syncing well with the visuals and enhancing the playful atmosphere.",
+            "recreation_blueprint": "1. Develop a colorful animated setting with playful props. 2. Create a cute character design that resonates with young audiences. 3. Use lively and upbeat music to uplift the mood. 4. Implement quick cuts between engaging scenes to sustain interest. 5. Ensure smooth transitions that follow the character's movements. 6. Focus on portraying joy and excitement through both visuals and audio."
+          },
+          "hook": "Watch this baby race a cute cat car through a colorful world!",
+          "hook_style": "curiosity",
+          "niche": "lifestyle",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": false,
+          "cta_present": false,
+          "estimated_retention": "82%",
+          "strengths": [
+            "Engaging character design resonates with kids.",
+            "Vibrant visuals and joyful sounds maintain viewer interest.",
+            "Quick-paced edits keep the energy high throughout."
+          ],
+          "weaknesses": [
+            "Lack of narrative depth might limit audience connection.",
+            "No call to action may reduce engagement beyond viewing."
+          ],
+          "replication_tips": "1. Focus on creating vibrant visuals that attract younger audiences. 2. Use upbeat music and sound effects to enhance engagement.",
+          "transcript": "Woohoo! Woohoo!",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 15,
+          "viral_score": 935.24,
+          "engagement_rate": 0.009654
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "curiosity",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "joy",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "MQM3S7LO_yE",
+      "title": "Car Racing Game | Kids Cartoon Videos #shorts #cars #cartoon",
+      "url": "https://www.youtube.com/watch?v=MQM3S7LO_yE",
+      "channel": "@ToonsWonderland-p1b",
+      "views": 117877,
+      "likes": 1138,
+      "comments": 0,
+      "duration": 11,
+      "upload_date": "20260418",
+      "upload_datetime": "2026-04-18T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MQM3S7LO_yE/maxresdefault.jpg",
+      "description": "This car racing game is a fun and exciting cars for kids video packed with action! Enjoy this colorful cars cartoon and engaging cars video for kids full of racing fun. Perfect cartoon videos for kids who enjoy car racing for kids and colorful adventures!\n\nSubscribe For New Kids Songs Every Week----\nhttps://youtube.com/@ToonsWonderland-p1b?feature=shared\n\nPopular Preschool Nursery Song for Kids:\nNursery Rhymes Collection: https://youtu.be/7h7MWMNOb1g?si=70DtxU3bCLsQPV3f\n\nWheels on the Bus Nurser",
+      "views_per_hour": 935.2431,
+      "scene_description": "The short features a cheerful baby character driving a pink cat-themed car along a colorful, winding road. The vibrant setting is full of cartoon trees and playful structures, enhancing a cheerful vibe. The baby expresses excitement with joyful sounds, while the car’s cute design captures attention. The animation showcases smooth movements as the car traverses loops and curves, creating a sense of fun and adventure. The consistent colorful palette invites viewers in, making it visually appealing throughout the short.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with an enthusiastic baby in a pink cat car, creating an instant connection with the audience through relatable joy. As the car navigates the winding track, the visual energy builds, emphasizing movement and excitement. Midway, the rhythm of the visuals picks up, showcasing varied scenes like loops and curves, retaining viewer attention. Finally, the short wraps up on an uplifting note, emphasizing fun and happiness, leaving the audience smiling at the engaging and playful experience.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The baby appears cheerfully driving the pink car on a loop, capturing initial excitement.",
+          "Beat 2 [3-7s]: The car races through cute scenery, escalating movement speed and excitement, retaining interest.",
+          "Beat 3 [7-12s]: The car continues to navigate through diverse structures, intensifying audience anticipation and engagement.",
+          "Beat 4 [12-20s]: The short concludes with a joyous expression, creating a satisfying emotional experience."
+        ],
+        "shot_composition": "Each beat is characterized by close-up shots of the baby and wide shots of the environment, creating a vibrant and engaging atmosphere. The camera maintains a playful angle with smooth transitions that follow the car's movement, emphasizing its playful journey.",
+        "editing_and_pacing": "The edits are quick and rhythmic, matching the upbeat energy of the visuals and audio. Quick transitions between different scenes keep the audience engaged, while the pacing remains brisk to match the excitement portrayed.",
+        "on_screen_text_and_graphics": "There are no visible text overlays or graphics in the video, keeping the focus entirely on the animation and sound.",
+        "audio_and_voice_pattern": "The audio features upbeat, lively music accompanied by the baby’s joyful exclamations, syncing well with the visuals and enhancing the playful atmosphere.",
+        "recreation_blueprint": "1. Develop a colorful animated setting with playful props. 2. Create a cute character design that resonates with young audiences. 3. Use lively and upbeat music to uplift the mood. 4. Implement quick cuts between engaging scenes to sustain interest. 5. Ensure smooth transitions that follow the character's movements. 6. Focus on portraying joy and excitement through both visuals and audio."
+      },
+      "hook": "Watch this baby race a cute cat car through a colorful world!",
+      "hook_style": "curiosity",
+      "niche": "lifestyle",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "82%",
+      "strengths": [
+        "Engaging character design resonates with kids.",
+        "Vibrant visuals and joyful sounds maintain viewer interest.",
+        "Quick-paced edits keep the energy high throughout."
+      ],
+      "weaknesses": [
+        "Lack of narrative depth might limit audience connection.",
+        "No call to action may reduce engagement beyond viewing."
+      ],
+      "replication_tips": "1. Focus on creating vibrant visuals that attract younger audiences. 2. Use upbeat music and sound effects to enhance engagement.",
+      "transcript": "Woohoo! Woohoo!",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 15,
+      "viral_score": 935.24,
+      "engagement_rate": 0.009654
+    }
+  ]
+}

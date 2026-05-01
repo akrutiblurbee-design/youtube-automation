@@ -1,0 +1,23 @@
+Video ID: p3z4j3urNfw
+Title: Kids Learn Not To Littler | Nursery Rhymes & Kids Songs | NuNu Tv  #toddlersongs #singalong #kids
+Source JSON: outputs/pipeline_output_20260422_170349.json
+Generated At: 2026-04-22T17:04:00.215264
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.
+Global Negative Constraints: Avoid dark themes or scary elements.
+
+Scene-wise prompts:
+
+[SCENE 1]
+A colorful neighborhood scene with trees swaying in the breeze. The officer waves cheerfully at the baby in the red car, establishing a friendly connection. The camera captures a medium shot that highlights the bright surroundings. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 2]
+The officer leans closer to the baby, explaining the importance of not littering. The baby looks curious and attentive, with animated expressions of wonder. The framing shifts to a close-up to emphasize their interaction. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 3]
+The officer gestures animatedly, emphasizing respect for the environment. The baby nods, showing engagement and understanding. The camera pulls back slightly for a medium shot, capturing both characters in the vibrant setting. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 4]
+The officer raises a finger, stressing the importance of cleanliness with a friendly smile. The baby’s expression shifts to one of concern, creating a playful tension. The shot remains medium, focusing on their interaction. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..

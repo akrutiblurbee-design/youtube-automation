@@ -1,0 +1,228 @@
+{
+  "generated_at": "2026-04-22T17:25:25.756201",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 1,
+    "filtered_shorts": 1,
+    "processed_shorts": 1,
+    "top_ranked_shorts": 1
+  },
+  "summary": {
+    "total_shorts": 1,
+    "total_views": 28137110,
+    "total_likes": 116647,
+    "avg_engagement_rate": 0.0041,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+      {
+        "video_id": "4ZBs2VeMjM8",
+        "title": "Baby Bear Pretends to Be a Doctor 🧸 Nursery Rhymes & Kids Songs | Koka TV #toddlersongs #singalong",
+        "url": "https://www.youtube.com/watch?v=4ZBs2VeMjM8",
+        "channel": "@KokaTVnurseryrhymes",
+        "views": 28137110,
+        "likes": 116647,
+        "comments": 0,
+        "duration": 12,
+        "upload_date": "20251016",
+        "upload_datetime": "2025-10-16T00:00:00+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/4ZBs2VeMjM8/maxresdefault.jpg",
+        "description": "Subscribe For New Kids Songs Every Week ►►\nhttps://www.youtube.com/channel/UCOQkBQnCF49tFvBuiBDOaiA?sub_confirmation=1\n\n#nurseryrhymes #kidssongs #babysongs #childrensongs #rhymes #kidsvideos\n\nWheels on the Bus: https://www.youtube.com/watch?v=AlGZSKxbuJg\n\nTen in The Bed: https://www.youtube.com/watch?v=lpZozY1YHrk\n\nJohny Johny Yes Papa: https://www.youtube.com/watch?v=QBqzDXwn2dE\n\n#preschoolsong #nurserysong #kindergartensong #kidseducation #kidsentertainment\n\n🌟 Welcome to Koka TV Nursery Rhyme",
+        "views_per_hour": 6219.6251,
+        "scene_description": "The video begins with a cute animated child sitting on the grass and showing discomfort in his leg, signaling a need for help. Colorful settings include a playground and green grass, making it visually appealing for children. As the doctor bear zooms in and the rabbit fetches a bandage, the visuals transition smoothly, maintaining excitement. The bear, dressed in a doctor’s coat, provides aid, creating a nurturing atmosphere that emphasizes care and friendship. The animation style, filled with bright colors and playful expressions, keeps the viewer engaged through to the end.",
+        "detailed_video_analysis": {
+          "story_arc": "The short opens with a child expressing pain after falling, setting up the scenario that requires medical attention. The introduction of Doctor Bear and Nurse Rabbit follows, as the rabbit quickly retrieves a bandage, showcasing teamwork. As the bear attends to the child's injury, it emphasizes the importance of being careful, embedding an educational message within the fun. The climax peaks with a sense of relief and gratitude, as the child thanks the bear for his help. The closing scene features a warm embrace of friendship, showcasing positive emotions.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: A child is seen wincing in pain on the grass, setting up the need for care. This establishes empathy with the viewer.",
+            "Beat 2 [3-7s]: The rabbit hurriedly delivers a bandage to the bear, introducing the helper characters and shifting from problem to action, increasing tension.",
+            "Beat 3 [7-12s]: The doctor bear assesses the injury and bandages it, creating a moment of engagement as the story builds toward a resolution.",
+            "Beat 4 [12-20s]: The characters share a warm embrace, expressing gratitude and relief, which reinforces the theme of cooperation and friendship."
+          ],
+          "shot_composition": "The animation consistently uses medium shots to maintain focus on character emotions. Close-ups of facial expressions convey feelings, while wider shots establish the environment. The transitions are smooth, maintaining flow and visual interest. Each character is framed favorably as they interact, which helps in emphasizing emotions.",
+          "editing_and_pacing": "The cut rhythm is brisk, keeping each scene around 3 seconds, which caters to the short attention spans of young viewers. Quick transitions between characters heighten engagement and momentum. The pacing is fast, but transitions remain smooth to ensure clarity.",
+          "on_screen_text_and_graphics": "Minimal text is used; dialogue is conveyed through voiceover, enhancing comprehension. Simple, colorful graphics represent the bandage and medical tools, seamlessly integrating with animations without overwhelming the viewer.",
+          "audio_and_voice_pattern": "The background music is upbeat and cheerful, contributing to a light-hearted atmosphere. Voiceovers are synchronized closely with the actions, ensuring clarity and connection to the visual storytelling.",
+          "recreation_blueprint": "1. Create a simple narrative involving a minor accident with a character needing help. 2. Design engaging, colorful animated characters that represent different roles (e.g., patient, doctor). 3. Use upbeat background music to enhance the playful tone. 4. Include quick dialogue exchanges that are easy to understand. 5. Ensure smooth animation transitions between scenes showcasing character interactions. 6. End with a positive emotional resolution celebrating friendship and teamwork."
+        },
+        "hook": "A child gets hurt and needs a bandage from Doctor Bear.",
+        "hook_style": "story",
+        "niche": "education",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "fast",
+        "has_trending_audio": false,
+        "cta_present": false,
+        "estimated_retention": "85%",
+        "strengths": [
+          "Engaging characters that resonate with children.",
+          "Clear educational message about safety.",
+          "Vibrant animation style that maintains viewer interest."
+        ],
+        "weaknesses": [
+          "Limited character depth due to short duration.",
+          "Absence of viewer interaction elements."
+        ],
+        "replication_tips": "1. Focus on relatable themes for young audiences, such as friendship and care. 2. Use bright, engaging animation styles to capture attention.",
+        "transcript": "Rabbit, quickly, give me a bandage. Here you go, Dr. Bear. Ow. >> You need to be careful when you run. Thank you.",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 113,
+        "viral_score": 6219.63,
+        "engagement_rate": 0.004146
+      }
+    ],
+    "niche_groups": {
+      "education": {
+        "count": 1,
+        "total_views": 28137110,
+        "avg_viral_score": 6219.63,
+        "top_short": {
+          "video_id": "4ZBs2VeMjM8",
+          "title": "Baby Bear Pretends to Be a Doctor 🧸 Nursery Rhymes & Kids Songs | Koka TV #toddlersongs #singalong",
+          "url": "https://www.youtube.com/watch?v=4ZBs2VeMjM8",
+          "channel": "@KokaTVnurseryrhymes",
+          "views": 28137110,
+          "likes": 116647,
+          "comments": 0,
+          "duration": 12,
+          "upload_date": "20251016",
+          "upload_datetime": "2025-10-16T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/4ZBs2VeMjM8/maxresdefault.jpg",
+          "description": "Subscribe For New Kids Songs Every Week ►►\nhttps://www.youtube.com/channel/UCOQkBQnCF49tFvBuiBDOaiA?sub_confirmation=1\n\n#nurseryrhymes #kidssongs #babysongs #childrensongs #rhymes #kidsvideos\n\nWheels on the Bus: https://www.youtube.com/watch?v=AlGZSKxbuJg\n\nTen in The Bed: https://www.youtube.com/watch?v=lpZozY1YHrk\n\nJohny Johny Yes Papa: https://www.youtube.com/watch?v=QBqzDXwn2dE\n\n#preschoolsong #nurserysong #kindergartensong #kidseducation #kidsentertainment\n\n🌟 Welcome to Koka TV Nursery Rhyme",
+          "views_per_hour": 6219.6251,
+          "scene_description": "The video begins with a cute animated child sitting on the grass and showing discomfort in his leg, signaling a need for help. Colorful settings include a playground and green grass, making it visually appealing for children. As the doctor bear zooms in and the rabbit fetches a bandage, the visuals transition smoothly, maintaining excitement. The bear, dressed in a doctor’s coat, provides aid, creating a nurturing atmosphere that emphasizes care and friendship. The animation style, filled with bright colors and playful expressions, keeps the viewer engaged through to the end.",
+          "detailed_video_analysis": {
+            "story_arc": "The short opens with a child expressing pain after falling, setting up the scenario that requires medical attention. The introduction of Doctor Bear and Nurse Rabbit follows, as the rabbit quickly retrieves a bandage, showcasing teamwork. As the bear attends to the child's injury, it emphasizes the importance of being careful, embedding an educational message within the fun. The climax peaks with a sense of relief and gratitude, as the child thanks the bear for his help. The closing scene features a warm embrace of friendship, showcasing positive emotions.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: A child is seen wincing in pain on the grass, setting up the need for care. This establishes empathy with the viewer.",
+              "Beat 2 [3-7s]: The rabbit hurriedly delivers a bandage to the bear, introducing the helper characters and shifting from problem to action, increasing tension.",
+              "Beat 3 [7-12s]: The doctor bear assesses the injury and bandages it, creating a moment of engagement as the story builds toward a resolution.",
+              "Beat 4 [12-20s]: The characters share a warm embrace, expressing gratitude and relief, which reinforces the theme of cooperation and friendship."
+            ],
+            "shot_composition": "The animation consistently uses medium shots to maintain focus on character emotions. Close-ups of facial expressions convey feelings, while wider shots establish the environment. The transitions are smooth, maintaining flow and visual interest. Each character is framed favorably as they interact, which helps in emphasizing emotions.",
+            "editing_and_pacing": "The cut rhythm is brisk, keeping each scene around 3 seconds, which caters to the short attention spans of young viewers. Quick transitions between characters heighten engagement and momentum. The pacing is fast, but transitions remain smooth to ensure clarity.",
+            "on_screen_text_and_graphics": "Minimal text is used; dialogue is conveyed through voiceover, enhancing comprehension. Simple, colorful graphics represent the bandage and medical tools, seamlessly integrating with animations without overwhelming the viewer.",
+            "audio_and_voice_pattern": "The background music is upbeat and cheerful, contributing to a light-hearted atmosphere. Voiceovers are synchronized closely with the actions, ensuring clarity and connection to the visual storytelling.",
+            "recreation_blueprint": "1. Create a simple narrative involving a minor accident with a character needing help. 2. Design engaging, colorful animated characters that represent different roles (e.g., patient, doctor). 3. Use upbeat background music to enhance the playful tone. 4. Include quick dialogue exchanges that are easy to understand. 5. Ensure smooth animation transitions between scenes showcasing character interactions. 6. End with a positive emotional resolution celebrating friendship and teamwork."
+          },
+          "hook": "A child gets hurt and needs a bandage from Doctor Bear.",
+          "hook_style": "story",
+          "niche": "education",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": false,
+          "cta_present": false,
+          "estimated_retention": "85%",
+          "strengths": [
+            "Engaging characters that resonate with children.",
+            "Clear educational message about safety.",
+            "Vibrant animation style that maintains viewer interest."
+          ],
+          "weaknesses": [
+            "Limited character depth due to short duration.",
+            "Absence of viewer interaction elements."
+          ],
+          "replication_tips": "1. Focus on relatable themes for young audiences, such as friendship and care. 2. Use bright, engaging animation styles to capture attention.",
+          "transcript": "Rabbit, quickly, give me a bandage. Here you go, Dr. Bear. Ow. >> You need to be careful when you run. Thank you.",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 113,
+          "viral_score": 6219.63,
+          "engagement_rate": 0.004146
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "story",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "joy",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "4ZBs2VeMjM8",
+      "title": "Baby Bear Pretends to Be a Doctor 🧸 Nursery Rhymes & Kids Songs | Koka TV #toddlersongs #singalong",
+      "url": "https://www.youtube.com/watch?v=4ZBs2VeMjM8",
+      "channel": "@KokaTVnurseryrhymes",
+      "views": 28137110,
+      "likes": 116647,
+      "comments": 0,
+      "duration": 12,
+      "upload_date": "20251016",
+      "upload_datetime": "2025-10-16T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4ZBs2VeMjM8/maxresdefault.jpg",
+      "description": "Subscribe For New Kids Songs Every Week ►►\nhttps://www.youtube.com/channel/UCOQkBQnCF49tFvBuiBDOaiA?sub_confirmation=1\n\n#nurseryrhymes #kidssongs #babysongs #childrensongs #rhymes #kidsvideos\n\nWheels on the Bus: https://www.youtube.com/watch?v=AlGZSKxbuJg\n\nTen in The Bed: https://www.youtube.com/watch?v=lpZozY1YHrk\n\nJohny Johny Yes Papa: https://www.youtube.com/watch?v=QBqzDXwn2dE\n\n#preschoolsong #nurserysong #kindergartensong #kidseducation #kidsentertainment\n\n🌟 Welcome to Koka TV Nursery Rhyme",
+      "views_per_hour": 6219.6251,
+      "scene_description": "The video begins with a cute animated child sitting on the grass and showing discomfort in his leg, signaling a need for help. Colorful settings include a playground and green grass, making it visually appealing for children. As the doctor bear zooms in and the rabbit fetches a bandage, the visuals transition smoothly, maintaining excitement. The bear, dressed in a doctor’s coat, provides aid, creating a nurturing atmosphere that emphasizes care and friendship. The animation style, filled with bright colors and playful expressions, keeps the viewer engaged through to the end.",
+      "detailed_video_analysis": {
+        "story_arc": "The short opens with a child expressing pain after falling, setting up the scenario that requires medical attention. The introduction of Doctor Bear and Nurse Rabbit follows, as the rabbit quickly retrieves a bandage, showcasing teamwork. As the bear attends to the child's injury, it emphasizes the importance of being careful, embedding an educational message within the fun. The climax peaks with a sense of relief and gratitude, as the child thanks the bear for his help. The closing scene features a warm embrace of friendship, showcasing positive emotions.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: A child is seen wincing in pain on the grass, setting up the need for care. This establishes empathy with the viewer.",
+          "Beat 2 [3-7s]: The rabbit hurriedly delivers a bandage to the bear, introducing the helper characters and shifting from problem to action, increasing tension.",
+          "Beat 3 [7-12s]: The doctor bear assesses the injury and bandages it, creating a moment of engagement as the story builds toward a resolution.",
+          "Beat 4 [12-20s]: The characters share a warm embrace, expressing gratitude and relief, which reinforces the theme of cooperation and friendship."
+        ],
+        "shot_composition": "The animation consistently uses medium shots to maintain focus on character emotions. Close-ups of facial expressions convey feelings, while wider shots establish the environment. The transitions are smooth, maintaining flow and visual interest. Each character is framed favorably as they interact, which helps in emphasizing emotions.",
+        "editing_and_pacing": "The cut rhythm is brisk, keeping each scene around 3 seconds, which caters to the short attention spans of young viewers. Quick transitions between characters heighten engagement and momentum. The pacing is fast, but transitions remain smooth to ensure clarity.",
+        "on_screen_text_and_graphics": "Minimal text is used; dialogue is conveyed through voiceover, enhancing comprehension. Simple, colorful graphics represent the bandage and medical tools, seamlessly integrating with animations without overwhelming the viewer.",
+        "audio_and_voice_pattern": "The background music is upbeat and cheerful, contributing to a light-hearted atmosphere. Voiceovers are synchronized closely with the actions, ensuring clarity and connection to the visual storytelling.",
+        "recreation_blueprint": "1. Create a simple narrative involving a minor accident with a character needing help. 2. Design engaging, colorful animated characters that represent different roles (e.g., patient, doctor). 3. Use upbeat background music to enhance the playful tone. 4. Include quick dialogue exchanges that are easy to understand. 5. Ensure smooth animation transitions between scenes showcasing character interactions. 6. End with a positive emotional resolution celebrating friendship and teamwork."
+      },
+      "hook": "A child gets hurt and needs a bandage from Doctor Bear.",
+      "hook_style": "story",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Engaging characters that resonate with children.",
+        "Clear educational message about safety.",
+        "Vibrant animation style that maintains viewer interest."
+      ],
+      "weaknesses": [
+        "Limited character depth due to short duration.",
+        "Absence of viewer interaction elements."
+      ],
+      "replication_tips": "1. Focus on relatable themes for young audiences, such as friendship and care. 2. Use bright, engaging animation styles to capture attention.",
+      "transcript": "Rabbit, quickly, give me a bandage. Here you go, Dr. Bear. Ow. >> You need to be careful when you run. Thank you.",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 113,
+      "viral_score": 6219.63,
+      "engagement_rate": 0.004146
+    }
+  ]
+}

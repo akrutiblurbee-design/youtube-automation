@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-04-22T17:03:49.748498",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 1,
+    "filtered_shorts": 1,
+    "processed_shorts": 1,
+    "top_ranked_shorts": 1
+  },
+  "summary": {
+    "total_shorts": 1,
+    "total_views": 118065219,
+    "total_likes": 670508,
+    "avg_engagement_rate": 0.0057,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+      {
+        "video_id": "p3z4j3urNfw",
+        "title": "Kids Learn Not To Littler | Nursery Rhymes & Kids Songs | NuNu Tv  #toddlersongs #singalong #kids",
+        "url": "https://www.youtube.com/watch?v=p3z4j3urNfw",
+        "channel": "@NuNuTVNurseryRhymes",
+        "views": 118065219,
+        "likes": 670508,
+        "comments": 0,
+        "duration": 18,
+        "upload_date": "20250913",
+        "upload_datetime": "2025-09-13T00:00:00+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/p3z4j3urNfw/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyAdKCEwDw==&rs=AOn4CLAcqt7a8VOyi8V230S_8sU-DOGE1w",
+        "description": "Baby NuNu learns not to throw bottles on the road! Watch how the officer teaches kids to keep the environment clean and safe in this fun learning short for toddlers\n\nSubscribe NuNu Tv For New Kids Songs Every Week ►►\nhttps://www.youtube.com/c/NuNuTVNurseryRhymes?sub_confirmation=1\n\nPopular Preschool Nursery Song for kids:\n\nWheels On The Bus: https://www.youtube.com/watch?v=4VaaHIV0oLY\n\nFinger Family: https://www.youtube.com/watch?v=pCEoXh48M4o\n\nBaa Baa Black Sheep: https://www.youtube.com/watch?",
+        "views_per_hour": 22211.2316,
+        "scene_description": "The video features animated characters in a vibrant, playful setting. A baby with curly hair in a light blue outfit sits in a red car, drinking from a bottle. An officer, dressed in a cowboy hat and a light-colored shirt, engages with the baby, conveying a message about not littering. The surrounding area includes trees and a friendly neighborhood vibe, establishing a cheerful atmosphere. The narrative progresses from a curious interaction to a lesson on respect and cleanliness.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with a curious moment as an officer approaches a baby in a car, initiating a question about littering. The middle section highlights the lesson on respect and cleanliness, as the officer explains the importance of not littering. The short concludes with an apology from the child, signifying an understanding of the message delivered. This progression emphasizes a clear moral while keeping it lighthearted and engaging for young viewers.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The officer greets the baby in the car, establishing a light-hearted tone. The colorful car and surrounding trees set a cheerful scene.",
+            "Beat 2 [3-7s]: The dialogue shifts to the officer explaining the littering rule, highlighting the lesson's importance. The baby's facial expressions enhance the narrative.",
+            "Beat 3 [7-12s]: Tension escalates as the officer stresses respect for the environment, engaging the audience's expectations of resolution and understanding.",
+            "Beat 4 [12-20s]: The baby apologizes, delivering the emotional payoff of understanding the lesson, creating a sense of resolution and learning."
+          ],
+          "shot_composition": "Animation primarily uses medium shots focusing on characters, allowing viewers to connect with their expressions. The camera remains steady, ensuring clarity of dialogue and actions.",
+          "editing_and_pacing": "The pacing is medium, with a mix of quick cuts during dialogues and slower transitions for emotional moments. This rhythm maintains engagement without overwhelming the audience.",
+          "on_screen_text_and_graphics": "No prominent text overlays are visible; the focus remains on visual storytelling through character interactions and animations.",
+          "audio_and_voice_pattern": "The background music is upbeat and cheerful, enhancing the playful atmosphere. The voiceover of the officer is clear and engaging, matching the animated visuals.",
+          "recreation_blueprint": [
+            "1. Develop a script focusing on a moral lesson for children.",
+            "2. Design vibrant and relatable animated characters.",
+            "3. Create a cheerful neighborhood setting with engaging visuals.",
+            "4. Record clear, expressive voiceovers for all characters.",
+            "5. Edit together smooth transitions that match dialogue pacing.",
+            "6. Integrate upbeat background music to maintain energy and engagement."
+          ]
+        },
+        "hook": "An officer teaches a baby about respect for the environment.",
+        "hook_style": "story",
+        "niche": "education",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "medium",
+        "has_trending_audio": false,
+        "cta_present": false,
+        "estimated_retention": "80%",
+        "strengths": [
+          "Engaging and relatable characters for children.",
+          "Clear moral lesson conveyed in a light-hearted manner.",
+          "Vibrant visuals that attract and maintain attention."
+        ],
+        "weaknesses": [
+          "Minimal dialogue may limit older children's interest.",
+          "Absence of on-screen text could affect some viewers' understanding."
+        ],
+        "replication_tips": "1. Emphasize engaging visuals and relatable characters to attract viewers. 2. Ensure the moral lesson is clear without being overly complicated.",
+        "transcript": "Huh? >> Hello, ma'am. Is this yours? >> What's happening? Officer >> is not allowed to litter. You should be respectful for each other. Okay. And sorry, officer.",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 161,
+        "viral_score": 22211.23,
+        "engagement_rate": 0.005679
+      }
+    ],
+    "niche_groups": {
+      "education": {
+        "count": 1,
+        "total_views": 118065219,
+        "avg_viral_score": 22211.23,
+        "top_short": {
+          "video_id": "p3z4j3urNfw",
+          "title": "Kids Learn Not To Littler | Nursery Rhymes & Kids Songs | NuNu Tv  #toddlersongs #singalong #kids",
+          "url": "https://www.youtube.com/watch?v=p3z4j3urNfw",
+          "channel": "@NuNuTVNurseryRhymes",
+          "views": 118065219,
+          "likes": 670508,
+          "comments": 0,
+          "duration": 18,
+          "upload_date": "20250913",
+          "upload_datetime": "2025-09-13T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/p3z4j3urNfw/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyAdKCEwDw==&rs=AOn4CLAcqt7a8VOyi8V230S_8sU-DOGE1w",
+          "description": "Baby NuNu learns not to throw bottles on the road! Watch how the officer teaches kids to keep the environment clean and safe in this fun learning short for toddlers\n\nSubscribe NuNu Tv For New Kids Songs Every Week ►►\nhttps://www.youtube.com/c/NuNuTVNurseryRhymes?sub_confirmation=1\n\nPopular Preschool Nursery Song for kids:\n\nWheels On The Bus: https://www.youtube.com/watch?v=4VaaHIV0oLY\n\nFinger Family: https://www.youtube.com/watch?v=pCEoXh48M4o\n\nBaa Baa Black Sheep: https://www.youtube.com/watch?",
+          "views_per_hour": 22211.2316,
+          "scene_description": "The video features animated characters in a vibrant, playful setting. A baby with curly hair in a light blue outfit sits in a red car, drinking from a bottle. An officer, dressed in a cowboy hat and a light-colored shirt, engages with the baby, conveying a message about not littering. The surrounding area includes trees and a friendly neighborhood vibe, establishing a cheerful atmosphere. The narrative progresses from a curious interaction to a lesson on respect and cleanliness.",
+          "detailed_video_analysis": {
+            "story_arc": "The short begins with a curious moment as an officer approaches a baby in a car, initiating a question about littering. The middle section highlights the lesson on respect and cleanliness, as the officer explains the importance of not littering. The short concludes with an apology from the child, signifying an understanding of the message delivered. This progression emphasizes a clear moral while keeping it lighthearted and engaging for young viewers.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: The officer greets the baby in the car, establishing a light-hearted tone. The colorful car and surrounding trees set a cheerful scene.",
+              "Beat 2 [3-7s]: The dialogue shifts to the officer explaining the littering rule, highlighting the lesson's importance. The baby's facial expressions enhance the narrative.",
+              "Beat 3 [7-12s]: Tension escalates as the officer stresses respect for the environment, engaging the audience's expectations of resolution and understanding.",
+              "Beat 4 [12-20s]: The baby apologizes, delivering the emotional payoff of understanding the lesson, creating a sense of resolution and learning."
+            ],
+            "shot_composition": "Animation primarily uses medium shots focusing on characters, allowing viewers to connect with their expressions. The camera remains steady, ensuring clarity of dialogue and actions.",
+            "editing_and_pacing": "The pacing is medium, with a mix of quick cuts during dialogues and slower transitions for emotional moments. This rhythm maintains engagement without overwhelming the audience.",
+            "on_screen_text_and_graphics": "No prominent text overlays are visible; the focus remains on visual storytelling through character interactions and animations.",
+            "audio_and_voice_pattern": "The background music is upbeat and cheerful, enhancing the playful atmosphere. The voiceover of the officer is clear and engaging, matching the animated visuals.",
+            "recreation_blueprint": [
+              "1. Develop a script focusing on a moral lesson for children.",
+              "2. Design vibrant and relatable animated characters.",
+              "3. Create a cheerful neighborhood setting with engaging visuals.",
+              "4. Record clear, expressive voiceovers for all characters.",
+              "5. Edit together smooth transitions that match dialogue pacing.",
+              "6. Integrate upbeat background music to maintain energy and engagement."
+            ]
+          },
+          "hook": "An officer teaches a baby about respect for the environment.",
+          "hook_style": "story",
+          "niche": "education",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "medium",
+          "has_trending_audio": false,
+          "cta_present": false,
+          "estimated_retention": "80%",
+          "strengths": [
+            "Engaging and relatable characters for children.",
+            "Clear moral lesson conveyed in a light-hearted manner.",
+            "Vibrant visuals that attract and maintain attention."
+          ],
+          "weaknesses": [
+            "Minimal dialogue may limit older children's interest.",
+            "Absence of on-screen text could affect some viewers' understanding."
+          ],
+          "replication_tips": "1. Emphasize engaging visuals and relatable characters to attract viewers. 2. Ensure the moral lesson is clear without being overly complicated.",
+          "transcript": "Huh? >> Hello, ma'am. Is this yours? >> What's happening? Officer >> is not allowed to litter. You should be respectful for each other. Okay. And sorry, officer.",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 161,
+          "viral_score": 22211.23,
+          "engagement_rate": 0.005679
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "story",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "joy",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "p3z4j3urNfw",
+      "title": "Kids Learn Not To Littler | Nursery Rhymes & Kids Songs | NuNu Tv  #toddlersongs #singalong #kids",
+      "url": "https://www.youtube.com/watch?v=p3z4j3urNfw",
+      "channel": "@NuNuTVNurseryRhymes",
+      "views": 118065219,
+      "likes": 670508,
+      "comments": 0,
+      "duration": 18,
+      "upload_date": "20250913",
+      "upload_datetime": "2025-09-13T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/p3z4j3urNfw/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyAdKCEwDw==&rs=AOn4CLAcqt7a8VOyi8V230S_8sU-DOGE1w",
+      "description": "Baby NuNu learns not to throw bottles on the road! Watch how the officer teaches kids to keep the environment clean and safe in this fun learning short for toddlers\n\nSubscribe NuNu Tv For New Kids Songs Every Week ►►\nhttps://www.youtube.com/c/NuNuTVNurseryRhymes?sub_confirmation=1\n\nPopular Preschool Nursery Song for kids:\n\nWheels On The Bus: https://www.youtube.com/watch?v=4VaaHIV0oLY\n\nFinger Family: https://www.youtube.com/watch?v=pCEoXh48M4o\n\nBaa Baa Black Sheep: https://www.youtube.com/watch?",
+      "views_per_hour": 22211.2316,
+      "scene_description": "The video features animated characters in a vibrant, playful setting. A baby with curly hair in a light blue outfit sits in a red car, drinking from a bottle. An officer, dressed in a cowboy hat and a light-colored shirt, engages with the baby, conveying a message about not littering. The surrounding area includes trees and a friendly neighborhood vibe, establishing a cheerful atmosphere. The narrative progresses from a curious interaction to a lesson on respect and cleanliness.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with a curious moment as an officer approaches a baby in a car, initiating a question about littering. The middle section highlights the lesson on respect and cleanliness, as the officer explains the importance of not littering. The short concludes with an apology from the child, signifying an understanding of the message delivered. This progression emphasizes a clear moral while keeping it lighthearted and engaging for young viewers.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The officer greets the baby in the car, establishing a light-hearted tone. The colorful car and surrounding trees set a cheerful scene.",
+          "Beat 2 [3-7s]: The dialogue shifts to the officer explaining the littering rule, highlighting the lesson's importance. The baby's facial expressions enhance the narrative.",
+          "Beat 3 [7-12s]: Tension escalates as the officer stresses respect for the environment, engaging the audience's expectations of resolution and understanding.",
+          "Beat 4 [12-20s]: The baby apologizes, delivering the emotional payoff of understanding the lesson, creating a sense of resolution and learning."
+        ],
+        "shot_composition": "Animation primarily uses medium shots focusing on characters, allowing viewers to connect with their expressions. The camera remains steady, ensuring clarity of dialogue and actions.",
+        "editing_and_pacing": "The pacing is medium, with a mix of quick cuts during dialogues and slower transitions for emotional moments. This rhythm maintains engagement without overwhelming the audience.",
+        "on_screen_text_and_graphics": "No prominent text overlays are visible; the focus remains on visual storytelling through character interactions and animations.",
+        "audio_and_voice_pattern": "The background music is upbeat and cheerful, enhancing the playful atmosphere. The voiceover of the officer is clear and engaging, matching the animated visuals.",
+        "recreation_blueprint": [
+          "1. Develop a script focusing on a moral lesson for children.",
+          "2. Design vibrant and relatable animated characters.",
+          "3. Create a cheerful neighborhood setting with engaging visuals.",
+          "4. Record clear, expressive voiceovers for all characters.",
+          "5. Edit together smooth transitions that match dialogue pacing.",
+          "6. Integrate upbeat background music to maintain energy and engagement."
+        ]
+      },
+      "hook": "An officer teaches a baby about respect for the environment.",
+      "hook_style": "story",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "medium",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "80%",
+      "strengths": [
+        "Engaging and relatable characters for children.",
+        "Clear moral lesson conveyed in a light-hearted manner.",
+        "Vibrant visuals that attract and maintain attention."
+      ],
+      "weaknesses": [
+        "Minimal dialogue may limit older children's interest.",
+        "Absence of on-screen text could affect some viewers' understanding."
+      ],
+      "replication_tips": "1. Emphasize engaging visuals and relatable characters to attract viewers. 2. Ensure the moral lesson is clear without being overly complicated.",
+      "transcript": "Huh? >> Hello, ma'am. Is this yours? >> What's happening? Officer >> is not allowed to litter. You should be respectful for each other. Okay. And sorry, officer.",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 161,
+      "viral_score": 22211.23,
+      "engagement_rate": 0.005679
+    }
+  ]
+}

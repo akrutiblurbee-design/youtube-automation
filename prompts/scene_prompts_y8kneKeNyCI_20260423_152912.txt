@@ -1,0 +1,39 @@
+Video ID: y8kneKeNyCI
+Title: Belly Button Song Dance! Learn about the Body! CoComelon #Shorts
+Source JSON: outputs/pipeline_output_20260423_142753.json
+Generated At: 2026-04-23T15:29:12.101870
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.
+Global Negative Constraints: Avoid dark themes or aggressive imagery.
+
+Scene-wise prompts:
+
+[SCENE 1]
+Title: Opening Dance
+Time Range: 0s-3s
+The scene opens on a vibrant round platform surrounded by a sunny beach. Liya and another animated child are joyfully dancing, focusing on their bellies. The background features a bright blue sky with fluffy white clouds and a smiling sun. The camera captures a medium shot, emphasizing their playful expressions and movements. The colors are vivid, with a palette of yellows, pinks, and blues, creating an energetic and inviting atmosphere. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or aggressive imagery..
+
+[SCENE 2]
+Title: Sunshine Arrival
+Time Range: 3s-7s
+As the dance continues, a cheerful sun character rises higher in the sky, radiating warmth and joy. More animated children join Liya and her friend on the platform, each wearing colorful beach attire. The camera shifts to a wide shot, showcasing the growing group of dancers. The background remains bright and sunny, with the sun beaming down, enhancing the lively mood. The colors pop with reds, greens, and yellows, inviting viewers to join in the fun. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or aggressive imagery..
+
+[SCENE 3]
+Title: Belly Button Focus
+Time Range: 7s-10s
+The children begin to emphasize their bellies, giggling as they dance. The camera zooms in for a close-up of Liya and her friend's faces, capturing their joyful expressions and laughter. The background remains colorful, but the focus is on their playful movements, with animated sparkles around them. The lighting is bright and cheerful, creating a sense of excitement and anticipation as they prepare for the next line of the song. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or aggressive imagery..
+
+[SCENE 4]
+Title: Collective Dance
+Time Range: 10s-12s
+The group of children synchronizes their movements, performing a fun dance routine that highlights their bellies. The camera switches to a medium shot, showing the entire group in action, with arms raised and smiles wide. The vibrant beach setting continues to shine, with animated waves gently rolling in the background. The colors are rich and engaging, enhancing the playful atmosphere as they dance together. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or aggressive imagery..
+
+[SCENE 5]
+Title: Belly Button Reveal
+Time Range: 12s-15s
+The children gather closely, pointing to their bellies with exaggerated expressions of surprise and joy. The camera captures a close-up of Liya as she giggles and dances, her excitement infectious. The background is filled with colorful beach props, like beach balls and umbrellas, adding to the playful vibe. The lighting is bright and cheerful, creating a sense of wonder as they prepare for the big reveal. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or aggressive imagery..
+
+[THUMBNAIL]
+Liya joyfully dancing on a colorful beach platform, with a bright sun and expressive clouds in the background. The scene captures her in mid-action, emphasizing her happiness and energetic movement. Use bold colors like yellow and blue for contrast, with a simple background to keep focus on her. Vertical 9:16 composition, with clean space for text overlay, bright lighting highlighting her playful pose. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or aggressive imagery..

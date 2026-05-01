@@ -1,0 +1,47 @@
+Video ID: amTmnnqQf_E
+Title: One Two Three | Learn Number | With Slide | Youtube Kids | NuNu Tv Nursery Rhymes  #kindergartensong
+Source JSON: outputs/pipeline_output_20260422_105751.json
+Generated At: 2026-04-22T10:59:34.941155
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.
+Global Negative Constraints: Avoid dark themes or scary elements.
+
+Scene-wise prompts:
+
+[SCENE 1]
+Liya energetically climbs the colorful ladder of a bright playground slide, surrounded by vibrant flowers and playful clouds. The camera captures a medium shot, focusing on her joyful expression as she counts out loud, emphasizing the excitement of reaching the top. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 2]
+Liya stands triumphantly at the top of the slide, looking out over the colorful playground. The camera shifts to a wide shot, showcasing the bright surroundings and her joyful anticipation. The scene is filled with playful animations of butterflies and birds, enhancing the cheerful atmosphere. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 3]
+Liya gleefully slides down the colorful slide, her laughter echoing in the vibrant playground. The camera uses a close-up shot to capture her joyful expression as she descends, with colorful confetti bursting around her, adding to the excitement of the moment. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 4]
+Liya lands softly on the ground, bouncing with joy. The camera captures a medium shot as she jumps up, arms raised in celebration. Surrounding her are colorful balloons floating in the air, enhancing the festive mood of the playground. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 5]
+Liya spins around in circles, laughing joyfully. The camera tracks her movement in a wide shot, showcasing the colorful playground and her playful energy. Bright sun rays shine down, creating a warm and inviting atmosphere. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 6]
+Liya plays with animated friends in the playground, engaging in a fun game of tag. The camera captures a dynamic medium shot, highlighting their laughter and the vibrant colors of the playground equipment around them. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 7]
+Liya and her friends gather in a circle, counting numbers together while jumping. The camera zooms in for a close-up shot, focusing on their cheerful expressions and the colorful counting blocks scattered around them. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 8]
+Liya chases colorful bubbles floating in the air, giggling with delight. The camera follows her in a tracking shot, capturing the vibrant playground backdrop and the shimmering bubbles reflecting sunlight. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 9]
+Liya plays in a bright sandbox, building colorful castles with her friends. The camera captures a medium shot, showcasing their teamwork and the vibrant toys scattered around, enhancing the joyful atmosphere. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 10]
+Liya swings high on a colorful swing, her laughter filling the air. The camera uses a wide shot to capture the playground and her joyful expression as she reaches for the sky, surrounded by animated birds. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 11]
+Liya and her friends gather for a cheerful group hug, celebrating their fun day. The camera captures a close-up shot, focusing on their happy faces and the colorful decorations around the playground. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..
+
+[SCENE 12]
+Liya waves goodbye to her friends as the sun sets over the colorful playground. The camera pulls back for a wide shot, showcasing the vibrant scene and the warm glow of the sunset, leaving a lasting joyful impression. Style continuity: Cheerful 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes or scary elements..

@@ -1,0 +1,26 @@
+Video ID: 4ZBs2VeMjM8
+Title: Baby Bear Pretends to Be a Doctor 🧸 Nursery Rhymes & Kids Songs | Koka TV #toddlersongs #singalong
+Source JSON: outputs/pipeline_output_20260422_172525.json
+Generated At: 2026-04-23T14:53:33.052400
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful preschool 3D nursery-rhyme aesthetic.
+Global Negative Constraints: Avoid dark themes or scary visuals.
+
+Scene-wise prompts:
+
+[SCENE 1]
+A colorful playground setting with a child sitting on the grass, wincing in pain while holding their leg. The mood is concerned and empathetic, framed in a medium shot to capture the child's expression. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark themes or scary visuals..
+
+[SCENE 2]
+The rabbit rushes into the scene from the left, carrying a bright bandage. The background remains vibrant, with playful elements. The shot is a close-up on the rabbit's determined face, emphasizing urgency and teamwork. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark themes or scary visuals..
+
+[SCENE 3]
+Doctor Bear zooms in from the right, wearing a doctor's coat and looking attentive. The camera shifts to a medium shot, capturing the bear's caring expression as it prepares to help the child. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark themes or scary visuals..
+
+[SCENE 4]
+Doctor Bear kneels beside the child, examining the leg with a gentle smile. The scene is framed in a medium shot, highlighting the interaction and the colorful surroundings that evoke a nurturing atmosphere. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark themes or scary visuals..
+
+[SCENE 5]
+In a close-up shot, Doctor Bear carefully wraps the bright bandage around the child's leg, showcasing teamwork and care. The background is filled with cheerful colors, enhancing the positive mood. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark themes or scary visuals..

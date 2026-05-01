@@ -1,0 +1,23 @@
+Video ID: 4ZBs2VeMjM8
+Title: Baby Bear Pretends to Be a Doctor 🧸 Nursery Rhymes & Kids Songs | Koka TV #toddlersongs #singalong
+Source JSON: outputs/pipeline_output_20260422_172525.json
+Generated At: 2026-04-22T17:25:41.533505
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful preschool 3D nursery-rhyme aesthetic with bright colors.
+Global Negative Constraints: Avoid dark themes or scary imagery.
+
+Scene-wise prompts:
+
+[SCENE 1]
+A child sits on vibrant green grass, wincing in pain with a concerned expression. The playground is colorful in the background, filled with playful elements. The camera is medium shot, focusing on the child's emotions, creating empathy. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with bright colors.. Avoid: Avoid dark themes or scary imagery..
+
+[SCENE 2]
+The rabbit dashes towards the doctor bear, holding a bright bandage in its paws. The camera tracks the rabbit's movement in a dynamic way, showcasing urgency. The background remains playful and colorful, enhancing the action. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with bright colors.. Avoid: Avoid dark themes or scary imagery..
+
+[SCENE 3]
+Doctor Bear kneels beside the child, assessing the injury with a gentle smile. The camera zooms in on the bear's caring expression as it bandages the child's leg. The setting is warm and inviting, filled with soft colors. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with bright colors.. Avoid: Avoid dark themes or scary imagery..
+
+[SCENE 4]
+The child and Doctor Bear share a warm embrace, both smiling brightly. The camera captures a close-up of their joyful expressions, highlighting the theme of friendship. The background is filled with cheerful decorations. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with bright colors.. Avoid: Avoid dark themes or scary imagery..

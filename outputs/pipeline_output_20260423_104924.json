@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-04-23T10:49:24.532883",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 1,
+    "filtered_shorts": 1,
+    "processed_shorts": 1,
+    "top_ranked_shorts": 1
+  },
+  "summary": {
+    "total_shorts": 1,
+    "total_views": 2869051,
+    "total_likes": 31580,
+    "avg_engagement_rate": 0.011,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+      {
+        "video_id": "ND8sQjxDJoY",
+        "title": "Let’s Brush with JJ! 😁✨ #cocomelon #learning",
+        "url": "https://www.youtube.com/watch?v=ND8sQjxDJoY",
+        "channel": "@CrayolaCrewCartoons",
+        "views": 2869051,
+        "likes": 31580,
+        "comments": 0,
+        "duration": 18,
+        "upload_date": "20260318",
+        "upload_datetime": "2026-03-18T00:00:00+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/ND8sQjxDJoY/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYUiBfKGUwDw==&rs=AOn4CLDqV0xhW3FOpt-nbeQ-X8Qc87aa9A",
+        "description": "Subscribe for new videos every week!\nhttps://www.youtube.com/c/CoComelon?sub_confirmation=1\n\nMusic available on all major streaming platforms now: https://cocomelon.lnk.to/TheCompleteCollectionYT!DSC 🍉 \nCoComelon Newsletter - Sign up for the CoCoClub newsletter to access exclusive content, giveaways, and more! https://lnk.to/CCMNews\nWatch our playlists: \nFamily Fun\nhttps://www.youtube.com/watch?v=ohHYABXMqUQ&list=PLT1rvk7Trkw7odS3tPR-3vMf8CuMJN5gP\nKids Songs by CoComelon\nhttps://www.youtube.com/",
+        "views_per_hour": 3300.3261,
+        "scene_description": "The video opens in a bright, colorful bathroom where a cheerful baby and a caregiver prepare to brush their teeth. The baby, wearing a green onesie with playful patterns, holds a toothbrush while energetic music plays in the background. The caregiver, with a friendly demeanor and a striped shirt, guides the brushing process. Throughout the short, both characters exhibit joyful expressions, emphasizing a fun learning experience about dental hygiene. The scene transitions smoothly from preparation to active tooth brushing, showcasing their engagement with humor and cheerful interactions. The bright colors and animated style create an inviting atmosphere that appeals to young children.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with a countdown, engaging viewers immediately as the characters get ready to brush their teeth. In the middle segment, the caregiver encourages the baby, creating a rhythm of interaction that highlights the importance of dental care. As the video progresses, both characters brush their teeth together, solidifying a shared activity that emphasizes positivity and teamwork. The ending features smiles and laughter, providing a joyful resolution that reinforces the main teaching point of tooth brushing, resulting in an emotional and encouraging atmosphere.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The video opens with a close-up of the caregiver and baby, setting an inviting scene. The countdown creates anticipation and immediately engages the audience.",
+            "Beat 2 [3-7s]: As the characters begin brushing, the visuals shift to show the toothbrushes and toothpaste, emphasizing action. The upbeat music enhances the audience's excitement.",
+            "Beat 3 [7-12s]: The animation escalates as both characters brush with enthusiasm, showcasing their fun expressions. Expectation builds as they demonstrate proper brushing technique.",
+            "Beat 4 [12-20s]: The video concludes with smiles and celebration as they finish brushing. This positive payoff leaves the audience happy and reinforces the importance of dental hygiene."
+          ],
+          "shot_composition": "The animation employs a mix of medium-wide shots to capture both characters’ actions and close-ups for expressions. The camera stays relatively static but moves slightly to follow the characters’ movements, enhancing engagement. Each shot maintains a lighthearted visual style, complementing the upbeat nature of the content.",
+          "editing_and_pacing": "The cuts are quick and rhythmical, matching the upbeat audio. Transitioning between shots of the characters brushing creates a lively pace, encouraging retention. The speed maintains viewer interest without overwhelming them.",
+          "on_screen_text_and_graphics": "There is no explicit text overlay, allowing the visuals and voiceover to dominate. Simple graphics may appear with each action, visually engaging the viewer without detracting from the main focus.",
+          "audio_and_voice_pattern": "The upbeat music establishes a fun atmosphere. The voiceover features a playful and encouraging tone, synced perfectly with the actions of the characters. The rhythm of the vocal delivery matches the energetic pace of tooth brushing, enhancing viewer enjoyment.",
+          "recreation_blueprint": [
+            "1. Develop a colorful, engaging setting (like a bathroom) for a relatable context.",
+            "2. Create characters that exhibit energetic and cheerful personalities to attract kids.",
+            "3. Write a script that incorporates a countdown and encourages participation.",
+            "4. Use lively music to set an upbeat tone throughout the video.",
+            "5. Employ quick cuts and choreographed movements to keep the pacing engaging.",
+            "6. Focus on positive reinforcement in both visuals and voiceovers to promote learning."
+          ]
+        },
+        "hook": "Join us in brushing our teeth for healthy smiles!",
+        "hook_style": "tutorial",
+        "niche": "education",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "fast",
+        "has_trending_audio": true,
+        "cta_present": true,
+        "estimated_retention": "83%",
+        "strengths": [
+          "Engaging and relatable content for children and caregivers.",
+          "Joyful characters encourage positive behavior through fun interactions.",
+          "Clear educational message about dental hygiene is effectively communicated."
+        ],
+        "weaknesses": [
+          "Lacks explicit text for additional learning support.",
+          "Limited age adaptability for broader audiences."
+        ],
+        "replication_tips": "1. Use bright colors and lively animations to create an inviting atmosphere. 2. Incorporate rhythmic audio and upbeat interactions to keep young viewers engaged.",
+        "transcript": "Okay. Ready? 3 2 1. Let's brush our teeth. Keep going. Let's get those teeth nice and clean. Ta. Good job.",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 106,
+        "viral_score": 3300.33,
+        "engagement_rate": 0.011007
+      }
+    ],
+    "niche_groups": {
+      "education": {
+        "count": 1,
+        "total_views": 2869051,
+        "avg_viral_score": 3300.33,
+        "top_short": {
+          "video_id": "ND8sQjxDJoY",
+          "title": "Let’s Brush with JJ! 😁✨ #cocomelon #learning",
+          "url": "https://www.youtube.com/watch?v=ND8sQjxDJoY",
+          "channel": "@CrayolaCrewCartoons",
+          "views": 2869051,
+          "likes": 31580,
+          "comments": 0,
+          "duration": 18,
+          "upload_date": "20260318",
+          "upload_datetime": "2026-03-18T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/ND8sQjxDJoY/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYUiBfKGUwDw==&rs=AOn4CLDqV0xhW3FOpt-nbeQ-X8Qc87aa9A",
+          "description": "Subscribe for new videos every week!\nhttps://www.youtube.com/c/CoComelon?sub_confirmation=1\n\nMusic available on all major streaming platforms now: https://cocomelon.lnk.to/TheCompleteCollectionYT!DSC 🍉 \nCoComelon Newsletter - Sign up for the CoCoClub newsletter to access exclusive content, giveaways, and more! https://lnk.to/CCMNews\nWatch our playlists: \nFamily Fun\nhttps://www.youtube.com/watch?v=ohHYABXMqUQ&list=PLT1rvk7Trkw7odS3tPR-3vMf8CuMJN5gP\nKids Songs by CoComelon\nhttps://www.youtube.com/",
+          "views_per_hour": 3300.3261,
+          "scene_description": "The video opens in a bright, colorful bathroom where a cheerful baby and a caregiver prepare to brush their teeth. The baby, wearing a green onesie with playful patterns, holds a toothbrush while energetic music plays in the background. The caregiver, with a friendly demeanor and a striped shirt, guides the brushing process. Throughout the short, both characters exhibit joyful expressions, emphasizing a fun learning experience about dental hygiene. The scene transitions smoothly from preparation to active tooth brushing, showcasing their engagement with humor and cheerful interactions. The bright colors and animated style create an inviting atmosphere that appeals to young children.",
+          "detailed_video_analysis": {
+            "story_arc": "The short begins with a countdown, engaging viewers immediately as the characters get ready to brush their teeth. In the middle segment, the caregiver encourages the baby, creating a rhythm of interaction that highlights the importance of dental care. As the video progresses, both characters brush their teeth together, solidifying a shared activity that emphasizes positivity and teamwork. The ending features smiles and laughter, providing a joyful resolution that reinforces the main teaching point of tooth brushing, resulting in an emotional and encouraging atmosphere.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: The video opens with a close-up of the caregiver and baby, setting an inviting scene. The countdown creates anticipation and immediately engages the audience.",
+              "Beat 2 [3-7s]: As the characters begin brushing, the visuals shift to show the toothbrushes and toothpaste, emphasizing action. The upbeat music enhances the audience's excitement.",
+              "Beat 3 [7-12s]: The animation escalates as both characters brush with enthusiasm, showcasing their fun expressions. Expectation builds as they demonstrate proper brushing technique.",
+              "Beat 4 [12-20s]: The video concludes with smiles and celebration as they finish brushing. This positive payoff leaves the audience happy and reinforces the importance of dental hygiene."
+            ],
+            "shot_composition": "The animation employs a mix of medium-wide shots to capture both characters’ actions and close-ups for expressions. The camera stays relatively static but moves slightly to follow the characters’ movements, enhancing engagement. Each shot maintains a lighthearted visual style, complementing the upbeat nature of the content.",
+            "editing_and_pacing": "The cuts are quick and rhythmical, matching the upbeat audio. Transitioning between shots of the characters brushing creates a lively pace, encouraging retention. The speed maintains viewer interest without overwhelming them.",
+            "on_screen_text_and_graphics": "There is no explicit text overlay, allowing the visuals and voiceover to dominate. Simple graphics may appear with each action, visually engaging the viewer without detracting from the main focus.",
+            "audio_and_voice_pattern": "The upbeat music establishes a fun atmosphere. The voiceover features a playful and encouraging tone, synced perfectly with the actions of the characters. The rhythm of the vocal delivery matches the energetic pace of tooth brushing, enhancing viewer enjoyment.",
+            "recreation_blueprint": [
+              "1. Develop a colorful, engaging setting (like a bathroom) for a relatable context.",
+              "2. Create characters that exhibit energetic and cheerful personalities to attract kids.",
+              "3. Write a script that incorporates a countdown and encourages participation.",
+              "4. Use lively music to set an upbeat tone throughout the video.",
+              "5. Employ quick cuts and choreographed movements to keep the pacing engaging.",
+              "6. Focus on positive reinforcement in both visuals and voiceovers to promote learning."
+            ]
+          },
+          "hook": "Join us in brushing our teeth for healthy smiles!",
+          "hook_style": "tutorial",
+          "niche": "education",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": true,
+          "cta_present": true,
+          "estimated_retention": "83%",
+          "strengths": [
+            "Engaging and relatable content for children and caregivers.",
+            "Joyful characters encourage positive behavior through fun interactions.",
+            "Clear educational message about dental hygiene is effectively communicated."
+          ],
+          "weaknesses": [
+            "Lacks explicit text for additional learning support.",
+            "Limited age adaptability for broader audiences."
+          ],
+          "replication_tips": "1. Use bright colors and lively animations to create an inviting atmosphere. 2. Incorporate rhythmic audio and upbeat interactions to keep young viewers engaged.",
+          "transcript": "Okay. Ready? 3 2 1. Let's brush our teeth. Keep going. Let's get those teeth nice and clean. Ta. Good job.",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 106,
+          "viral_score": 3300.33,
+          "engagement_rate": 0.011007
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "tutorial",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "joy",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "ND8sQjxDJoY",
+      "title": "Let’s Brush with JJ! 😁✨ #cocomelon #learning",
+      "url": "https://www.youtube.com/watch?v=ND8sQjxDJoY",
+      "channel": "@CrayolaCrewCartoons",
+      "views": 2869051,
+      "likes": 31580,
+      "comments": 0,
+      "duration": 18,
+      "upload_date": "20260318",
+      "upload_datetime": "2026-03-18T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ND8sQjxDJoY/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYUiBfKGUwDw==&rs=AOn4CLDqV0xhW3FOpt-nbeQ-X8Qc87aa9A",
+      "description": "Subscribe for new videos every week!\nhttps://www.youtube.com/c/CoComelon?sub_confirmation=1\n\nMusic available on all major streaming platforms now: https://cocomelon.lnk.to/TheCompleteCollectionYT!DSC 🍉 \nCoComelon Newsletter - Sign up for the CoCoClub newsletter to access exclusive content, giveaways, and more! https://lnk.to/CCMNews\nWatch our playlists: \nFamily Fun\nhttps://www.youtube.com/watch?v=ohHYABXMqUQ&list=PLT1rvk7Trkw7odS3tPR-3vMf8CuMJN5gP\nKids Songs by CoComelon\nhttps://www.youtube.com/",
+      "views_per_hour": 3300.3261,
+      "scene_description": "The video opens in a bright, colorful bathroom where a cheerful baby and a caregiver prepare to brush their teeth. The baby, wearing a green onesie with playful patterns, holds a toothbrush while energetic music plays in the background. The caregiver, with a friendly demeanor and a striped shirt, guides the brushing process. Throughout the short, both characters exhibit joyful expressions, emphasizing a fun learning experience about dental hygiene. The scene transitions smoothly from preparation to active tooth brushing, showcasing their engagement with humor and cheerful interactions. The bright colors and animated style create an inviting atmosphere that appeals to young children.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with a countdown, engaging viewers immediately as the characters get ready to brush their teeth. In the middle segment, the caregiver encourages the baby, creating a rhythm of interaction that highlights the importance of dental care. As the video progresses, both characters brush their teeth together, solidifying a shared activity that emphasizes positivity and teamwork. The ending features smiles and laughter, providing a joyful resolution that reinforces the main teaching point of tooth brushing, resulting in an emotional and encouraging atmosphere.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The video opens with a close-up of the caregiver and baby, setting an inviting scene. The countdown creates anticipation and immediately engages the audience.",
+          "Beat 2 [3-7s]: As the characters begin brushing, the visuals shift to show the toothbrushes and toothpaste, emphasizing action. The upbeat music enhances the audience's excitement.",
+          "Beat 3 [7-12s]: The animation escalates as both characters brush with enthusiasm, showcasing their fun expressions. Expectation builds as they demonstrate proper brushing technique.",
+          "Beat 4 [12-20s]: The video concludes with smiles and celebration as they finish brushing. This positive payoff leaves the audience happy and reinforces the importance of dental hygiene."
+        ],
+        "shot_composition": "The animation employs a mix of medium-wide shots to capture both characters’ actions and close-ups for expressions. The camera stays relatively static but moves slightly to follow the characters’ movements, enhancing engagement. Each shot maintains a lighthearted visual style, complementing the upbeat nature of the content.",
+        "editing_and_pacing": "The cuts are quick and rhythmical, matching the upbeat audio. Transitioning between shots of the characters brushing creates a lively pace, encouraging retention. The speed maintains viewer interest without overwhelming them.",
+        "on_screen_text_and_graphics": "There is no explicit text overlay, allowing the visuals and voiceover to dominate. Simple graphics may appear with each action, visually engaging the viewer without detracting from the main focus.",
+        "audio_and_voice_pattern": "The upbeat music establishes a fun atmosphere. The voiceover features a playful and encouraging tone, synced perfectly with the actions of the characters. The rhythm of the vocal delivery matches the energetic pace of tooth brushing, enhancing viewer enjoyment.",
+        "recreation_blueprint": [
+          "1. Develop a colorful, engaging setting (like a bathroom) for a relatable context.",
+          "2. Create characters that exhibit energetic and cheerful personalities to attract kids.",
+          "3. Write a script that incorporates a countdown and encourages participation.",
+          "4. Use lively music to set an upbeat tone throughout the video.",
+          "5. Employ quick cuts and choreographed movements to keep the pacing engaging.",
+          "6. Focus on positive reinforcement in both visuals and voiceovers to promote learning."
+        ]
+      },
+      "hook": "Join us in brushing our teeth for healthy smiles!",
+      "hook_style": "tutorial",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": true,
+      "estimated_retention": "83%",
+      "strengths": [
+        "Engaging and relatable content for children and caregivers.",
+        "Joyful characters encourage positive behavior through fun interactions.",
+        "Clear educational message about dental hygiene is effectively communicated."
+      ],
+      "weaknesses": [
+        "Lacks explicit text for additional learning support.",
+        "Limited age adaptability for broader audiences."
+      ],
+      "replication_tips": "1. Use bright colors and lively animations to create an inviting atmosphere. 2. Incorporate rhythmic audio and upbeat interactions to keep young viewers engaged.",
+      "transcript": "Okay. Ready? 3 2 1. Let's brush our teeth. Keep going. Let's get those teeth nice and clean. Ta. Good job.",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 106,
+      "viral_score": 3300.33,
+      "engagement_rate": 0.011007
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-04-22T16:48:13.952248",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 1,
+    "filtered_shorts": 1,
+    "processed_shorts": 1,
+    "top_ranked_shorts": 1
+  },
+  "summary": {
+    "total_shorts": 1,
+    "total_views": 1722581219,
+    "total_likes": 16982821,
+    "avg_engagement_rate": 0.0099,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+      {
+        "video_id": "zpqmF24SjaU",
+        "title": "Bubble Gum Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+        "url": "https://www.youtube.com/watch?v=zpqmF24SjaU",
+        "channel": "@videogyanshows",
+        "views": 1722581219,
+        "likes": 16982821,
+        "comments": 0,
+        "duration": 54,
+        "upload_date": "20230226",
+        "upload_datetime": "2023-02-26T00:00:00+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/zpqmF24SjaU/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBHKD4wDw==&rs=AOn4CLA4tJetS36Lf-RQeqTL0vmJk_wlxQ",
+        "description": "🎥 Subscribe Now for more funny shorts! →  https://www.youtube.com/channel/UCCc1DMB-AcOssKJ7KweLXBg?sub_confirmation=1\n\n🌟 Welcome to Videogyan Shows Shorts — Funny Cartoon Animation For Kids! 🌟\n\nWatch quick, funny 3D animated shorts from your favorite characters! We bring you slapstick comedy, funny kids moments, and family-friendly entertainment designed for babies, toddlers, and preschoolers!\n\nMeet Our Characters:\n\n😂 TooToo Boy: Naughty pranks & hilarious fails\n\n🐼 Zool Babies: Adorable babies o",
+        "views_per_hour": 62332.6317,
+        "scene_description": "The short features two animated characters, a boy and a baby, in a vibrant urban setting with a reddish brick wall. The boy is seen chewing bubble gum, attempting to blow a bubble, leading to comedic tension as it grows larger. The narrative focuses on fun, interaction, and the innocent curiosity of children, highlighted by bright colors and playful animation. As the story unfolds, the baby character expresses excitement, culminating in a comedic moment surrounding the gum. The visuals are engaging, with dynamic expressions and movement, maintaining a cheerful atmosphere throughout.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with the boy attempting to blow a bubble with his gum, capturing attention with his exaggerated expressions and playful personality. In the middle, the baby character enters the scene, showing curiosity and excitement about the gum, creating a connection between the characters and escalating the narrative tension. The climax occurs when the boy successfully blows a large bubble, leading to humorous reactions. The ending features a friendly interaction between the two characters, resolving any tension and emphasizing the playful nature of their relationship.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The boy leans against a wall, blowing a bubble as the introduction captures viewers' attention with his focus and childlike determination.",
+            "Beat 2 [3-7s]: The camera shifts to the baby, whose expressive face engages the audience, enhancing connection and raising curiosity about the interaction.",
+            "Beat 3 [7-12s]: The baby reacts enthusiastically to the gum, escalating the fun atmosphere and building anticipation for a humorous outcome.",
+            "Beat 4 [12-20s]: The boy's final bubble-blowing attempt leads to a comic moment, eliciting laughter and satisfaction as the emotional payoff is delivered."
+          ],
+          "shot_composition": "The animation utilizes medium shots to focus on character expressions, with occasional close-ups during key moments. The camera maintains a steady frame, allowing characters’ movements to guide emotional narrative shifts.",
+          "editing_and_pacing": "The editing rhythm is brisk, with quick cuts during comedic beats and smoother transitions during dialogues, enhancing the playful vibe. Pacing allows moments for laughter while keeping an energetic flow.",
+          "on_screen_text_and_graphics": "Text overlays appear at the beginning, establishing the episode’s title, and playful graphics highlight character antics, enhancing engagement without overwhelming the visuals.",
+          "audio_and_voice_pattern": "Cheerful, upbeat background music accompanies dialogues, syncing with animated actions, while character expressions employ voiceovers that maintain a lively cadence.",
+          "recreation_blueprint": [
+            "1. Create dynamic, colorful characters with playful expressions.",
+            "2. Establish a simple urban setting to enhance relatability.",
+            "3. Introduce a comedic element (like bubble gum) early on.",
+            "4. Utilize quick pacing and humorous audio to build energy.",
+            "5. Focus on character interactions to enhance emotional engagement.",
+            "6. End with a lighthearted resolution that reinforces the playful atmosphere."
+          ]
+        },
+        "hook": "Can a bubble of gum lead to a fun friendship?",
+        "hook_style": "curiosity",
+        "niche": "comedy",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "fast",
+        "has_trending_audio": false,
+        "cta_present": false,
+        "estimated_retention": "82%",
+        "strengths": [
+          "Engaging character dynamics and expressions",
+          "Bright, vibrant visuals that attract young audiences",
+          "Effective comedic timing and humor"
+        ],
+        "weaknesses": [
+          "No direct call-to-action",
+          "Limited narrative complexity"
+        ],
+        "replication_tips": "1. Use characters with distinct, exaggerated traits to enhance humor. 2. Maintain a lively pace to keep young viewers engaged.",
+        "transcript": "Oh\nOh",
+        "transcript_source": "whisper",
+        "transcript_available": true,
+        "transcript_char_count": 5,
+        "viral_score": 62332.63,
+        "engagement_rate": 0.009859
+      }
+    ],
+    "niche_groups": {
+      "comedy": {
+        "count": 1,
+        "total_views": 1722581219,
+        "avg_viral_score": 62332.63,
+        "top_short": {
+          "video_id": "zpqmF24SjaU",
+          "title": "Bubble Gum Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+          "url": "https://www.youtube.com/watch?v=zpqmF24SjaU",
+          "channel": "@videogyanshows",
+          "views": 1722581219,
+          "likes": 16982821,
+          "comments": 0,
+          "duration": 54,
+          "upload_date": "20230226",
+          "upload_datetime": "2023-02-26T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/zpqmF24SjaU/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBHKD4wDw==&rs=AOn4CLA4tJetS36Lf-RQeqTL0vmJk_wlxQ",
+          "description": "🎥 Subscribe Now for more funny shorts! →  https://www.youtube.com/channel/UCCc1DMB-AcOssKJ7KweLXBg?sub_confirmation=1\n\n🌟 Welcome to Videogyan Shows Shorts — Funny Cartoon Animation For Kids! 🌟\n\nWatch quick, funny 3D animated shorts from your favorite characters! We bring you slapstick comedy, funny kids moments, and family-friendly entertainment designed for babies, toddlers, and preschoolers!\n\nMeet Our Characters:\n\n😂 TooToo Boy: Naughty pranks & hilarious fails\n\n🐼 Zool Babies: Adorable babies o",
+          "views_per_hour": 62332.6317,
+          "scene_description": "The short features two animated characters, a boy and a baby, in a vibrant urban setting with a reddish brick wall. The boy is seen chewing bubble gum, attempting to blow a bubble, leading to comedic tension as it grows larger. The narrative focuses on fun, interaction, and the innocent curiosity of children, highlighted by bright colors and playful animation. As the story unfolds, the baby character expresses excitement, culminating in a comedic moment surrounding the gum. The visuals are engaging, with dynamic expressions and movement, maintaining a cheerful atmosphere throughout.",
+          "detailed_video_analysis": {
+            "story_arc": "The short begins with the boy attempting to blow a bubble with his gum, capturing attention with his exaggerated expressions and playful personality. In the middle, the baby character enters the scene, showing curiosity and excitement about the gum, creating a connection between the characters and escalating the narrative tension. The climax occurs when the boy successfully blows a large bubble, leading to humorous reactions. The ending features a friendly interaction between the two characters, resolving any tension and emphasizing the playful nature of their relationship.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: The boy leans against a wall, blowing a bubble as the introduction captures viewers' attention with his focus and childlike determination.",
+              "Beat 2 [3-7s]: The camera shifts to the baby, whose expressive face engages the audience, enhancing connection and raising curiosity about the interaction.",
+              "Beat 3 [7-12s]: The baby reacts enthusiastically to the gum, escalating the fun atmosphere and building anticipation for a humorous outcome.",
+              "Beat 4 [12-20s]: The boy's final bubble-blowing attempt leads to a comic moment, eliciting laughter and satisfaction as the emotional payoff is delivered."
+            ],
+            "shot_composition": "The animation utilizes medium shots to focus on character expressions, with occasional close-ups during key moments. The camera maintains a steady frame, allowing characters’ movements to guide emotional narrative shifts.",
+            "editing_and_pacing": "The editing rhythm is brisk, with quick cuts during comedic beats and smoother transitions during dialogues, enhancing the playful vibe. Pacing allows moments for laughter while keeping an energetic flow.",
+            "on_screen_text_and_graphics": "Text overlays appear at the beginning, establishing the episode’s title, and playful graphics highlight character antics, enhancing engagement without overwhelming the visuals.",
+            "audio_and_voice_pattern": "Cheerful, upbeat background music accompanies dialogues, syncing with animated actions, while character expressions employ voiceovers that maintain a lively cadence.",
+            "recreation_blueprint": [
+              "1. Create dynamic, colorful characters with playful expressions.",
+              "2. Establish a simple urban setting to enhance relatability.",
+              "3. Introduce a comedic element (like bubble gum) early on.",
+              "4. Utilize quick pacing and humorous audio to build energy.",
+              "5. Focus on character interactions to enhance emotional engagement.",
+              "6. End with a lighthearted resolution that reinforces the playful atmosphere."
+            ]
+          },
+          "hook": "Can a bubble of gum lead to a fun friendship?",
+          "hook_style": "curiosity",
+          "niche": "comedy",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": false,
+          "cta_present": false,
+          "estimated_retention": "82%",
+          "strengths": [
+            "Engaging character dynamics and expressions",
+            "Bright, vibrant visuals that attract young audiences",
+            "Effective comedic timing and humor"
+          ],
+          "weaknesses": [
+            "No direct call-to-action",
+            "Limited narrative complexity"
+          ],
+          "replication_tips": "1. Use characters with distinct, exaggerated traits to enhance humor. 2. Maintain a lively pace to keep young viewers engaged.",
+          "transcript": "Oh\nOh",
+          "transcript_source": "whisper",
+          "transcript_available": true,
+          "transcript_char_count": 5,
+          "viral_score": 62332.63,
+          "engagement_rate": 0.009859
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "curiosity",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "joy",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "zpqmF24SjaU",
+      "title": "Bubble Gum Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+      "url": "https://www.youtube.com/watch?v=zpqmF24SjaU",
+      "channel": "@videogyanshows",
+      "views": 1722581219,
+      "likes": 16982821,
+      "comments": 0,
+      "duration": 54,
+      "upload_date": "20230226",
+      "upload_datetime": "2023-02-26T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zpqmF24SjaU/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBHKD4wDw==&rs=AOn4CLA4tJetS36Lf-RQeqTL0vmJk_wlxQ",
+      "description": "🎥 Subscribe Now for more funny shorts! →  https://www.youtube.com/channel/UCCc1DMB-AcOssKJ7KweLXBg?sub_confirmation=1\n\n🌟 Welcome to Videogyan Shows Shorts — Funny Cartoon Animation For Kids! 🌟\n\nWatch quick, funny 3D animated shorts from your favorite characters! We bring you slapstick comedy, funny kids moments, and family-friendly entertainment designed for babies, toddlers, and preschoolers!\n\nMeet Our Characters:\n\n😂 TooToo Boy: Naughty pranks & hilarious fails\n\n🐼 Zool Babies: Adorable babies o",
+      "views_per_hour": 62332.6317,
+      "scene_description": "The short features two animated characters, a boy and a baby, in a vibrant urban setting with a reddish brick wall. The boy is seen chewing bubble gum, attempting to blow a bubble, leading to comedic tension as it grows larger. The narrative focuses on fun, interaction, and the innocent curiosity of children, highlighted by bright colors and playful animation. As the story unfolds, the baby character expresses excitement, culminating in a comedic moment surrounding the gum. The visuals are engaging, with dynamic expressions and movement, maintaining a cheerful atmosphere throughout.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with the boy attempting to blow a bubble with his gum, capturing attention with his exaggerated expressions and playful personality. In the middle, the baby character enters the scene, showing curiosity and excitement about the gum, creating a connection between the characters and escalating the narrative tension. The climax occurs when the boy successfully blows a large bubble, leading to humorous reactions. The ending features a friendly interaction between the two characters, resolving any tension and emphasizing the playful nature of their relationship.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The boy leans against a wall, blowing a bubble as the introduction captures viewers' attention with his focus and childlike determination.",
+          "Beat 2 [3-7s]: The camera shifts to the baby, whose expressive face engages the audience, enhancing connection and raising curiosity about the interaction.",
+          "Beat 3 [7-12s]: The baby reacts enthusiastically to the gum, escalating the fun atmosphere and building anticipation for a humorous outcome.",
+          "Beat 4 [12-20s]: The boy's final bubble-blowing attempt leads to a comic moment, eliciting laughter and satisfaction as the emotional payoff is delivered."
+        ],
+        "shot_composition": "The animation utilizes medium shots to focus on character expressions, with occasional close-ups during key moments. The camera maintains a steady frame, allowing characters’ movements to guide emotional narrative shifts.",
+        "editing_and_pacing": "The editing rhythm is brisk, with quick cuts during comedic beats and smoother transitions during dialogues, enhancing the playful vibe. Pacing allows moments for laughter while keeping an energetic flow.",
+        "on_screen_text_and_graphics": "Text overlays appear at the beginning, establishing the episode’s title, and playful graphics highlight character antics, enhancing engagement without overwhelming the visuals.",
+        "audio_and_voice_pattern": "Cheerful, upbeat background music accompanies dialogues, syncing with animated actions, while character expressions employ voiceovers that maintain a lively cadence.",
+        "recreation_blueprint": [
+          "1. Create dynamic, colorful characters with playful expressions.",
+          "2. Establish a simple urban setting to enhance relatability.",
+          "3. Introduce a comedic element (like bubble gum) early on.",
+          "4. Utilize quick pacing and humorous audio to build energy.",
+          "5. Focus on character interactions to enhance emotional engagement.",
+          "6. End with a lighthearted resolution that reinforces the playful atmosphere."
+        ]
+      },
+      "hook": "Can a bubble of gum lead to a fun friendship?",
+      "hook_style": "curiosity",
+      "niche": "comedy",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "82%",
+      "strengths": [
+        "Engaging character dynamics and expressions",
+        "Bright, vibrant visuals that attract young audiences",
+        "Effective comedic timing and humor"
+      ],
+      "weaknesses": [
+        "No direct call-to-action",
+        "Limited narrative complexity"
+      ],
+      "replication_tips": "1. Use characters with distinct, exaggerated traits to enhance humor. 2. Maintain a lively pace to keep young viewers engaged.",
+      "transcript": "Oh\nOh",
+      "transcript_source": "whisper",
+      "transcript_available": true,
+      "transcript_char_count": 5,
+      "viral_score": 62332.63,
+      "engagement_rate": 0.009859
+    }
+  ]
+}

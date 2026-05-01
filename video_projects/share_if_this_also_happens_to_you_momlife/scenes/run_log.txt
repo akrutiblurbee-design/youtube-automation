@@ -1,0 +1,9 @@
+Run     : 2026-04-23 17:44:46
+Model   : gemini-2.5-flash-image
+Scenes  : 4
+----------------------------------------
+✅ scene_001 -> scene_001.png
+✅ scene_002 -> scene_002.png
+✅ scene_003 -> scene_003.png
+✅ scene_004 -> scene_004.png
+✅ thumbnail -> thumbnail_youtube_shorts.png

@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-04-23T16:48:19.002224",
+  "requested_model": "veo-3.1-lite-generate-preview",
+  "model": "veo-3.1-lite-generate-preview",
+  "video_id": "y8kneKeNyCI",
+  "frames_dir": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/scenes",
+  "prompts_file": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/prompts/scene_prompts_20260423_154441.txt",
+  "settings": {
+    "duration_seconds": 6,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio_requested": true,
+    "poll_seconds": 12
+  },
+  "clips": [
+    {
+      "scene_number": 1,
+      "frame": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/scenes/scene_001.png",
+      "clip": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/clips/clip_scene_001.mp4",
+      "prompt": "Title: Opening Dance Time Range: 0s-3s The scene opens with Liya and a friend on a colorful round platform, surrounded by a bright beach setting. The sun shines brightly overhead, casting playful shadows. Liya and her friend are engaged in a fun dance, joyfully moving their arms and giggling. The vibrant colors of their beach attire pop against the blue sky, creating an inviting atmosphere. The camera is positioned at a medium shot, capturing their cheerful expressions and dynamic movements, setting an energetic tone for the video. Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic.. Avoid: Avoid dark colors and negative emotions..",
+      "model": "veo-3.1-generate-preview",
+      "generate_audio": false,
+      "operation_name": "models/veo-3.1-generate-preview/operations/8pgm4setdsg7",
+      "attempted_models": [
+        "veo-3.1-lite-generate-preview",
+        "veo-3.1-generate-preview"
+      ],
+      "status": "ok"
+    },
+    {
+      "scene_number": 2,
+      "frame": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/scenes/scene_002.png",
+      "clip": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/clips/clip_scene_002.mp4",
+      "prompt": "Title: Sunny Friends Join Time Range: 3s-7s Continuing from the previous scene, a cheerful sun character bounces into view, radiating bright rays. More animated children join Liya and her friend, creating a lively dance circle. The camera shifts to a wide shot, showcasing the colorful beach props like inflatable beach balls and colorful umbrellas. The children express joy through synchronized dance moves, their laughter echoing in the background. The vibrant colors and upbeat rhythm enhance the playful mood, inviting viewers to join in the fun. Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic.. Avoid: Avoid dark colors and negative emotions..",
+      "model": "veo-3.1-generate-preview",
+      "generate_audio": false,
+      "operation_name": "models/veo-3.1-generate-preview/operations/qzz8ec58cvne",
+      "attempted_models": [
+        "veo-3.1-generate-preview"
+      ],
+      "status": "ok"
+    },
+    {
+      "scene_number": 3,
+      "frame": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/scenes/scene_003.png",
+      "clip": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/clips/clip_scene_003.mp4",
+      "prompt": "Title: Belly Button Fun Time Range: 7s-10s The focus shifts to Liya and her friends as they humorously dance while pointing to their bellies. The camera zooms in for a close-up, capturing their animated expressions and exaggerated movements. Colorful musical notes float around them, emphasizing the rhythm of the catchy song. The background features a bright blue sky with fluffy white clouds, enhancing the joyful atmosphere. The children giggle as they sing about their bellies, creating an engaging moment that encourages viewer participation. Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic.. Avoid: Avoid dark colors and negative emotions..",
+      "model": "veo-3.1-generate-preview",
+      "generate_audio": false,
+      "operation_name": "models/veo-3.1-generate-preview/operations/rwsayx776j70",
+      "attempted_models": [
+        "veo-3.1-generate-preview"
+      ],
+      "status": "ok"
+    },
+    {
+      "scene_number": 4,
+      "frame": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/scenes/scene_004.png",
+      "clip": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/clips/clip_scene_004.mp4",
+      "prompt": "Title: Group Dance Time Range: 10s-12s The scene transitions to a medium shot of all the children dancing together in a circle, their movements synchronized and full of energy. The beach setting is filled with colorful props like sandcastles and beach toys. The sun character beams down, adding to the joyful ambiance. Laughter and cheerful singing fill the air, creating a sense of community and fun. The camera captures the vibrant colors of their outfits, enhancing the playful mood as they continue to sing and dance about their bellies. Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic.. Avoid: Avoid dark colors and negative emotions..",
+      "model": "veo-3.1-generate-preview",
+      "generate_audio": false,
+      "operation_name": "models/veo-3.1-generate-preview/operations/yd2w6d630ayq",
+      "attempted_models": [
+        "veo-3.1-generate-preview"
+      ],
+      "status": "ok"
+    },
+    {
+      "scene_number": 5,
+      "frame": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/scenes/scene_005.png",
+      "clip": "video_projects/belly_button_song_dance_learn_about_the_body_cocomelon_shorts/clips/clip_scene_005.mp4",
+      "prompt": "Title: Belly Button Reveal Time Range: 12s-15s In a climactic moment, the children all point to their bellies, giggling and laughing. The camera zooms in for a close-up on their faces, showcasing their excitement and joy. Bright confetti falls from above, adding a festive touch to the scene. The background remains vibrant with beach elements, ensuring a cheerful atmosphere. The children sing the catchy phrase, their movements exaggerated and playful, creating a memorable and humorous moment that resonates with young viewers. Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic.. Avoid: Avoid dark colors and negative emotions.. [THUMBNAIL] Create a vibrant 9:16 thumbnail featuring Liya joyfully dancing with her hands on her belly, surrounded by colorful beach props. Use bright yellow and blue colors for contrast. The lighting should be warm and inviting, with a simple beach background. Ensure Liya's joyful expression is the focal point, with clean space for optional text overlay. Style continuity: Bright, playful 3D animation with a cheerful preschool aesthetic.. Avoid: Avoid dark colors and negative emotions..",
+      "model": "veo-3.1-generate-preview",
+      "generate_audio": false,
+      "operation_name": "models/veo-3.1-generate-preview/operations/dqtlvwe12rcr",
+      "attempted_models": [
+        "veo-3.1-generate-preview"
+      ],
+      "status": "ok"
+    }
+  ]
+}

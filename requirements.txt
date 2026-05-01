@@ -1,0 +1,12 @@
+fastapi
+google-genai
+gradio
+numpy
+openai
+pillow
+python-dotenv
+schedule
+sse-starlette
+torch
+transformers
+uvicorn

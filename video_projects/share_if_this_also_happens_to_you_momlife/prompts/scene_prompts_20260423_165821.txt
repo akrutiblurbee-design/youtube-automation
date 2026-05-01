@@ -1,0 +1,34 @@
+Video ID: dtqjilCM4ec
+Title: #Share if this also happens to you 😂 #momLife
+Source JSON: outputs/pipeline_output_20260423_142753.json
+Generated At: 2026-04-23T16:58:21.961413
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Colorful, cheerful 3D nursery-rhyme aesthetic.
+Global Negative Constraints: Avoid dark or scary themes.
+
+Scene-wise prompts:
+
+[SCENE 1]
+Title: Cozy Beginnings
+Time Range: 0s-3s
+In a bright, animated bedroom, a baby is snugly tucked under a vibrant quilt adorned with space-themed designs. The warm lighting creates a cozy atmosphere, while plush toys are scattered around. The camera captures a medium shot, focusing on the baby’s peaceful expression. Script cue: 'foreign [Music] [Music]' Style continuity: Colorful, cheerful 3D nursery-rhyme aesthetic.. Avoid: Avoid dark or scary themes..
+
+[SCENE 2]
+Title: Affectionate Kiss
+Time Range: 3s-7s
+The caregiver leans in for a gentle kiss, framed in a close-up that highlights the warmth of the moment. The background remains colorful and playful, with soft lighting enhancing the emotional connection. The baby giggles, creating a joyful ambiance. Script cue: 'foreign [Music] [Music]' Style continuity: Colorful, cheerful 3D nursery-rhyme aesthetic.. Avoid: Avoid dark or scary themes..
+
+[SCENE 3]
+Title: Playful Interaction
+Time Range: 7s-12s
+The baby reaches for a colorful drink bottle, showcasing their playful personality. The camera shifts to a medium shot, capturing the baby’s excited expression. Bright toys are in the background, and the lighting remains cheerful, emphasizing the fun. Script cue: 'foreign [Music] [Music]' Style continuity: Colorful, cheerful 3D nursery-rhyme aesthetic.. Avoid: Avoid dark or scary themes..
+
+[SCENE 4]
+Title: Joyful Laughter
+Time Range: 12s-20s
+The caregiver and baby share a fun moment, perhaps with the caregiver making silly faces. The scene features a wide shot that captures the entire colorful room, filled with laughter and joy. The lighting is bright, creating an inviting atmosphere. Script cue: 'foreign [Music] [Music]' Style continuity: Colorful, cheerful 3D nursery-rhyme aesthetic.. Avoid: Avoid dark or scary themes..
+
+[THUMBNAIL]
+Liya joyfully playing with a colorful toy in a bright bedroom, vibrant colors contrasting against a soft background. Emotion: happiness. Action: playful engagement. Vertical 9:16 composition with the headline 'Mom Moments!' placed at the bottom for readability. Style continuity: Colorful, cheerful 3D nursery-rhyme aesthetic.. Avoid: Avoid dark or scary themes..

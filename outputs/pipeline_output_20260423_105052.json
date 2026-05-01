@@ -1,0 +1,228 @@
+{
+  "generated_at": "2026-04-23T10:50:52.624133",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 1,
+    "filtered_shorts": 1,
+    "processed_shorts": 1,
+    "top_ranked_shorts": 1
+  },
+  "summary": {
+    "total_shorts": 1,
+    "total_views": 1515162,
+    "total_likes": 14566,
+    "avg_engagement_rate": 0.0096,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+      {
+        "video_id": "0zhY7lxKhLw",
+        "title": "Guess the ANIMAL sound at the farm🐮! Who says MOOO? #shorts #animalshorts",
+        "url": "https://www.youtube.com/watch?v=0zhY7lxKhLw",
+        "channel": "@CoComelon",
+        "views": 1515162,
+        "likes": 14566,
+        "comments": 0,
+        "duration": 31,
+        "upload_date": "20260419",
+        "upload_datetime": "2026-04-19T00:00:00+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/0zhY7lxKhLw/maxresdefault.jpg",
+        "description": "Can you guess which sound belongs to each farm animal? Let's learn with Boba and JJ! #learning #animals #cocomelon #kidslearning \nSubscribe for new videos every week!\nhttps://www.youtube.com/c/CoComelon?sub_confirmation=1\n\nMusic available on all major streaming platforms now:\n🍉 https://cocomelon.lnk.to/TheCompleteCollectionYT!DSC\n\nWatch our playlists: \nNew Kids Songs by CoComelon\nhttps://www.youtube.com/playlist?list=PLT1rvk7Trkw6-eCetnOs60kLGdmcHhyj0\n\nALL NEW CoComelon Animal Episodes! 🤩\nhttps:",
+        "views_per_hour": 14950.1,
+        "scene_description": "The short features a playful animated baby character named Boba exploring a vibrant and colorful farm setting. The animation includes a barn, windmill, and various animals. Each scene transitions smoothly as Boba interacts with animal toys, prompting questions about animal sounds. The visuals are bright and cheerful, enhancing the playful atmosphere. The progression leads from engaging with the crafts to the introduction of the animals and the sounds they make.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with Boba greeting the audience and introducing a new animal craft, establishing curiosity and engagement. In the middle, Boba interacts with various animals, asking what sounds they make, prompting viewers to participate. Tension builds as sounds are introduced, keeping the audience guessing. Finally, Boba answers the animal sound questions, providing a satisfying conclusion and inviting viewers to laugh along.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: Boba appears on-screen, introducing the opening element (animal craft) with a joyful demeanor, instantly engaging the audience.",
+            "Beat 2 [3-7s]: Visual shift to various colorful animal toys; audio of animal sounds begins, enhancing interactivity and promoting retention.",
+            "Beat 3 [7-12s]: Boba poses questions about animal sounds, escalating viewer involvement and curiosity about responses.",
+            "Beat 4 [12-20s]: The animal sounds are revealed in sequence, creating an emotional payoff as viewers can respond and relate to Boba's playful exploration."
+          ],
+          "shot_composition": "The animation frequently uses medium shots focused on Boba's expressions and actions, interspersed with wider shots of the farm setting. The smooth transitions and dynamic angles underscore Boba's interaction with the environment.",
+          "editing_and_pacing": "The cut rhythm is quick, with brief scenes that transition seamlessly, maintaining a medium-fast pacing. The upbeat tempo matches Boba's lively interaction, encouraging sustained viewer engagement.",
+          "on_screen_text_and_graphics": "No significant text overlays are used; the visual emphasis is on animation and sound. However, cheerful graphics and animations are featured when animal sounds are introduced, capturing attention.",
+          "audio_and_voice_pattern": "Cheerful music underscores the visuals, with Boba's voice providing a lively tone. The voiceover syncs well with the animal sounds, creating a harmonious interaction between audio and visuals.",
+          "recreation_blueprint": "1. Choose a vibrant, engaging farm setting for the animation. 2. Develop a character who can interact with various animals. 3. Create a series of fun questions related to animal sounds. 4. Use lively animations to illustrate each animal's sound with corresponding visuals. 5. Maintain a quick cut rhythm to enhance engagement. 6. Include cheerful background music that complements character dialogues."
+        },
+        "hook": "What noises do farm animals make? Let's find out!",
+        "hook_style": "question",
+        "niche": "education",
+        "format": "animation",
+        "primary_emotion": "curiosity",
+        "pacing": "medium",
+        "has_trending_audio": true,
+        "cta_present": true,
+        "estimated_retention": "80%",
+        "strengths": [
+          "Engaging and colorful animation captures attention.",
+          "Interactive questioning encourages viewer participation.",
+          "Fast-paced editing enhances viewer retention."
+        ],
+        "weaknesses": [
+          "Limited character development may miss deeper engagement.",
+          "Lack of narrative depth could limit repeat viewings."
+        ],
+        "replication_tips": "1. Incorporate interactive questions in relatable settings. 2. Use vibrant visuals and lively animation styles to sustain viewer interest.",
+        "transcript": "Hey, Boba! Let's meet the new animal craft!\nWhat's the way that's a little chocolate?\nWoo!\nAnd what noise does a little lamb make, Boba?\nAnd what noise does a chicken make?\nGo! Go!\nHa ha ha!",
+        "transcript_source": "whisper",
+        "transcript_available": true,
+        "transcript_char_count": 190,
+        "viral_score": 14950.1,
+        "engagement_rate": 0.009613
+      }
+    ],
+    "niche_groups": {
+      "education": {
+        "count": 1,
+        "total_views": 1515162,
+        "avg_viral_score": 14950.1,
+        "top_short": {
+          "video_id": "0zhY7lxKhLw",
+          "title": "Guess the ANIMAL sound at the farm🐮! Who says MOOO? #shorts #animalshorts",
+          "url": "https://www.youtube.com/watch?v=0zhY7lxKhLw",
+          "channel": "@CoComelon",
+          "views": 1515162,
+          "likes": 14566,
+          "comments": 0,
+          "duration": 31,
+          "upload_date": "20260419",
+          "upload_datetime": "2026-04-19T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/0zhY7lxKhLw/maxresdefault.jpg",
+          "description": "Can you guess which sound belongs to each farm animal? Let's learn with Boba and JJ! #learning #animals #cocomelon #kidslearning \nSubscribe for new videos every week!\nhttps://www.youtube.com/c/CoComelon?sub_confirmation=1\n\nMusic available on all major streaming platforms now:\n🍉 https://cocomelon.lnk.to/TheCompleteCollectionYT!DSC\n\nWatch our playlists: \nNew Kids Songs by CoComelon\nhttps://www.youtube.com/playlist?list=PLT1rvk7Trkw6-eCetnOs60kLGdmcHhyj0\n\nALL NEW CoComelon Animal Episodes! 🤩\nhttps:",
+          "views_per_hour": 14950.1,
+          "scene_description": "The short features a playful animated baby character named Boba exploring a vibrant and colorful farm setting. The animation includes a barn, windmill, and various animals. Each scene transitions smoothly as Boba interacts with animal toys, prompting questions about animal sounds. The visuals are bright and cheerful, enhancing the playful atmosphere. The progression leads from engaging with the crafts to the introduction of the animals and the sounds they make.",
+          "detailed_video_analysis": {
+            "story_arc": "The short begins with Boba greeting the audience and introducing a new animal craft, establishing curiosity and engagement. In the middle, Boba interacts with various animals, asking what sounds they make, prompting viewers to participate. Tension builds as sounds are introduced, keeping the audience guessing. Finally, Boba answers the animal sound questions, providing a satisfying conclusion and inviting viewers to laugh along.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: Boba appears on-screen, introducing the opening element (animal craft) with a joyful demeanor, instantly engaging the audience.",
+              "Beat 2 [3-7s]: Visual shift to various colorful animal toys; audio of animal sounds begins, enhancing interactivity and promoting retention.",
+              "Beat 3 [7-12s]: Boba poses questions about animal sounds, escalating viewer involvement and curiosity about responses.",
+              "Beat 4 [12-20s]: The animal sounds are revealed in sequence, creating an emotional payoff as viewers can respond and relate to Boba's playful exploration."
+            ],
+            "shot_composition": "The animation frequently uses medium shots focused on Boba's expressions and actions, interspersed with wider shots of the farm setting. The smooth transitions and dynamic angles underscore Boba's interaction with the environment.",
+            "editing_and_pacing": "The cut rhythm is quick, with brief scenes that transition seamlessly, maintaining a medium-fast pacing. The upbeat tempo matches Boba's lively interaction, encouraging sustained viewer engagement.",
+            "on_screen_text_and_graphics": "No significant text overlays are used; the visual emphasis is on animation and sound. However, cheerful graphics and animations are featured when animal sounds are introduced, capturing attention.",
+            "audio_and_voice_pattern": "Cheerful music underscores the visuals, with Boba's voice providing a lively tone. The voiceover syncs well with the animal sounds, creating a harmonious interaction between audio and visuals.",
+            "recreation_blueprint": "1. Choose a vibrant, engaging farm setting for the animation. 2. Develop a character who can interact with various animals. 3. Create a series of fun questions related to animal sounds. 4. Use lively animations to illustrate each animal's sound with corresponding visuals. 5. Maintain a quick cut rhythm to enhance engagement. 6. Include cheerful background music that complements character dialogues."
+          },
+          "hook": "What noises do farm animals make? Let's find out!",
+          "hook_style": "question",
+          "niche": "education",
+          "format": "animation",
+          "primary_emotion": "curiosity",
+          "pacing": "medium",
+          "has_trending_audio": true,
+          "cta_present": true,
+          "estimated_retention": "80%",
+          "strengths": [
+            "Engaging and colorful animation captures attention.",
+            "Interactive questioning encourages viewer participation.",
+            "Fast-paced editing enhances viewer retention."
+          ],
+          "weaknesses": [
+            "Limited character development may miss deeper engagement.",
+            "Lack of narrative depth could limit repeat viewings."
+          ],
+          "replication_tips": "1. Incorporate interactive questions in relatable settings. 2. Use vibrant visuals and lively animation styles to sustain viewer interest.",
+          "transcript": "Hey, Boba! Let's meet the new animal craft!\nWhat's the way that's a little chocolate?\nWoo!\nAnd what noise does a little lamb make, Boba?\nAnd what noise does a chicken make?\nGo! Go!\nHa ha ha!",
+          "transcript_source": "whisper",
+          "transcript_available": true,
+          "transcript_char_count": 190,
+          "viral_score": 14950.1,
+          "engagement_rate": 0.009613
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "question",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "curiosity",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "0zhY7lxKhLw",
+      "title": "Guess the ANIMAL sound at the farm🐮! Who says MOOO? #shorts #animalshorts",
+      "url": "https://www.youtube.com/watch?v=0zhY7lxKhLw",
+      "channel": "@CoComelon",
+      "views": 1515162,
+      "likes": 14566,
+      "comments": 0,
+      "duration": 31,
+      "upload_date": "20260419",
+      "upload_datetime": "2026-04-19T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0zhY7lxKhLw/maxresdefault.jpg",
+      "description": "Can you guess which sound belongs to each farm animal? Let's learn with Boba and JJ! #learning #animals #cocomelon #kidslearning \nSubscribe for new videos every week!\nhttps://www.youtube.com/c/CoComelon?sub_confirmation=1\n\nMusic available on all major streaming platforms now:\n🍉 https://cocomelon.lnk.to/TheCompleteCollectionYT!DSC\n\nWatch our playlists: \nNew Kids Songs by CoComelon\nhttps://www.youtube.com/playlist?list=PLT1rvk7Trkw6-eCetnOs60kLGdmcHhyj0\n\nALL NEW CoComelon Animal Episodes! 🤩\nhttps:",
+      "views_per_hour": 14950.1,
+      "scene_description": "The short features a playful animated baby character named Boba exploring a vibrant and colorful farm setting. The animation includes a barn, windmill, and various animals. Each scene transitions smoothly as Boba interacts with animal toys, prompting questions about animal sounds. The visuals are bright and cheerful, enhancing the playful atmosphere. The progression leads from engaging with the crafts to the introduction of the animals and the sounds they make.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with Boba greeting the audience and introducing a new animal craft, establishing curiosity and engagement. In the middle, Boba interacts with various animals, asking what sounds they make, prompting viewers to participate. Tension builds as sounds are introduced, keeping the audience guessing. Finally, Boba answers the animal sound questions, providing a satisfying conclusion and inviting viewers to laugh along.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: Boba appears on-screen, introducing the opening element (animal craft) with a joyful demeanor, instantly engaging the audience.",
+          "Beat 2 [3-7s]: Visual shift to various colorful animal toys; audio of animal sounds begins, enhancing interactivity and promoting retention.",
+          "Beat 3 [7-12s]: Boba poses questions about animal sounds, escalating viewer involvement and curiosity about responses.",
+          "Beat 4 [12-20s]: The animal sounds are revealed in sequence, creating an emotional payoff as viewers can respond and relate to Boba's playful exploration."
+        ],
+        "shot_composition": "The animation frequently uses medium shots focused on Boba's expressions and actions, interspersed with wider shots of the farm setting. The smooth transitions and dynamic angles underscore Boba's interaction with the environment.",
+        "editing_and_pacing": "The cut rhythm is quick, with brief scenes that transition seamlessly, maintaining a medium-fast pacing. The upbeat tempo matches Boba's lively interaction, encouraging sustained viewer engagement.",
+        "on_screen_text_and_graphics": "No significant text overlays are used; the visual emphasis is on animation and sound. However, cheerful graphics and animations are featured when animal sounds are introduced, capturing attention.",
+        "audio_and_voice_pattern": "Cheerful music underscores the visuals, with Boba's voice providing a lively tone. The voiceover syncs well with the animal sounds, creating a harmonious interaction between audio and visuals.",
+        "recreation_blueprint": "1. Choose a vibrant, engaging farm setting for the animation. 2. Develop a character who can interact with various animals. 3. Create a series of fun questions related to animal sounds. 4. Use lively animations to illustrate each animal's sound with corresponding visuals. 5. Maintain a quick cut rhythm to enhance engagement. 6. Include cheerful background music that complements character dialogues."
+      },
+      "hook": "What noises do farm animals make? Let's find out!",
+      "hook_style": "question",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "curiosity",
+      "pacing": "medium",
+      "has_trending_audio": true,
+      "cta_present": true,
+      "estimated_retention": "80%",
+      "strengths": [
+        "Engaging and colorful animation captures attention.",
+        "Interactive questioning encourages viewer participation.",
+        "Fast-paced editing enhances viewer retention."
+      ],
+      "weaknesses": [
+        "Limited character development may miss deeper engagement.",
+        "Lack of narrative depth could limit repeat viewings."
+      ],
+      "replication_tips": "1. Incorporate interactive questions in relatable settings. 2. Use vibrant visuals and lively animation styles to sustain viewer interest.",
+      "transcript": "Hey, Boba! Let's meet the new animal craft!\nWhat's the way that's a little chocolate?\nWoo!\nAnd what noise does a little lamb make, Boba?\nAnd what noise does a chicken make?\nGo! Go!\nHa ha ha!",
+      "transcript_source": "whisper",
+      "transcript_available": true,
+      "transcript_char_count": 190,
+      "viral_score": 14950.1,
+      "engagement_rate": 0.009613
+    }
+  ]
+}

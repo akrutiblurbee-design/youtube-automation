@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-04-23T15:06:54.900702",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 1,
+    "filtered_shorts": 1,
+    "processed_shorts": 1,
+    "top_ranked_shorts": 1
+  },
+  "summary": {
+    "total_shorts": 1,
+    "total_views": 116173110,
+    "total_likes": 415448,
+    "avg_engagement_rate": 0.0036,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+      {
+        "video_id": "bVIKeqtzhWA",
+        "title": "Baby on The Bus Go Wa Wa Wa | #Short | Kidsberry Nursery Rhymes & Baby Songs",
+        "url": "https://www.youtube.com/watch?v=bVIKeqtzhWA",
+        "channel": "@KidsberryNurseryRhymes",
+        "views": 116173110,
+        "likes": 415448,
+        "comments": 0,
+        "duration": 14,
+        "upload_date": "20240109",
+        "upload_datetime": "2024-01-09T00:00:00+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/bVIKeqtzhWA/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBNKEcwDw==&rs=AOn4CLBJr0kIPkBZerdiuzVqjaXY3u9-7Q",
+        "description": "🔔 Subscribe for more videos https://www.youtube.com/channel/UCx7bx9ViRETF04UE3dCxu5w/\n\nWatch our More Videos:-\n1. https://youtube.com/shorts/1N3gMrCQ2uc\n2. https://youtube.com/shorts/UhRh2b09Zmo\n3. https://youtube.com/shorts/o1cVxuwdug8\n\n#shorts #shortsyoutube #shortsfeeds #shortsvideo #shortsviral #short \n\nNursery rhymes in English,Piosenki dla dzieci po angielsku, canciones en inglés para niños,เพลงภาษาอังกฤษสำหรับเด็ก, Comptines en anglais,Kinderlieder in Englisch, Lagu-lagu anak berbahasa In",
+        "views_per_hour": 5794.2813,
+        "scene_description": "The short features animated babies riding a colorful bus in a vibrant park setting filled with autumn trees. The characters are cheerful and expressive, with distinct features like a mohawk hairstyle and a big pink bow. The bus is bright blue and green, inviting playful interaction. As the music plays, the babies sing and dance joyfully, showcasing their excitement. Each frame emphasizes the fun and playful nature of childhood, encouraging viewer engagement. The rhythm of the visuals matches the upbeat music.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with the introduction of two babies in a lively park setting, immediately capturing attention with their joyful expressions. In the middle, they interact with the bus, emphasizing the fun of the song's theme about babies on a bus. The climax showcases their excitement as they sing along with the music, increasing engagement. The short concludes with a playful and infectious joy, reinforcing the theme of fun and playfulness in early childhood.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The scene opens with the babies in a colorful bus against a park backdrop, introducing vibrant colors that set a joyful tone.",
+            "Beat 2 [3-7s]: The babies start singing, and their exaggerated expressions and movements enhance energy and viewer engagement.",
+            "Beat 3 [7-12s]: The animation captures the rising excitement, with close-ups of the babies' faces and energetic gestures, keeping the audience attentive.",
+            "Beat 4 [12-20s]: The final moments showcase all the babies joyfully singing, providing a satisfying emotional payoff that resonates with viewers."
+          ],
+          "shot_composition": "The animation favors medium shots that capture the characters' facial expressions and the bus's playful design. The camera maintains a steady framing, focusing on the characters' interactions, enhancing relatability.",
+          "editing_and_pacing": "The editing is quick, with fast cuts between the characters and the bus to maintain a lively pace. Transitions are smooth, ensuring consistent engagement as the action escalates and recedes with the song's rhythm.",
+          "on_screen_text_and_graphics": "There are no distinct text overlays, allowing the visuals and music to carry the narrative. The animated characters are expressive enough to convey the song's message without text.",
+          "audio_and_voice_pattern": "The audio features a catchy, upbeat melody that is synchronized with the characters' movements, enhancing the overall feel of joy and entertainment. The voice cadence is playful and rhythmic, perfectly matching the visual elements.",
+          "recreation_blueprint": [
+            "1. Create a vibrant outdoor setting with animated characters that appeal to children.",
+            "2. Develop catchy, thematic music about a familiar experience (like riding a bus).",
+            "3. Animate characters with exaggerated facial expressions and movements to convey emotion.",
+            "4. Use quick cuts and smooth transitions to keep the pacing lively.",
+            "5. Focus on visual storytelling without heavy reliance on on-screen text.",
+            "6. Keep the narrative simple and engaging, reinforcing feelings of joy and playfulness."
+          ]
+        },
+        "hook": "Babies on a colorful bus sing and have fun!",
+        "hook_style": "story",
+        "niche": "other",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "fast",
+        "has_trending_audio": true,
+        "cta_present": false,
+        "estimated_retention": "82%",
+        "strengths": [
+          "Engaging and colorful animation that attracts young viewers.",
+          "Catchy music that enhances the overall enjoyment.",
+          "Relatable theme for parents and children alike."
+        ],
+        "weaknesses": [
+          "Limited narrative complexity may not engage older viewers.",
+          "Lack of on-screen text may hinder message retention for some."
+        ],
+        "replication_tips": "1. Incorporate relatable scenarios and catchy songs for children. 2. Ensure vibrant visuals and fast pacing to maintain viewer attention.",
+        "transcript": "the babies on the bus go [Music] w w the babies on the Buss go w w w w w w",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 74,
+        "viral_score": 5794.28,
+        "engagement_rate": 0.003576
+      }
+    ],
+    "niche_groups": {
+      "other": {
+        "count": 1,
+        "total_views": 116173110,
+        "avg_viral_score": 5794.28,
+        "top_short": {
+          "video_id": "bVIKeqtzhWA",
+          "title": "Baby on The Bus Go Wa Wa Wa | #Short | Kidsberry Nursery Rhymes & Baby Songs",
+          "url": "https://www.youtube.com/watch?v=bVIKeqtzhWA",
+          "channel": "@KidsberryNurseryRhymes",
+          "views": 116173110,
+          "likes": 415448,
+          "comments": 0,
+          "duration": 14,
+          "upload_date": "20240109",
+          "upload_datetime": "2024-01-09T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/bVIKeqtzhWA/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBNKEcwDw==&rs=AOn4CLBJr0kIPkBZerdiuzVqjaXY3u9-7Q",
+          "description": "🔔 Subscribe for more videos https://www.youtube.com/channel/UCx7bx9ViRETF04UE3dCxu5w/\n\nWatch our More Videos:-\n1. https://youtube.com/shorts/1N3gMrCQ2uc\n2. https://youtube.com/shorts/UhRh2b09Zmo\n3. https://youtube.com/shorts/o1cVxuwdug8\n\n#shorts #shortsyoutube #shortsfeeds #shortsvideo #shortsviral #short \n\nNursery rhymes in English,Piosenki dla dzieci po angielsku, canciones en inglés para niños,เพลงภาษาอังกฤษสำหรับเด็ก, Comptines en anglais,Kinderlieder in Englisch, Lagu-lagu anak berbahasa In",
+          "views_per_hour": 5794.2813,
+          "scene_description": "The short features animated babies riding a colorful bus in a vibrant park setting filled with autumn trees. The characters are cheerful and expressive, with distinct features like a mohawk hairstyle and a big pink bow. The bus is bright blue and green, inviting playful interaction. As the music plays, the babies sing and dance joyfully, showcasing their excitement. Each frame emphasizes the fun and playful nature of childhood, encouraging viewer engagement. The rhythm of the visuals matches the upbeat music.",
+          "detailed_video_analysis": {
+            "story_arc": "The short begins with the introduction of two babies in a lively park setting, immediately capturing attention with their joyful expressions. In the middle, they interact with the bus, emphasizing the fun of the song's theme about babies on a bus. The climax showcases their excitement as they sing along with the music, increasing engagement. The short concludes with a playful and infectious joy, reinforcing the theme of fun and playfulness in early childhood.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: The scene opens with the babies in a colorful bus against a park backdrop, introducing vibrant colors that set a joyful tone.",
+              "Beat 2 [3-7s]: The babies start singing, and their exaggerated expressions and movements enhance energy and viewer engagement.",
+              "Beat 3 [7-12s]: The animation captures the rising excitement, with close-ups of the babies' faces and energetic gestures, keeping the audience attentive.",
+              "Beat 4 [12-20s]: The final moments showcase all the babies joyfully singing, providing a satisfying emotional payoff that resonates with viewers."
+            ],
+            "shot_composition": "The animation favors medium shots that capture the characters' facial expressions and the bus's playful design. The camera maintains a steady framing, focusing on the characters' interactions, enhancing relatability.",
+            "editing_and_pacing": "The editing is quick, with fast cuts between the characters and the bus to maintain a lively pace. Transitions are smooth, ensuring consistent engagement as the action escalates and recedes with the song's rhythm.",
+            "on_screen_text_and_graphics": "There are no distinct text overlays, allowing the visuals and music to carry the narrative. The animated characters are expressive enough to convey the song's message without text.",
+            "audio_and_voice_pattern": "The audio features a catchy, upbeat melody that is synchronized with the characters' movements, enhancing the overall feel of joy and entertainment. The voice cadence is playful and rhythmic, perfectly matching the visual elements.",
+            "recreation_blueprint": [
+              "1. Create a vibrant outdoor setting with animated characters that appeal to children.",
+              "2. Develop catchy, thematic music about a familiar experience (like riding a bus).",
+              "3. Animate characters with exaggerated facial expressions and movements to convey emotion.",
+              "4. Use quick cuts and smooth transitions to keep the pacing lively.",
+              "5. Focus on visual storytelling without heavy reliance on on-screen text.",
+              "6. Keep the narrative simple and engaging, reinforcing feelings of joy and playfulness."
+            ]
+          },
+          "hook": "Babies on a colorful bus sing and have fun!",
+          "hook_style": "story",
+          "niche": "other",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": true,
+          "cta_present": false,
+          "estimated_retention": "82%",
+          "strengths": [
+            "Engaging and colorful animation that attracts young viewers.",
+            "Catchy music that enhances the overall enjoyment.",
+            "Relatable theme for parents and children alike."
+          ],
+          "weaknesses": [
+            "Limited narrative complexity may not engage older viewers.",
+            "Lack of on-screen text may hinder message retention for some."
+          ],
+          "replication_tips": "1. Incorporate relatable scenarios and catchy songs for children. 2. Ensure vibrant visuals and fast pacing to maintain viewer attention.",
+          "transcript": "the babies on the bus go [Music] w w the babies on the Buss go w w w w w w",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 74,
+          "viral_score": 5794.28,
+          "engagement_rate": 0.003576
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "story",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "joy",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "bVIKeqtzhWA",
+      "title": "Baby on The Bus Go Wa Wa Wa | #Short | Kidsberry Nursery Rhymes & Baby Songs",
+      "url": "https://www.youtube.com/watch?v=bVIKeqtzhWA",
+      "channel": "@KidsberryNurseryRhymes",
+      "views": 116173110,
+      "likes": 415448,
+      "comments": 0,
+      "duration": 14,
+      "upload_date": "20240109",
+      "upload_datetime": "2024-01-09T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bVIKeqtzhWA/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBNKEcwDw==&rs=AOn4CLBJr0kIPkBZerdiuzVqjaXY3u9-7Q",
+      "description": "🔔 Subscribe for more videos https://www.youtube.com/channel/UCx7bx9ViRETF04UE3dCxu5w/\n\nWatch our More Videos:-\n1. https://youtube.com/shorts/1N3gMrCQ2uc\n2. https://youtube.com/shorts/UhRh2b09Zmo\n3. https://youtube.com/shorts/o1cVxuwdug8\n\n#shorts #shortsyoutube #shortsfeeds #shortsvideo #shortsviral #short \n\nNursery rhymes in English,Piosenki dla dzieci po angielsku, canciones en inglés para niños,เพลงภาษาอังกฤษสำหรับเด็ก, Comptines en anglais,Kinderlieder in Englisch, Lagu-lagu anak berbahasa In",
+      "views_per_hour": 5794.2813,
+      "scene_description": "The short features animated babies riding a colorful bus in a vibrant park setting filled with autumn trees. The characters are cheerful and expressive, with distinct features like a mohawk hairstyle and a big pink bow. The bus is bright blue and green, inviting playful interaction. As the music plays, the babies sing and dance joyfully, showcasing their excitement. Each frame emphasizes the fun and playful nature of childhood, encouraging viewer engagement. The rhythm of the visuals matches the upbeat music.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with the introduction of two babies in a lively park setting, immediately capturing attention with their joyful expressions. In the middle, they interact with the bus, emphasizing the fun of the song's theme about babies on a bus. The climax showcases their excitement as they sing along with the music, increasing engagement. The short concludes with a playful and infectious joy, reinforcing the theme of fun and playfulness in early childhood.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The scene opens with the babies in a colorful bus against a park backdrop, introducing vibrant colors that set a joyful tone.",
+          "Beat 2 [3-7s]: The babies start singing, and their exaggerated expressions and movements enhance energy and viewer engagement.",
+          "Beat 3 [7-12s]: The animation captures the rising excitement, with close-ups of the babies' faces and energetic gestures, keeping the audience attentive.",
+          "Beat 4 [12-20s]: The final moments showcase all the babies joyfully singing, providing a satisfying emotional payoff that resonates with viewers."
+        ],
+        "shot_composition": "The animation favors medium shots that capture the characters' facial expressions and the bus's playful design. The camera maintains a steady framing, focusing on the characters' interactions, enhancing relatability.",
+        "editing_and_pacing": "The editing is quick, with fast cuts between the characters and the bus to maintain a lively pace. Transitions are smooth, ensuring consistent engagement as the action escalates and recedes with the song's rhythm.",
+        "on_screen_text_and_graphics": "There are no distinct text overlays, allowing the visuals and music to carry the narrative. The animated characters are expressive enough to convey the song's message without text.",
+        "audio_and_voice_pattern": "The audio features a catchy, upbeat melody that is synchronized with the characters' movements, enhancing the overall feel of joy and entertainment. The voice cadence is playful and rhythmic, perfectly matching the visual elements.",
+        "recreation_blueprint": [
+          "1. Create a vibrant outdoor setting with animated characters that appeal to children.",
+          "2. Develop catchy, thematic music about a familiar experience (like riding a bus).",
+          "3. Animate characters with exaggerated facial expressions and movements to convey emotion.",
+          "4. Use quick cuts and smooth transitions to keep the pacing lively.",
+          "5. Focus on visual storytelling without heavy reliance on on-screen text.",
+          "6. Keep the narrative simple and engaging, reinforcing feelings of joy and playfulness."
+        ]
+      },
+      "hook": "Babies on a colorful bus sing and have fun!",
+      "hook_style": "story",
+      "niche": "other",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": false,
+      "estimated_retention": "82%",
+      "strengths": [
+        "Engaging and colorful animation that attracts young viewers.",
+        "Catchy music that enhances the overall enjoyment.",
+        "Relatable theme for parents and children alike."
+      ],
+      "weaknesses": [
+        "Limited narrative complexity may not engage older viewers.",
+        "Lack of on-screen text may hinder message retention for some."
+      ],
+      "replication_tips": "1. Incorporate relatable scenarios and catchy songs for children. 2. Ensure vibrant visuals and fast pacing to maintain viewer attention.",
+      "transcript": "the babies on the bus go [Music] w w the babies on the Buss go w w w w w w",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 74,
+      "viral_score": 5794.28,
+      "engagement_rate": 0.003576
+    }
+  ]
+}

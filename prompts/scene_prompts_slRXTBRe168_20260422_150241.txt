@@ -1,0 +1,23 @@
+Video ID: slRXTBRe168
+Title: एक मोटा हाथी | Ek Mota Hathi | Popular Hindi Kids Songs - Tiny Kids Hindi Rhymes and Animated Song
+Source JSON: outputs/pipeline_output_20260422_145741.json
+Generated At: 2026-04-22T15:02:41.596010
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful preschool 3D nursery-rhyme aesthetic.
+Global Negative Constraints: Avoid dark or scary elements.
+
+Scene-wise prompts:
+
+[SCENE 1]
+Liya joyfully stands in a vibrant jungle, surrounded by colorful flowers and trees. The atmosphere is bright and cheerful, with playful music playing. The camera captures a wide shot, showcasing the lively environment. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark or scary elements..
+
+[SCENE 2]
+Liya excitedly points as a chubby elephant enters the scene, dancing playfully. The camera zooms in for a medium shot, highlighting the elephant's joyful movements against the colorful jungle backdrop. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark or scary elements..
+
+[SCENE 3]
+Liya and the elephant are joined by animated animal friends, including a monkey and a parrot. The camera captures a wide shot as they all dance together, creating a lively and engaging atmosphere. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark or scary elements..
+
+[SCENE 4]
+The camera shifts to a close-up of Liya and the elephant as they dance energetically. Bright confetti falls around them, enhancing the joyful mood. The rhythm of the music matches their movements. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark or scary elements..

@@ -1,0 +1,23 @@
+Video ID: zpqmF24SjaU
+Title: Bubble Gum Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy
+Source JSON: outputs/pipeline_output_20260422_164813.json
+Generated At: 2026-04-22T16:51:37.893716
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful preschool 3D nursery-rhyme aesthetic.
+Global Negative Constraints: Avoid dark themes or aggressive imagery.
+
+Scene-wise prompts:
+
+[SCENE 1]
+The boy leans against a vibrant reddish brick wall, focused on blowing a bubble with his gum. His exaggerated expressions convey determination and joy, setting an energetic tone for the scene. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark themes or aggressive imagery..
+
+[SCENE 2]
+The camera shifts to a close-up of the baby, whose wide eyes and excited smile reflect curiosity about the gum. The background remains colorful, enhancing the cheerful atmosphere. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark themes or aggressive imagery..
+
+[SCENE 3]
+The baby claps hands in delight, bouncing slightly with excitement. The framing captures the joyful interaction, emphasizing the playful connection between the characters. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark themes or aggressive imagery..
+
+[SCENE 4]
+The boy takes a deep breath, cheeks puffed out as he prepares to blow a larger bubble. The camera zooms in on his face, highlighting his playful determination. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic.. Avoid: Avoid dark themes or aggressive imagery..

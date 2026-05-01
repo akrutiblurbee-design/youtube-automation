@@ -1,0 +1,26 @@
+Video ID: 4ZBs2VeMjM8
+Title: Baby Bear Pretends to Be a Doctor 🧸 Nursery Rhymes & Kids Songs | Koka TV #toddlersongs #singalong
+Source JSON: outputs/pipeline_output_20260422_172525.json
+Generated At: 2026-04-23T14:44:15.908761
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.
+Global Negative Constraints: Avoid dark themes, scary elements, and complex narratives.
+
+Scene-wise prompts:
+
+[SCENE 1]
+A child sits on bright green grass, wincing in pain with a concerned expression. The playground is colorful in the background, filled with toys. The camera is a medium shot, focusing on the child's face to evoke empathy. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes, scary elements, and complex narratives..
+
+[SCENE 2]
+The rabbit rushes into the scene, holding a colorful bandage. The camera tracks the rabbit's movement, emphasizing urgency and teamwork. The background remains vibrant, enhancing the playful atmosphere. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes, scary elements, and complex narratives..
+
+[SCENE 3]
+Doctor Bear zooms in with a friendly smile, wearing a doctor’s coat. The camera shifts to a close-up of the bear’s joyful expression as he prepares to help, surrounded by bright, cheerful colors. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes, scary elements, and complex narratives..
+
+[SCENE 4]
+Doctor Bear kneels beside the child, examining the leg with care. The camera is a medium shot, capturing the nurturing interaction. The grass and playground are colorful, creating a warm environment. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes, scary elements, and complex narratives..
+
+[SCENE 5]
+Doctor Bear gently wraps the colorful bandage around the child's leg. The camera zooms in on the bandage, highlighting the act of care. The scene is filled with bright colors, emphasizing the cheerful mood. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes, scary elements, and complex narratives..

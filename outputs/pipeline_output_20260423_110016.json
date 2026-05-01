@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-04-23T11:00:16.667548",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 1,
+    "filtered_shorts": 1,
+    "processed_shorts": 1,
+    "top_ranked_shorts": 1
+  },
+  "summary": {
+    "total_shorts": 1,
+    "total_views": 50858798,
+    "total_likes": 329424,
+    "avg_engagement_rate": 0.0065,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+      {
+        "video_id": "uHZy_Nh6Je4",
+        "title": "Baa Baa Black Sheep | Nursery Rhymes & Kids Songs | NuNu Tv  #toddlersongs #singalong",
+        "url": "https://www.youtube.com/watch?v=uHZy_Nh6Je4",
+        "channel": "@NuNuTVNurseryRhymes",
+        "views": 50858798,
+        "likes": 329424,
+        "comments": 0,
+        "duration": 10,
+        "upload_date": "20250731",
+        "upload_datetime": "2025-07-31T00:00:00+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/uHZy_Nh6Je4/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBTKFIwDw==&rs=AOn4CLBxpRRW-nrOkJCEqvP4fnsiEe9Yig",
+        "description": "Subscribe NuNu Tv For New Kids Songs Every Week ►►\nhttps://www.youtube.com/c/NuNuTVNurseryRhymes?sub_confirmation=1\n\nPopular Preschool Nursery Song for kids:\n\nWheels On The Bus: https://www.youtube.com/watch?v=4VaaHIV0oLY\n\nFinger Family: https://www.youtube.com/watch?v=pCEoXh48M4o\n\nBaa Baa Black Sheep: https://www.youtube.com/watch?v=OvERlis9d0c\n\nBaby Shark: https://www.youtube.com/watch?v=WdIFDHP5Kwg\n\nWebsite: https://www.nunutv.in/\nFacebook: https://www.facebook.com/nunutvrhymes\nInstagram: htt",
+        "views_per_hour": 7959.7404,
+        "scene_description": "The video features a cheerful black sheep hopping through a vibrant, animated farm scene filled with colorful flowers and a white picket fence. The setting showcases a bright, sunny day with lush green grass, enhancing the joyful atmosphere. The sheep interacts playfully with a child who holds a cup, expressing excitement and joy. As the sheep jumps, the child laughs and engages, signifying a playful tone. The overall style is colorful and cartoonish, appealing to toddlers.",
+        "detailed_video_analysis": {
+          "story_arc": "The video begins with the introduction of the black sheep, aligning with the familiar nursery rhyme concept. In the middle, the sheep creates a lively interaction with the child, establishing a playful dynamic. As the content progresses, the energy escalates with cheerful visuals and music, captivating the young audience. The final moments bring satisfaction as the child's delight reinforces the fun theme, concluding with a sense of joy and completion.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The video opens with a black sheep hopping, accompanied by a vibrant farm setting. This establishes an engaging environment for the rhyme.",
+            "Beat 2 [3-7s]: The scene shifts to the child smiling broadly while holding a cup. The music intensifies, enhancing emotional connection and engagement.",
+            "Beat 3 [7-10s]: The sheep continues to jump, drawing attention to the cheerful interaction, creating excitement and anticipation for the next line of the rhyme.",
+            "Beat 4 [10-20s]: The child laughs and dances, building on the fun atmosphere, leaving viewers with a joyful emotional response."
+          ],
+          "shot_composition": "The animation primarily uses medium shots focusing on the characters, emphasizing their expressions and actions. Occasionally, close-ups of the child's joyful face enhance emotional connectivity. The camera movement is fluid, following the characters as they interact within the lively setting.",
+          "editing_and_pacing": "The edit rhythm is fast, with quick transitions between the sheep and the child's actions. This rapid pacing caters to younger audiences, maintaining interest and engagement throughout the short video.",
+          "on_screen_text_and_graphics": "No significant text overlays or graphics appear in the video, allowing the visuals and audio to create an immersive experience.",
+          "audio_and_voice_pattern": "The background music aligns with a nursery rhyme style, featuring a playful melody. The vocals are cheerful and rhythmic, syncing perfectly with the visuals to emphasize joyful moments and interactions.",
+          "recreation_blueprint": [
+            "1. Develop a colorful, animated farm setting to appeal to young children.",
+            "2. Create engaging, animated characters like a cheerful sheep and a playful child.",
+            "3. Select a catchy nursery rhyme tune that aligns with the visuals.",
+            "4. Use quick cuts and fluid transitions to maintain a lively pace.",
+            "5. Focus on the emotional expressions of characters to enhance relatability.",
+            "6. Ensure the audio and visuals are synchronized for maximum impact."
+          ]
+        },
+        "hook": "Join the fun with Baa Baa Black Sheep and friends!",
+        "hook_style": "story",
+        "niche": "education",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "fast",
+        "has_trending_audio": true,
+        "cta_present": true,
+        "estimated_retention": "87%",
+        "strengths": [
+          "Engaging animation captures toddler attention.",
+          "Familiar nursery rhyme creates comfort and interest.",
+          "Quick pacing maintains viewer engagement."
+        ],
+        "weaknesses": [
+          "Limited dialogue may affect engagement for older children.",
+          "Lack of diversity in visual elements."
+        ],
+        "replication_tips": "Focus on bright, appealing visuals to attract young audiences. Use familiar songs to enhance emotional connection.",
+        "transcript": "Ba ba black sheep, have you any wool? [Music]",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 45,
+        "viral_score": 7959.74,
+        "engagement_rate": 0.006477
+      }
+    ],
+    "niche_groups": {
+      "education": {
+        "count": 1,
+        "total_views": 50858798,
+        "avg_viral_score": 7959.74,
+        "top_short": {
+          "video_id": "uHZy_Nh6Je4",
+          "title": "Baa Baa Black Sheep | Nursery Rhymes & Kids Songs | NuNu Tv  #toddlersongs #singalong",
+          "url": "https://www.youtube.com/watch?v=uHZy_Nh6Je4",
+          "channel": "@NuNuTVNurseryRhymes",
+          "views": 50858798,
+          "likes": 329424,
+          "comments": 0,
+          "duration": 10,
+          "upload_date": "20250731",
+          "upload_datetime": "2025-07-31T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/uHZy_Nh6Je4/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBTKFIwDw==&rs=AOn4CLBxpRRW-nrOkJCEqvP4fnsiEe9Yig",
+          "description": "Subscribe NuNu Tv For New Kids Songs Every Week ►►\nhttps://www.youtube.com/c/NuNuTVNurseryRhymes?sub_confirmation=1\n\nPopular Preschool Nursery Song for kids:\n\nWheels On The Bus: https://www.youtube.com/watch?v=4VaaHIV0oLY\n\nFinger Family: https://www.youtube.com/watch?v=pCEoXh48M4o\n\nBaa Baa Black Sheep: https://www.youtube.com/watch?v=OvERlis9d0c\n\nBaby Shark: https://www.youtube.com/watch?v=WdIFDHP5Kwg\n\nWebsite: https://www.nunutv.in/\nFacebook: https://www.facebook.com/nunutvrhymes\nInstagram: htt",
+          "views_per_hour": 7959.7404,
+          "scene_description": "The video features a cheerful black sheep hopping through a vibrant, animated farm scene filled with colorful flowers and a white picket fence. The setting showcases a bright, sunny day with lush green grass, enhancing the joyful atmosphere. The sheep interacts playfully with a child who holds a cup, expressing excitement and joy. As the sheep jumps, the child laughs and engages, signifying a playful tone. The overall style is colorful and cartoonish, appealing to toddlers.",
+          "detailed_video_analysis": {
+            "story_arc": "The video begins with the introduction of the black sheep, aligning with the familiar nursery rhyme concept. In the middle, the sheep creates a lively interaction with the child, establishing a playful dynamic. As the content progresses, the energy escalates with cheerful visuals and music, captivating the young audience. The final moments bring satisfaction as the child's delight reinforces the fun theme, concluding with a sense of joy and completion.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: The video opens with a black sheep hopping, accompanied by a vibrant farm setting. This establishes an engaging environment for the rhyme.",
+              "Beat 2 [3-7s]: The scene shifts to the child smiling broadly while holding a cup. The music intensifies, enhancing emotional connection and engagement.",
+              "Beat 3 [7-10s]: The sheep continues to jump, drawing attention to the cheerful interaction, creating excitement and anticipation for the next line of the rhyme.",
+              "Beat 4 [10-20s]: The child laughs and dances, building on the fun atmosphere, leaving viewers with a joyful emotional response."
+            ],
+            "shot_composition": "The animation primarily uses medium shots focusing on the characters, emphasizing their expressions and actions. Occasionally, close-ups of the child's joyful face enhance emotional connectivity. The camera movement is fluid, following the characters as they interact within the lively setting.",
+            "editing_and_pacing": "The edit rhythm is fast, with quick transitions between the sheep and the child's actions. This rapid pacing caters to younger audiences, maintaining interest and engagement throughout the short video.",
+            "on_screen_text_and_graphics": "No significant text overlays or graphics appear in the video, allowing the visuals and audio to create an immersive experience.",
+            "audio_and_voice_pattern": "The background music aligns with a nursery rhyme style, featuring a playful melody. The vocals are cheerful and rhythmic, syncing perfectly with the visuals to emphasize joyful moments and interactions.",
+            "recreation_blueprint": [
+              "1. Develop a colorful, animated farm setting to appeal to young children.",
+              "2. Create engaging, animated characters like a cheerful sheep and a playful child.",
+              "3. Select a catchy nursery rhyme tune that aligns with the visuals.",
+              "4. Use quick cuts and fluid transitions to maintain a lively pace.",
+              "5. Focus on the emotional expressions of characters to enhance relatability.",
+              "6. Ensure the audio and visuals are synchronized for maximum impact."
+            ]
+          },
+          "hook": "Join the fun with Baa Baa Black Sheep and friends!",
+          "hook_style": "story",
+          "niche": "education",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": true,
+          "cta_present": true,
+          "estimated_retention": "87%",
+          "strengths": [
+            "Engaging animation captures toddler attention.",
+            "Familiar nursery rhyme creates comfort and interest.",
+            "Quick pacing maintains viewer engagement."
+          ],
+          "weaknesses": [
+            "Limited dialogue may affect engagement for older children.",
+            "Lack of diversity in visual elements."
+          ],
+          "replication_tips": "Focus on bright, appealing visuals to attract young audiences. Use familiar songs to enhance emotional connection.",
+          "transcript": "Ba ba black sheep, have you any wool? [Music]",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 45,
+          "viral_score": 7959.74,
+          "engagement_rate": 0.006477
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "story",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "joy",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "uHZy_Nh6Je4",
+      "title": "Baa Baa Black Sheep | Nursery Rhymes & Kids Songs | NuNu Tv  #toddlersongs #singalong",
+      "url": "https://www.youtube.com/watch?v=uHZy_Nh6Je4",
+      "channel": "@NuNuTVNurseryRhymes",
+      "views": 50858798,
+      "likes": 329424,
+      "comments": 0,
+      "duration": 10,
+      "upload_date": "20250731",
+      "upload_datetime": "2025-07-31T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uHZy_Nh6Je4/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBTKFIwDw==&rs=AOn4CLBxpRRW-nrOkJCEqvP4fnsiEe9Yig",
+      "description": "Subscribe NuNu Tv For New Kids Songs Every Week ►►\nhttps://www.youtube.com/c/NuNuTVNurseryRhymes?sub_confirmation=1\n\nPopular Preschool Nursery Song for kids:\n\nWheels On The Bus: https://www.youtube.com/watch?v=4VaaHIV0oLY\n\nFinger Family: https://www.youtube.com/watch?v=pCEoXh48M4o\n\nBaa Baa Black Sheep: https://www.youtube.com/watch?v=OvERlis9d0c\n\nBaby Shark: https://www.youtube.com/watch?v=WdIFDHP5Kwg\n\nWebsite: https://www.nunutv.in/\nFacebook: https://www.facebook.com/nunutvrhymes\nInstagram: htt",
+      "views_per_hour": 7959.7404,
+      "scene_description": "The video features a cheerful black sheep hopping through a vibrant, animated farm scene filled with colorful flowers and a white picket fence. The setting showcases a bright, sunny day with lush green grass, enhancing the joyful atmosphere. The sheep interacts playfully with a child who holds a cup, expressing excitement and joy. As the sheep jumps, the child laughs and engages, signifying a playful tone. The overall style is colorful and cartoonish, appealing to toddlers.",
+      "detailed_video_analysis": {
+        "story_arc": "The video begins with the introduction of the black sheep, aligning with the familiar nursery rhyme concept. In the middle, the sheep creates a lively interaction with the child, establishing a playful dynamic. As the content progresses, the energy escalates with cheerful visuals and music, captivating the young audience. The final moments bring satisfaction as the child's delight reinforces the fun theme, concluding with a sense of joy and completion.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The video opens with a black sheep hopping, accompanied by a vibrant farm setting. This establishes an engaging environment for the rhyme.",
+          "Beat 2 [3-7s]: The scene shifts to the child smiling broadly while holding a cup. The music intensifies, enhancing emotional connection and engagement.",
+          "Beat 3 [7-10s]: The sheep continues to jump, drawing attention to the cheerful interaction, creating excitement and anticipation for the next line of the rhyme.",
+          "Beat 4 [10-20s]: The child laughs and dances, building on the fun atmosphere, leaving viewers with a joyful emotional response."
+        ],
+        "shot_composition": "The animation primarily uses medium shots focusing on the characters, emphasizing their expressions and actions. Occasionally, close-ups of the child's joyful face enhance emotional connectivity. The camera movement is fluid, following the characters as they interact within the lively setting.",
+        "editing_and_pacing": "The edit rhythm is fast, with quick transitions between the sheep and the child's actions. This rapid pacing caters to younger audiences, maintaining interest and engagement throughout the short video.",
+        "on_screen_text_and_graphics": "No significant text overlays or graphics appear in the video, allowing the visuals and audio to create an immersive experience.",
+        "audio_and_voice_pattern": "The background music aligns with a nursery rhyme style, featuring a playful melody. The vocals are cheerful and rhythmic, syncing perfectly with the visuals to emphasize joyful moments and interactions.",
+        "recreation_blueprint": [
+          "1. Develop a colorful, animated farm setting to appeal to young children.",
+          "2. Create engaging, animated characters like a cheerful sheep and a playful child.",
+          "3. Select a catchy nursery rhyme tune that aligns with the visuals.",
+          "4. Use quick cuts and fluid transitions to maintain a lively pace.",
+          "5. Focus on the emotional expressions of characters to enhance relatability.",
+          "6. Ensure the audio and visuals are synchronized for maximum impact."
+        ]
+      },
+      "hook": "Join the fun with Baa Baa Black Sheep and friends!",
+      "hook_style": "story",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": true,
+      "estimated_retention": "87%",
+      "strengths": [
+        "Engaging animation captures toddler attention.",
+        "Familiar nursery rhyme creates comfort and interest.",
+        "Quick pacing maintains viewer engagement."
+      ],
+      "weaknesses": [
+        "Limited dialogue may affect engagement for older children.",
+        "Lack of diversity in visual elements."
+      ],
+      "replication_tips": "Focus on bright, appealing visuals to attract young audiences. Use familiar songs to enhance emotional connection.",
+      "transcript": "Ba ba black sheep, have you any wool? [Music]",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 45,
+      "viral_score": 7959.74,
+      "engagement_rate": 0.006477
+    }
+  ]
+}

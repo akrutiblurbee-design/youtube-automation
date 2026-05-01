@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shorts Viral Analysis + Generation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-gradient-to-b from-indigo-50 via-purple-50 to-rose-50 text-gray-800">
+    <main class="mx-auto w-full max-w-6xl px-4 py-8 md:px-8">
+      <section class="rounded-2xl border border-indigo-100 bg-white/80 p-6 shadow-sm backdrop-blur">
+        <h1 class="text-center text-3xl font-bold text-indigo-900">YouTube Shorts Viral Pipeline Studio</h1>
+        <p class="mt-2 text-center text-sm text-indigo-700">
+          Fetch viral candidates, generate scenes and clips, then generate rhyme music and preview the final video.
+        </p>
+
+        <div id="errorBanner" class="mt-4 hidden rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-700"></div>
+
+        <section id="stage1" class="mt-8">
+          <h2 class="text-xl font-semibold text-indigo-900">Stage 1 — Fetch</h2>
+          <div class="mt-5 flex justify-center">
+            <button
+              id="startFetchBtn"
+              class="inline-flex min-w-64 items-center justify-center gap-3 rounded-2xl bg-indigo-600 px-8 py-4 text-lg font-semibold text-white shadow hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-70"
+            >
+              <span id="fetchSpinner" class="hidden h-5 w-5 animate-spin rounded-full border-2 border-white border-t-transparent"></span>
+              <span>Start Fetching</span>
+            </button>
+          </div>
+
+          <div id="fetchLogWrap" class="mt-5 hidden">
+            <div class="max-h-64 overflow-y-auto rounded-xl bg-gray-900 p-3 font-mono text-xs text-green-400" id="fetchLogBox"></div>
+          </div>
+
+          <div class="mt-6 border-t border-indigo-100 pt-6">
+            <h3 class="text-base font-semibold text-indigo-900">Or generate directly using videoID</h3>
+            <div class="mt-3 flex flex-col gap-3 rounded-xl border border-indigo-100 bg-indigo-50/50 p-4 md:flex-row md:items-end">
+              <div class="flex-1">
+                <label for="manualVideoIdInput" class="mb-1 block text-sm font-medium text-indigo-900">Video ID</label>
+                <input
+                  id="manualVideoIdInput"
+                  type="text"
+                  placeholder="Enter videoID (example: slRXTBRe168)"
+                  class="w-full rounded-lg border border-indigo-200 bg-white px-3 py-2 text-sm text-gray-800 outline-none ring-indigo-300 placeholder:text-gray-400 focus:ring"
+                />
+              </div>
+              <button
+                id="manualGenerateBtn"
+                class="inline-flex items-center justify-center rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-70"
+              >
+                Proceed Generation
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section id="cardsSection" class="mt-8 hidden">
+          <h3 id="cardsTitle" class="text-lg font-semibold text-indigo-900">Top 20 Videos — Scene Descriptions</h3>
+          <div id="cardsGrid" class="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3"></div>
+        </section>
+
+        <section id="generationSection" class="mt-10 hidden">
+          <h2 class="text-xl font-semibold text-indigo-900">Stage 2 — Generation</h2>
+          <div class="mt-4 grid grid-cols-2 gap-3 md:grid-cols-4" id="stagePills">
+            <div data-stage="prompt_gen" class="stage-pill rounded-full bg-gray-200 px-4 py-2 text-center text-sm font-medium text-gray-700">Prompt Gen</div>
+            <div data-stage="image_gen" class="stage-pill rounded-full bg-gray-200 px-4 py-2 text-center text-sm font-medium text-gray-700">Image Gen</div>
+            <div data-stage="clip_gen" class="stage-pill rounded-full bg-gray-200 px-4 py-2 text-center text-sm font-medium text-gray-700">Clip Gen</div>
+            <div data-stage="join" class="stage-pill rounded-full bg-gray-200 px-4 py-2 text-center text-sm font-medium text-gray-700">Join + Musicful Audio</div>
+          </div>
+          <div class="mt-5 max-h-64 overflow-y-auto rounded-xl bg-gray-900 p-3 font-mono text-xs text-green-400" id="generationLogBox"></div>
+        </section>
+
+        <section id="outputSection" class="mt-10 hidden">
+          <h2 class="text-xl font-semibold text-indigo-900">Stage 3 — Output</h2>
+          <div class="mt-4 mx-auto w-full max-w-sm overflow-hidden rounded-xl border border-indigo-100 bg-black/80 p-2 md:max-w-md">
+            <video id="finalVideo" controls class="w-full rounded-xl"></video>
+          </div>
+          <div class="mt-4 flex flex-col gap-3 md:flex-row">
+            <a
+              id="downloadBtn"
+              href="#"
+              download
+              class="inline-flex items-center justify-center rounded-xl bg-green-600 px-5 py-3 font-semibold text-white hover:bg-green-700"
+            >
+              Download Video
+            </a>
+            <button
+              id="startOverBtn"
+              class="inline-flex items-center justify-center rounded-xl bg-gray-700 px-5 py-3 font-semibold text-white hover:bg-gray-800"
+            >
+              Start Over
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script>
+      const startFetchBtn = document.getElementById("startFetchBtn");
+      const fetchSpinner = document.getElementById("fetchSpinner");
+      const fetchLogWrap = document.getElementById("fetchLogWrap");
+      const fetchLogBox = document.getElementById("fetchLogBox");
+      const cardsSection = document.getElementById("cardsSection");
+      const cardsTitle = document.getElementById("cardsTitle");
+      const cardsGrid = document.getElementById("cardsGrid");
+      const generationSection = document.getElementById("generationSection");
+      const generationLogBox = document.getElementById("generationLogBox");
+      const outputSection = document.getElementById("outputSection");
+      const finalVideo = document.getElementById("finalVideo");
+      const downloadBtn = document.getElementById("downloadBtn");
+      const startOverBtn = document.getElementById("startOverBtn");
+      const errorBanner = document.getElementById("errorBanner");
+      const manualVideoIdInput = document.getElementById("manualVideoIdInput");
+      const manualGenerateBtn = document.getElementById("manualGenerateBtn");
+
+      let fetchedShorts = [];
+      let selectedVideoId = null;
+      let pipelineLogsSource = null;
+      let generationInProgress = false;
+
+      function showError(message) {
+        errorBanner.textContent = message;
+        errorBanner.classList.remove("hidden");
+      }
+
+      function clearError() {
+        errorBanner.textContent = "";
+        errorBanner.classList.add("hidden");
+      }
+
+      function appendLog(box, message) {
+        const line = document.createElement("div");
+        line.textContent = message;
+        box.appendChild(line);
+        box.scrollTop = box.scrollHeight;
+      }
+
+      function setFetchLoading(loading) {
+        startFetchBtn.disabled = loading;
+        fetchSpinner.classList.toggle("hidden", !loading);
+      }
+
+      function setGenerationLoading(loading) {
+        generationInProgress = loading;
+        manualGenerateBtn.disabled = loading;
+        manualVideoIdInput.disabled = loading;
+        document.querySelectorAll(".generate-card-btn").forEach((button) => {
+          button.disabled = loading;
+        });
+      }
+
+      function resetStagePills() {
+        document.querySelectorAll(".stage-pill").forEach((pill) => {
+          pill.className = "stage-pill rounded-full bg-gray-200 px-4 py-2 text-center text-sm font-medium text-gray-700";
+          const baseLabel = pill.dataset.stage
+            .replace("_gen", " Gen")
+            .replace("prompt", "Prompt")
+            .replace("image", "Image")
+            .replace("clip", "Clip")
+            .replace("join", "Join + Musicful Audio");
+          pill.innerHTML = baseLabel;
+        });
+      }
+
+      function markStage(stage, state) {
+        const pill = document.querySelector(`.stage-pill[data-stage="${stage}"]`);
+        if (!pill) return;
+
+          const labels = {
+          prompt_gen: "Prompt Gen",
+          image_gen: "Image Gen",
+          clip_gen: "Clip Gen",
+          join: "Join + Musicful Audio",
+        };
+
+        if (state === "active") {
+          pill.className = "stage-pill rounded-full bg-indigo-600 px-4 py-2 text-center text-sm font-medium text-white";
+          pill.innerHTML = `<span class="inline-flex items-center gap-2"><span class="h-3 w-3 animate-spin rounded-full border border-white border-t-transparent"></span>${labels[stage]}</span>`;
+        } else if (state === "done") {
+          pill.className = "stage-pill rounded-full bg-green-600 px-4 py-2 text-center text-sm font-medium text-white";
+          pill.innerHTML = `✓ ${labels[stage]}`;
+        }
+      }
+
+      function renderCards() {
+        cardsGrid.innerHTML = "";
+        cardsTitle.textContent = `Top 20 Videos — Scene Descriptions (${fetchedShorts.length})`;
+        fetchedShorts.forEach((item) => {
+          const isSelected = selectedVideoId === item.video_id;
+          const card = document.createElement("div");
+          card.className = `flex flex-col rounded-xl border p-4 bg-gray-800 ${isSelected ? "border-indigo-500 ring-2 ring-indigo-400/40" : "border-gray-700"}`;
+
+          card.innerHTML = `
+            <p class="flex-1 text-sm text-gray-200">${item.scene_description}</p>
+            <button class="generate-card-btn mt-4 w-full rounded-lg bg-green-600 px-3 py-2 text-sm font-semibold text-white hover:bg-green-700 disabled:cursor-not-allowed disabled:opacity-70">
+              Proceed Generation
+            </button>
+          `;
+
+          card.querySelector("button").addEventListener("click", () => {
+            if (generationInProgress) return;
+            selectedVideoId = item.video_id;
+            manualVideoIdInput.value = item.video_id;
+            renderCards();
+            runGeneration(item.video_id);
+          });
+
+          cardsGrid.appendChild(card);
+        });
+        setGenerationLoading(generationInProgress);
+      }
+
+      async function consumeSSE(response, onMessage) {
+        if (!response.ok || !response.body) {
+          throw new Error(`Request failed (${response.status})`);
+        }
+
+        const reader = response.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = "";
+
+        const processEventBlock = (eventBlock) => {
+          if (!eventBlock) return;
+          const dataLines = eventBlock
+            .split(/\r?\n/)
+            .filter((line) => line.startsWith("data:"))
+            .map((line) => line.slice(5).trim());
+          if (!dataLines.length) return;
+          const payload = dataLines.join("\n").trim();
+          if (!payload) return;
+          try {
+            const event = JSON.parse(payload);
+            onMessage(event);
+          } catch (_) {
+            // Ignore malformed event lines to keep UI resilient.
+          }
+        };
+
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+          const events = buffer.split(/\r?\n\r?\n/);
+          buffer = events.pop() || "";
+
+          for (const eventBlock of events) {
+            processEventBlock(eventBlock);
+          }
+        }
+
+        // Parse the trailing partial block if the stream closes cleanly.
+        processEventBlock(buffer.trim());
+      }
+
+      function openPipelineLogStream() {
+        if (pipelineLogsSource) {
+          pipelineLogsSource.close();
+        }
+        pipelineLogsSource = new EventSource("/api/logs/stream");
+        pipelineLogsSource.onmessage = (event) => {
+          try {
+            const payload = JSON.parse(event.data);
+            if (payload.type === "log") {
+              appendLog(fetchLogBox, payload.message);
+            }
+          } catch (_) {
+            // Ignore malformed log line
+          }
+        };
+      }
+
+      async function startFetch() {
+        clearError();
+        fetchedShorts = [];
+        selectedVideoId = null;
+        manualVideoIdInput.value = "";
+        cardsSection.classList.add("hidden");
+        generationSection.classList.add("hidden");
+        outputSection.classList.add("hidden");
+        fetchLogBox.innerHTML = "";
+        fetchLogWrap.classList.remove("hidden");
+        setFetchLoading(true);
+        openPipelineLogStream();
+
+        try {
+          const response = await fetch("/api/start-fetch", { method: "POST" });
+          await consumeSSE(response, (event) => {
+            if (event.type === "log" && event.message) {
+              appendLog(fetchLogBox, event.message);
+            }
+            if (event.type === "done") {
+              fetchedShorts = Array.isArray(event.shorts) ? event.shorts : [];
+              cardsSection.classList.remove("hidden");
+              generationSection.classList.remove("hidden");
+              fetchLogWrap.classList.add("hidden");
+              renderCards();
+              if (pipelineLogsSource) {
+                pipelineLogsSource.close();
+                pipelineLogsSource = null;
+              }
+            }
+            if (event.type === "error") {
+              showError(event.message || "Fetch pipeline failed.");
+            }
+          });
+        } catch (error) {
+          showError(error.message || "Failed to run fetch pipeline.");
+        } finally {
+          setFetchLoading(false);
+        }
+      }
+
+      async function runGeneration(videoId) {
+        if (!videoId || generationInProgress) return;
+        clearError();
+        generationSection.classList.remove("hidden");
+        outputSection.classList.add("hidden");
+        generationLogBox.innerHTML = "";
+        resetStagePills();
+        setGenerationLoading(true);
+        manualVideoIdInput.value = videoId;
+
+        const completedStages = new Set();
+
+        try {
+          const response = await fetch(`/api/generate/${encodeURIComponent(videoId)}`, {
+            method: "POST",
+          });
+
+          await consumeSSE(response, (event) => {
+            if (event.type === "stage" && event.stage) {
+              completedStages.forEach((doneStage) => markStage(doneStage, "done"));
+              markStage(event.stage, "active");
+            }
+
+            if (event.type === "log" && event.message) {
+              appendLog(generationLogBox, event.stage ? `[${event.stage}] ${event.message}` : event.message);
+            }
+
+            if (event.type === "stage" && event.stage) {
+              completedStages.add(event.stage);
+            }
+
+            if (event.type === "done") {
+              ["prompt_gen", "image_gen", "clip_gen", "join"].forEach((s) => markStage(s, "done"));
+              const src = `/api/video/${encodeURIComponent(videoId)}`;
+              finalVideo.src = src;
+              finalVideo.load();
+              downloadBtn.href = src;
+              outputSection.classList.remove("hidden");
+            }
+
+            if (event.type === "error") {
+              showError(event.message || "Generation failed.");
+            }
+          });
+        } catch (error) {
+          showError(error.message || "Failed to start generation.");
+        } finally {
+          setGenerationLoading(false);
+        }
+      }
+
+      function handleManualGeneration() {
+        const videoId = manualVideoIdInput.value.trim();
+        if (!videoId) {
+          showError("Please enter a valid videoID.");
+          return;
+        }
+        selectedVideoId = videoId;
+        renderCards();
+        runGeneration(videoId);
+      }
+
+      function resetAll() {
+        clearError();
+        fetchedShorts = [];
+        selectedVideoId = null;
+        fetchLogBox.innerHTML = "";
+        generationLogBox.innerHTML = "";
+        cardsGrid.innerHTML = "";
+        manualVideoIdInput.value = "";
+        setGenerationLoading(false);
+        finalVideo.removeAttribute("src");
+        finalVideo.load();
+        cardsSection.classList.add("hidden");
+        generationSection.classList.add("hidden");
+        outputSection.classList.add("hidden");
+        fetchLogWrap.classList.add("hidden");
+        setFetchLoading(false);
+        if (pipelineLogsSource) {
+          pipelineLogsSource.close();
+          pipelineLogsSource = null;
+        }
+      }
+
+      startFetchBtn.addEventListener("click", startFetch);
+      manualGenerateBtn.addEventListener("click", handleManualGeneration);
+      manualVideoIdInput.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") {
+          event.preventDefault();
+          handleManualGeneration();
+        }
+      });
+      startOverBtn.addEventListener("click", resetAll);
+      resetAll();
+    </script>
+  </body>
+</html>

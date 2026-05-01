@@ -1,0 +1,2141 @@
+{
+  "generated_at": "2026-04-22T16:28:35.280140",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 3087,
+    "filtered_shorts": 20,
+    "processed_shorts": 20,
+    "top_ranked_shorts": 10
+  },
+  "summary": {
+    "total_shorts": 20,
+    "total_views": 10499000000,
+    "total_likes": 0,
+    "avg_engagement_rate": 0.0,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+      {
+        "video_id": "zpqmF24SjaU",
+        "title": "Bubble Gum Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+        "url": "https://www.youtube.com/watch?v=zpqmF24SjaU",
+        "channel": "@videogyanshows",
+        "views": 1700000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 23611111.1111,
+        "scene_description": "The animation features two characters: a boy with spiky hair and a toddler-like character with large eyes. The scene opens with the boy blowing a bubble with gum against a brick wall. The background alternates between a bright, colorful world and a setting defined by a solid brick color scheme. The toddler character displays excitement through exaggerated facial expressions and body movements, drawing the audience into a playful interaction focused on gum. As the narrative progresses, the toddler engages with the bubble gum, leading to a comedic moment revolving around the boy's experience and reactions.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with a boy joyfully chewing gum and blowing a bubble, establishing the playful tone. The middle features the toddler character marveling at the boy's gum, creating intrigue. Tension builds as the toddler contemplates joining in on the fun, leading to an interaction where he expresses excitement and curiosity about the gum. Finally, the climax arrives when the gum's reveal and humorous exchanges lead to a playful conclusion, reflecting the joyful theme of childhood exploration.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The boy is seen blowing a bubble, setting up the main activity of the video. The color palette is bright, engaging viewers immediately.",
+            "Beat 2 [3-7s]: The toddler appears, showing an excited expression, which shifts the focus from the boy to the interaction, creating anticipation.",
+            "Beat 3 [7-12s]: The tension escalates as the toddler contemplates trying the gum, introducing an element of curiosity that holds viewer attention.",
+            "Beat 4 [12-20s]: The final reveal showcases the gum's packaging, leading to a comedic expression by the toddler, creating an emotional payoff and laughter."
+          ],
+          "shot_composition": "Animation utilizes dynamic angles with fast cuts between the main characters. Close-ups highlight facial expressions while mid-shots encompass both characters in their interactions. The framing aligns with comedic timing, enhancing engagement.",
+          "editing_and_pacing": "Quick cuts maintain a fast rhythm, aligning with energetic visuals. The pacing creates urgency and anticipation, keeping viewers engaged. Transitioning between characters is seamless, enhancing story flow.",
+          "on_screen_text_and_graphics": "Text overlays appear subtly at the beginning and end, reinforcing the playful tone. No emojis or graphics distract from the characters, allowing their expressions to be the focal point.",
+          "audio_and_voice_pattern": "The upbeat, playful background music complements the animated visuals. Voiceovers reflect the excitement and expressions of the characters, synchronized with their actions.",
+          "recreation_blueprint": "1. Conceptualize a storyline focusing on a common childhood activity. 2. Create playful character designs with exaggerated features. 3. Utilize bright, engaging colors in animation. 4. Plan quick, dynamic editing to enhance comedic timing. 5. Incorporate lively background music and voiceovers for character engagement. 6. Strategically add text overlays to reinforce key themes without distractions."
+        },
+        "hook": "A boy blows a bubble while a toddler observes in awe.",
+        "hook_style": "story",
+        "niche": "comedy",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "fast",
+        "has_trending_audio": true,
+        "cta_present": false,
+        "estimated_retention": "85%",
+        "strengths": [
+          "Engaging character dynamics that attract young audiences.",
+          "High energy and quick pacing sustain interest throughout.",
+          "Visually appealing animation style enhances relatability."
+        ],
+        "weaknesses": [
+          "Limited diversity in plot elements may reduce replay value.",
+          "Characters' interactions could benefit from deeper dialogue."
+        ],
+        "replication_tips": "1. Utilize relatable childhood themes to connect with audiences. 2. Ensure fast pacing with engaging visuals to maintain viewer interest.",
+        "transcript": "Oh\nOh",
+        "transcript_source": "whisper",
+        "transcript_available": true,
+        "transcript_char_count": 5,
+        "viral_score": 23611111.11,
+        "engagement_rate": 0.0
+      },
+      {
+        "video_id": "y8kneKeNyCI",
+        "title": "Belly Button Song Dance! Learn about the Body! CoComelon #Shorts",
+        "url": "https://www.youtube.com/watch?v=y8kneKeNyCI",
+        "channel": "@Cocomelon",
+        "views": 1200000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 16666666.6667,
+        "scene_description": "The video features animated baby characters on a beach setting, dancing joyfully while singing about belly buttons. The vibrant colors and cheerful expressions maintain a playful tone. The animation style is bright and colorful, appealing to a young audience. Each character exhibits specific movements that reflect the lyrics, adding to the engagement. The backdrop transitions from a beach scene with clouds to playful animations, enhancing visual interest. The overall progression keeps the focus on the fun, educational theme surrounding body awareness.",
+        "detailed_video_analysis": {
+          "story_arc": "The short opens with a catchy and rhythmic introduction focusing on a belly button, engaging the audience immediately. In the middle, the characters dance and move in sync with the lyrics, emphasizing the song's playful nature. As the song continues, the visuals escalate with more character interactions, creating a sense of excitement. The engaging choreography and smiling faces keep the viewer invested throughout. The payoff comes when the characters all express joy and fun surrounding a common theme, leaving the audience with a light-hearted feeling. The structure reinforces a simple, educational message through entertaining visuals.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: Bright beach backdrop with animated characters introduced, setting a joyful tone.",
+            "Beat 2 [3-7s]: Characters perform synchronized movements, enhancing engagement and visual appeal.",
+            "Beat 3 [7-12s]: Escalation with rhythmic dancing, capturing audience focus and building excitement.",
+            "Beat 4 [12-20s]: Characters express joy, concluding with an emphasis on fun and education around body awareness."
+          ],
+          "shot_composition": "The animation employs mid-shots of characters with a consistent framing focus on their playful actions, enhancing viewer connection. Frequent use of wide shots captures the beach setting, while close-ups on characters emphasize their expressions and interactions.",
+          "editing_and_pacing": "The pacing is medium, allowing for rhythmic transitions that match the upbeat song. Cuts synchronize with lyrical emphasis, maintaining a steady flow that aids retention. The movements have a bouncy quality, enhancing the playful tone.",
+          "on_screen_text_and_graphics": "No text overlays are present, allowing the visuals and music to carry the narrative. Graphics include vibrant colors and animated features instead.",
+          "audio_and_voice_pattern": "The upbeat music is lively and catchy, synchronized with the characters' movements. The vocal rhythm matches the visual tempo, creating an engaging auditory experience.",
+          "recreation_blueprint": [
+            "1. Create a catchy educational song with simple, relatable lyrics.",
+            "2. Develop colorful, animated characters that embody joy and playfulness.",
+            "3. Set the animation in an appealing backdrop (e.g., beach) to enhance visuals.",
+            "4. Align character movements with lyrics for engagement during the chorus.",
+            "5. Use a catchy melody to ensure easy recall and sing-along potential.",
+            "6. Maintain a steady pacing that matches the rhythm of the song for retention."
+          ]
+        },
+        "hook": "On my belly, on my belly, there's a belly butchin'",
+        "hook_style": "comedy",
+        "niche": "education",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "medium",
+        "has_trending_audio": true,
+        "cta_present": false,
+        "estimated_retention": "80%",
+        "strengths": [
+          "Engaging and catchy educational content for young audiences.",
+          "Bright, colorful animation that captures attention.",
+          "Simple, rhythmic lyrics enhance recall and participation."
+        ],
+        "weaknesses": [
+          "Lack of text on screen for additional engagement.",
+          "No direct call to action for audience interaction."
+        ],
+        "replication_tips": "1. Ensure catchy and relatable content for the target age group. 2. Maintain vibrant visuals to keep the audience's attention throughout.",
+        "transcript": "On my belly, on my belly, there's a belly butchin'\nOn my belly, on my belly, there's a belly butchin'\nOh, I don't know how we got there but I'm what I got\nWhat? On my belly, on my belly, there's a belly butchin'",
+        "transcript_source": "whisper",
+        "transcript_available": true,
+        "transcript_char_count": 211,
+        "viral_score": 16666666.67,
+        "engagement_rate": 0.0
+      },
+      {
+        "video_id": "tbxVSEBdnrQ",
+        "title": "Sharing Is Caring with Johny and Monica #loolookids #shorts",
+        "url": "https://www.youtube.com/watch?v=tbxVSEBdnrQ",
+        "channel": "@LooLooKids",
+        "views": 768000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 10666666.6667,
+        "scene_description": "Animated short likely centered around: Sharing Is Caring with Johny and Monica #loolookids #shorts. Full visual scene description was unavailable in this run.",
+        "detailed_video_analysis": {
+          "story_arc": "Unable to generate full scene analysis for this video in this run.",
+          "visual_timeline": [
+            "Beat 1: Metadata-only fallback, frame timeline unavailable."
+          ],
+          "shot_composition": "",
+          "editing_and_pacing": "",
+          "on_screen_text_and_graphics": "",
+          "audio_and_voice_pattern": "",
+          "recreation_blueprint": "Retry processing when video/captions/OpenAI are available."
+        },
+        "hook": "Watch this short's key moment.",
+        "hook_style": "unknown",
+        "niche": "other",
+        "format": "unknown",
+        "primary_emotion": "unknown",
+        "pacing": "medium",
+        "has_trending_audio": false,
+        "cta_present": false,
+        "estimated_retention": "0%",
+        "strengths": [],
+        "weaknesses": [],
+        "replication_tips": "",
+        "transcript": "See you next time.",
+        "transcript_source": "whisper",
+        "transcript_available": true,
+        "transcript_char_count": 18,
+        "viral_score": 10666666.67,
+        "engagement_rate": 0.0
+      },
+      {
+        "video_id": "dtqjilCM4ec",
+        "title": "#Share if this also happens to you 😂 #momLife",
+        "url": "https://www.youtube.com/watch?v=dtqjilCM4ec",
+        "channel": "@LooLooKids",
+        "views": 662000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 9194444.4444,
+        "scene_description": "The video features animated scenes in a colorful children's bedroom. A toddler and a caregiver, likely a mother, engage in playful interactions centered around bedtime routines. The atmosphere is warm and inviting, adorned with children's drawings on the walls and cheerful bedding. The visuals exhibit a light-hearted tone and create an emotionally engaging environment. As the scenes progress, the toddler's facial expressions change from innocent curiosity to contentment, culminating in a cozy ending with toys.",
+        "detailed_video_analysis": {
+          "story_arc": "The short opens with a nurturing moment, establishing a bedtime setting where a mother figure affectionately interacts with the toddler, creating a sense of warmth. The middle sequence escalates the interaction, with humorous exchanges that depict typical 'mom life' scenarios, resonating with parents. The ending reveals a cozy and satisfied child, encapsulating the joy of such everyday moments. This simplistic yet relatable narrative captures the essence of family life, allowing viewers to reflect on their own experiences.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The mother leans down to kiss the toddler, setting a loving tone. This connection engages the audience immediately.",
+            "Beat 2 [3-7s]: The toddler is shown smiling and awake, with a quick camera zoom enhancing the anticipation of playful interactions and drawing viewer attention.",
+            "Beat 3 [7-12s]: The toddler reacts with excitement as the caregiver presents toys or snacks, escalating the playful atmosphere and viewer expectations.",
+            "Beat 4 [12-20s]: The toddler is finally depicted snuggled in bed with a toy, showcasing a peaceful ending that evokes warmth and emotional satisfaction."
+          ],
+          "shot_composition": "The short employs a mix of close-ups and medium shots to capture the interactions, emphasizing emotional expressions. The camera maintains a steady framing, allowing for a smooth flow between scenes. The bright colors and dynamic angles help hold attention.",
+          "editing_and_pacing": "The editing rhythm is quick yet smooth, with sharp cuts between scenes that maintain high energy. The pacing allows for moments of comedic timing while creating a flowing narrative that keeps audiences engaged.",
+          "on_screen_text_and_graphics": "There is no explicit on-screen text or graphics used in this short, relying solely on visual storytelling to convey the narrative.",
+          "audio_and_voice_pattern": "The background music is upbeat and cheerful, complementing the playful visuals. The audio syncs well with each visual transition, enhancing viewers' emotional engagement through rhythmic beats that underscore key moments.",
+          "recreation_blueprint": [
+            "1. Begin with a relatable scenario for parents, focusing on a family routine.",
+            "2. Use engaging animated characters with exaggerated facial expressions.",
+            "3. Incorporate warm, colorful settings filled with family-friendly visuals.",
+            "4. Maintain quick editing rhythms to enhance comedic effects.",
+            "5. Use upbeat background music to create a lively atmosphere.",
+            "6. End with a satisfying resolution that resonates emotionally with viewers."
+          ]
+        },
+        "hook": "Relatable funny moments of bedtime with kids.",
+        "hook_style": "comedy",
+        "niche": "lifestyle",
+        "format": "animation",
+        "primary_emotion": "humor",
+        "pacing": "fast",
+        "has_trending_audio": false,
+        "cta_present": false,
+        "estimated_retention": "82%",
+        "strengths": [
+          "Engaging and relatable content for parents.",
+          "High-quality animation that draws viewer attention.",
+          "Quick pacing that maintains audience engagement."
+        ],
+        "weaknesses": [
+          "Lacks explicit call-to-action.",
+          "No text or captions may limit understanding for some viewers."
+        ],
+        "replication_tips": "1. Focus on common family experiences to resonate with a broad audience. 2. Use vibrant visuals and effective pacing to maintain viewer interest.",
+        "transcript": "foreign [Music] [Music]",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 23,
+        "viral_score": 9194444.44,
+        "engagement_rate": 0.0
+      },
+      {
+        "video_id": "MYymQoWYb4w",
+        "title": "Learn Colors! 🍦🌈 Education for Kids!",
+        "url": "https://www.youtube.com/watch?v=MYymQoWYb4w",
+        "channel": "@Cocomelon",
+        "views": 620000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 8611111.1111,
+        "scene_description": "The video begins with an empty ice cream cone against a bright blue background. Gradually, colorful scoops of ice cream are added, starting with red and moving through yellow, green, blue, purple, and pink. Each color is visually distinct, promoting a sense of excitement and anticipation. The animated ice cream becomes more elaborate, culminating in a tall, vibrant tower of ice cream. This progression keeps the viewer intrigued while highlighting color learning for kids.",
+        "detailed_video_analysis": {
+          "story_arc": "The video starts with a question about ice cream color, immediately engaging the audience. As colors are introduced, the ice cream cone fills with vibrant scoops, showcasing color variety. The central section builds excitement as multiple colors are stacked, emphasizing a sense of fun and creativity. The ending reveals the full, colorful ice cream cone, evoking a feeling of joy and satisfaction. The final prompt about making another encourages interaction, completing a positive story cycle.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: An empty cone appears, bright blue background sets a cheerful tone; introduces the theme.",
+            "Beat 2 [3-7s]: The first scoop (red) is added, reinforcing engagement through immediate color acknowledgment.",
+            "Beat 3 [7-12s]: Additional colors (yellow, green) are stacked, creating visual escalation and anticipation for the next reveal.",
+            "Beat 4 [12-20s]: The complete colorful cone is shown, evoking joy, ending with an invitation to recreate the fun."
+          ],
+          "shot_composition": "The animation maintains a centered, straightforward perspective, utilizing close-ups during color reveals and maintaining continuity with a consistent aesthetic. The layering of ice cream scoops is evident, emphasizing verticality and vibrancy.",
+          "editing_and_pacing": "The cuts are quick and rhythmic, aligning closely with the voiceover and music, fostering an energetic flow. The pacing is medium-fast, helping to maintain viewer interest throughout the rapid color revelations.",
+          "on_screen_text_and_graphics": "The video includes playful text labels for each color as they are introduced, contributing to the educational aspect. Fun emojis and the channel logo appear in the corners for branding.",
+          "audio_and_voice_pattern": "Upbeat music complements the visuals, coupled with a lively voiceover that matches the playful nature of the animation. The cadence is engaging, inviting young viewers to learn along.",
+          "recreation_blueprint": [
+            "1. Choose a vibrant and simple theme relevant to kids.",
+            "2. Create a basic but colorful animation of an object (e.g., ice cream).",
+            "3. Develop a script that includes engaging questions about colors.",
+            "4. Utilize quick cuts to keep the pacing lively and engaging.",
+            "5. Add fun graphics and text overlays for educational reinforcement.",
+            "6. Incorporate cheerful background music and sync voiceovers with the visual flow."
+          ]
+        },
+        "hook": "What color is the fruit ice cream?",
+        "hook_style": "question",
+        "niche": "education",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "medium",
+        "has_trending_audio": true,
+        "cta_present": true,
+        "estimated_retention": "82%",
+        "strengths": [
+          "Engaging visual progression keeps young viewers captivated.",
+          "Educational content is seamlessly integrated with fun visuals.",
+          "Bright colors and animation evoke a positive emotional response."
+        ],
+        "weaknesses": [
+          "Limited narrative complexity may not engage older audiences.",
+          "Lack of character interaction could affect emotional engagement."
+        ],
+        "replication_tips": "Focus on vibrant visuals and pacing; use questions to engage young audiences.",
+        "transcript": "What color is the fruit ice cream?\nRed.\nYellow.\nGreen.\nBlue.\nPurple.\nAnd pink.\nRight.\nI can't wait to eat my fruit ice cream.\nLet's make another one.",
+        "transcript_source": "whisper",
+        "transcript_available": true,
+        "transcript_char_count": 149,
+        "viral_score": 8611111.11,
+        "engagement_rate": 0.0
+      },
+      {
+        "video_id": "_uVJ89IcYJ4",
+        "title": "Coconut Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+        "url": "https://www.youtube.com/watch?v=_uVJ89IcYJ4",
+        "channel": "@videogyanshows",
+        "views": 488000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 6777777.7778,
+        "scene_description": "The animation centers around two playful characters, a young boy and a baby, in a colorful outdoor setting. The boy is shown engaging in various activities like jumping and playing with a ball, while the baby character observes and interacts with the environment. Lush green grass and bright flowers create a vibrant backdrop, enhancing the playful mood. The visuals transition through different expressions and actions, maintaining a lighthearted and youthful tone. The consistent star theme, evident in both backgrounds and character attire, ties the scenes together and appeals to a young audience.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with playful energy, introducing the boy jumping and enjoying the outdoors. As he plays with a ball, the focus shifts to creative expressions from the baby character, establishing a fun interaction. The middle section builds excitement with the various playful actions and cheerful engagement of the characters. The climax showcases heightened emotions such as joy and surprise, leading to the characters discovering something interesting. Ultimately, the short concludes with a light, celebratory moment, leaving viewers feeling happy and entertained.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The boy jumps energetically near a tree, setting a joyful tone and capturing attention immediately.",
+            "Beat 2 [3-7s]: A visual shift occurs as the boy holds a green ball, which introduces a new element to the play, maintaining viewer engagement.",
+            "Beat 3 [7-12s]: The boy's contemplative expression adds depth, hinting at an upcoming playful action, building suspense.",
+            "Beat 4 [12-20s]: The baby character's delighted interactions culminate in an expressive moment, providing a strong emotional payoff."
+          ],
+          "shot_composition": "The animation employs a mixture of medium shots and close-ups. The camera remains focused on the characters, enhancing their emotions and actions. Backgrounds are colorful and animated, contributing to an immersive experience.",
+          "editing_and_pacing": "The cut rhythm is quick, with transitions that match the upbeat music, maintaining a lively pace. Scenes shift smoothly to keep viewer attention, encouraging continuous engagement through fast-paced actions and reactions.",
+          "on_screen_text_and_graphics": "Text such as the show's title 'Too Too Boy' is displayed at the beginning and end, along with playful star graphics throughout the video, enhancing the visual appeal for children.",
+          "audio_and_voice_pattern": "The background music is cheerful and rhythmic, designed to enhance the playful mood without overpowering the visual elements. The cadence is upbeat, syncing well with the animations.",
+          "recreation_blueprint": "1. Conceptualize a simple narrative featuring two playful characters. 2. Create colorful outdoor settings filled with vibrant elements. 3. Design expressive character animations that convey joy and surprise. 4. Incorporate rhythmical background music to match visual energy. 5. Use quick cuts to maintain an engaging pace. 6. Add playful graphics and text to enhance visual storytelling."
+        },
+        "hook": "Playful characters in a vibrant world engage in joyful activities.",
+        "hook_style": "story",
+        "niche": "other",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "fast",
+        "has_trending_audio": false,
+        "cta_present": false,
+        "estimated_retention": "85%",
+        "strengths": [
+          "Engaging colorful visuals that attract children's attention.",
+          "Fast-paced editing keeps the narrative lively and fun.",
+          "Strong emotional expressions encourage empathy and connection."
+        ],
+        "weaknesses": [
+          "Lack of dialogue may limit deeper engagement.",
+          "No clear educational or moral takeaway could reduce retention for some audiences."
+        ],
+        "replication_tips": "1. Utilize vibrant colors and dynamic characters to appeal to young viewers. 2. Focus on fast-paced edits that keep the energy high and maintain engagement.",
+        "transcript": "foreign [Music] [Music] [Music] [Music]",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 39,
+        "viral_score": 6777777.78,
+        "engagement_rate": 0.0
+      },
+      {
+        "video_id": "a7DUUTfIOb4",
+        "title": "Alien Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+        "url": "https://www.youtube.com/watch?v=a7DUUTfIOb4",
+        "channel": "@videogyanshows",
+        "views": 473000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 6569444.4444,
+        "scene_description": "The video follows an animated character, a small boy, who interacts with a green alien mask. It opens in a colorful room, predominantly pink, emphasizing a playful and bright atmosphere. The animation features vibrant colors and exaggerated expressions. As the boy wears the alien mask, he transitions from curious to surprised, capturing the audience’s attention. The story unfolds with the character trying on the mask and exploring his new alien look in a mirror. The setting and character actions exhibit a lighthearted tone suitable for children.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with the boy peeking with intrigue, introducing curiosity. In the middle, he displays joy while wearing an alien mask, followed by surprise and mild confusion as he explores his new appearance. The setting transitions to a mirror where the boy examines himself in the alien guise. The short ends with a humorous reaction as he embraces his alien identity, cultivating a playful emotional response. The pacing builds suspense leading to the comedic reveal, fully engaging young viewers throughout.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The boy's face appears, peeking over an object, creating intrigue and curiosity.",
+            "Beat 2 [3-7s]: The boy dons a green alien mask, enhancing visual engagement with bright colors and laughter.",
+            "Beat 3 [7-12s]: The boy’s curiosity escalates as he observes his reflection, building anticipation for the comedic reveal.",
+            "Beat 4 [12-20s]: He fully embraces the alien persona with exaggerated expressions, evoking laughter and joy."
+          ],
+          "shot_composition": "The short features close-up shots, emphasizing the boy’s facial expressions. The animation utilizes dynamic angles as he moves closer to the mirror, enhancing the sense of exploration and surprise. Common framing incorporates the character centrally to maintain focus.",
+          "editing_and_pacing": "The cuts are quick, aligning with the upbeat music, which keeps the energy high and the audience engaged. Transitions occur sharply, with movements timed to musical beats, reinforcing the playful rhythm.",
+          "on_screen_text_and_graphics": "No specific on-screen text or graphics are used, relying on animation and character expressions to convey humor and engagement.",
+          "audio_and_voice_pattern": "The background music is cheerful and rhythmic, matching the visuals. Sound effects, such as laughter, punctuate key moments, enhancing the comedic tone without spoken dialogue.",
+          "recreation_blueprint": [
+            "1. Develop a simple script focusing on a central comedic idea.",
+            "2. Create vibrant character designs appealing to children.",
+            "3. Use upbeat music to maintain a lively atmosphere.",
+            "4. Incorporate quick cuts and dynamic camera angles for visual interest.",
+            "5. Focus on exaggerated expressions to convey emotions effectively.",
+            "6. Ensure the pacing is quick to align with energetic music, sustaining viewer engagement."
+          ]
+        },
+        "hook": "A boy transforms into a green alien with a funny mask.",
+        "hook_style": "comedy",
+        "niche": "education",
+        "format": "animation",
+        "primary_emotion": "humor",
+        "pacing": "fast",
+        "has_trending_audio": true,
+        "cta_present": false,
+        "estimated_retention": "82%",
+        "strengths": [
+          "High energy and vibrant visuals enhance viewer engagement.",
+          "Relatable humor appeals strongly to a young audience.",
+          "Simple plot encourages imagination and creativity."
+        ],
+        "weaknesses": [
+          "Lacks dialogue, which may limit accessibility for some viewers.",
+          "Absence of a clear educational takeaway."
+        ],
+        "replication_tips": "1. Use relatable themes that resonate with children. 2. Maintain a quick editing style to preserve viewer interest.",
+        "transcript": "[Music] [Applause] thank you [Music] [Music] [Music] hahaha huh [Music] [Music]",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 79,
+        "viral_score": 6569444.44,
+        "engagement_rate": 0.0
+      },
+      {
+        "video_id": "Q4BuU5prBdk",
+        "title": "Pop The Bubbles | wheels on the bus | Play Outside Bubbles Song | Nursery rhymes & kids song #shorts",
+        "url": "https://www.youtube.com/watch?v=Q4BuU5prBdk",
+        "channel": "@JugnuKidsVideos",
+        "views": 464000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 6444444.4444,
+        "scene_description": "The video opens with a vibrant garden setting featuring blooming flowers and cartoon characters. A purple container labeled 'WASH' is seen, and a child’s hand scoops out bubble solution. As the bubbles begin to appear, the cheerful atmosphere enhances with bright colors and playful sounds. A young child plays with bubbles, laughing and interacting joyfully with the scene. The animation emphasizes emotions through expressive character faces and their glee with bubbles floating all around.",
+        "detailed_video_analysis": {
+          "story_arc": "The short begins with a playful setup in a colorful outdoor scene where bubble making is introduced. The middle section showcases children excitedly playing and engaging with the bubbles, setting a joyful tone. As the video progresses, the characters show increasing delight as bubbles float higher and pop, leading to communal laughter. The conclusion delivers an emotional payoff as the enjoyment solidifies with catchy lines about the bubbles and their playful essence, leaving viewers with a sense of carefree joy.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The video opens with the brightly colored garden and a 'WASH' container, capturing attention with its vibrant visuals and hinting at bubble-making.",
+            "Beat 2 [3-7s]: A hand scoops bubble solution, shifting focus to a child, enhancing viewer engagement through relatable childhood activities.",
+            "Beat 3 [7-12s]: Characters express delight watching bubbles float, escalating excitement with viewer anticipation for fun and laughter.",
+            "Beat 4 [12-20s]: The climax features children amidst floating bubbles, showcasing their glee, leading to emotional satisfaction as they celebrate the playful moment."
+          ],
+          "shot_composition": "The style is animated with strong colors in a wide-shot format to encompass the entire garden setting. Close-ups of character actions (like bubble scooping) create intimacy, while medium shots show interactions among characters.",
+          "editing_and_pacing": "The editing features quick cuts between scenes of bubble-making and children playing, maintaining a fast cadence that aligns with the upbeat music, enhancing viewer engagement throughout.",
+          "on_screen_text_and_graphics": "Text appears with key phrases like 'my bubbles', reinforcing the theme. Generally, the style is playful, complementing the cheerful animation theme.",
+          "audio_and_voice_pattern": "Cheerful, upbeat music runs throughout, syncing seamlessly with character actions. The upbeat voiceover captures children's excitement, with a rhythm that matches the playful visuals.",
+          "recreation_blueprint": "1. Choose a bright, cheerful garden setting for visuals. 2. Create engaging and expressive characters that resonate with children. 3. Utilize fast-paced editing with cheerful background music. 4. Focus on relatable themes like bubble play to evoke emotions. 5. Ensure characters have moments of joy and involvement. 6. End with a strong emotional payoff that resonates with the primary audience."
+        },
+        "hook": "Joyful bubbles floating all around in a colorful garden setting!",
+        "hook_style": "story",
+        "niche": "lifestyle",
+        "format": "animation",
+        "primary_emotion": "joy",
+        "pacing": "fast",
+        "has_trending_audio": true,
+        "cta_present": false,
+        "estimated_retention": "85%",
+        "strengths": [
+          "Bright, colorful visuals that attract children.",
+          "Emotional engagement through relatable content.",
+          "High-paced editing keeps viewer attention."
+        ],
+        "weaknesses": [
+          "Lack of direct call-to-action.",
+          "Limited narrative complexity could reduce appeal for older audiences."
+        ],
+        "replication_tips": "Focus on creating colorful, engaging visuals and characters that evoke joy. Utilize fast pacing and upbeat music to maintain viewer interest.",
+        "transcript": "[Music] bubbles my bubbles my bubbles I just can't stop all my pretty bubbles floating by all my pretty bubbles in the sky pretty bubbles to the top of the Treetops bubbles my bubbles go pop bubbles my bubbles go pop ples my bubbles my bubbles I just can't stop all my pretty bubbles in the air all my pretty bubbles everywhere [Music] go pop thank you",
+        "transcript_source": "captions",
+        "transcript_available": true,
+        "transcript_char_count": 352,
+        "viral_score": 6444444.44,
+        "engagement_rate": 0.0
+      },
+      {
+        "video_id": "9I1Q_VurwF4",
+        "title": "Easy CoComelon Crafts! DIY Baby Cody 1-2-3! #shorts #cocomelon",
+        "url": "https://www.youtube.com/watch?v=9I1Q_VurwF4",
+        "channel": "@Cocomelon",
+        "views": 462000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 6416666.6667,
+        "scene_description": "The video begins with a silhouette of a child figure against a bright turquoise background, signifying the start of a crafts project. A hand appears to place the outline down, transitioning to layers and adding color. The child character is built up in stages, with vivid hues for clothing and playful details like shoe designs, culminating in a fully animated character with big eyes and a smile. The progression showcases creativity and step-by-step crafting, appealing visually through its bright colors and engaging character design.",
+        "detailed_video_analysis": {
+          "story_arc": "The beginning focuses on initiating the craft with a simple silhouette, engaging viewers with anticipation of transformation. As layers of color and details are added, it showcases a crafting process, each segment highlights improvement and completion, building excitement. The middle emphasizes the assembled character's features and expressions, enhancing viewer engagement. Finally, the conclusion reveals a fully animated character who performs a joyful action, providing a satisfying payoff and emotional connection to the built creation.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: A silhouette of a child appears, generating intrigue about the crafting process. This sets the stage for creativity.",
+            "Beat 2 [3-7s]: The silhouette transitions as layers of color and clothing are added, creating visual depth and engaging the audience.",
+            "Beat 3 [7-12s]: The character is finalized with animated features and playful expressions, escalating viewer interest through visual enhancement.",
+            "Beat 4 [12-20s]: The fully animated character dances joyfully, offering a thrilling payoff that evokes happiness and satisfaction."
+          ],
+          "shot_composition": "The video employs close-up shots of the character assembly process, transitioning from static silhouettes to dynamic, animated features, enhancing engagement through visual clarity.",
+          "editing_and_pacing": "Cuts are quick and rhythmic, maintaining a medium pace that supports retention without overwhelming viewers. Each segment flows naturally into the next, ensuring a smooth viewing experience.",
+          "on_screen_text_and_graphics": "No text overlays are present, allowing visuals to communicate the crafting story fully. Emphasis remains on the character’s progression and animations.",
+          "audio_and_voice_pattern": "The audio consists of cheerful, upbeat music that syncs well with the building excitement of the crafting process, enhancing the playful atmosphere.",
+          "recreation_blueprint": [
+            "1. Start with a bright colored backdrop.",
+            "2. Use a silhouette or basic shape as a starting point.",
+            "3. Layer colors and designs gradually to show progression.",
+            "4. Animate the final character with engaging movements.",
+            "5. Sync background music to match the video’s rhythm.",
+            "6. Maintain a quick editing style for dynamic visual appeal."
+          ]
+        },
+        "hook": "Watch as we create Baby Cody step by step!",
+        "hook_style": "tutorial",
+        "niche": "other",
+        "format": "tutorial",
+        "primary_emotion": "joy",
+        "pacing": "medium",
+        "has_trending_audio": false,
+        "cta_present": false,
+        "estimated_retention": "82%",
+        "strengths": [
+          "Visually engaging and colorful craft processes.",
+          "Clear step-by-step progression holds viewer attention.",
+          "Emotional payoff with animated character brings joy."
+        ],
+        "weaknesses": [
+          "Lack of narrative voice can limit engagement.",
+          "No explicit call-to-action may reduce viewer interaction."
+        ],
+        "replication_tips": "1. Utilize vibrant colors and clear visuals to maintain interest. 2. Keep editing brisk to enhance engagement without losing clarity.",
+        "transcript": "",
+        "transcript_source": "whisper",
+        "transcript_available": false,
+        "transcript_char_count": 0,
+        "viral_score": 6416666.67,
+        "engagement_rate": 0.0
+      },
+      {
+        "video_id": "t4j8JWKGjVY",
+        "title": "Endangered Animals Part-1 #animalshorts #kidsshorts #kidslearning #elephant #animals #kidsfun #funny",
+        "url": "https://www.youtube.com/watch?v=t4j8JWKGjVY",
+        "channel": "@ChuChuTV",
+        "views": 441000000,
+        "likes": 0,
+        "comments": 0,
+        "duration": 0,
+        "upload_date": null,
+        "upload_datetime": null,
+        "thumbnail": null,
+        "description": "",
+        "views_per_hour": 6125000.0,
+        "scene_description": "The video opens with a colorful jungle setting featuring an Asian Elephant partially obscured by a yellow shape. As the sequence progresses, the elephant is visually revealed alongside key information identifying it as an Asian Elephant. Transitioning to a Bonobo, the scene changes to a close-up of the primate climbing a stick, again with a yellow outline before revealing the name 'Bonobo'. The vibrant animations and clear, engaging visuals maintain a playful tone throughout.",
+        "detailed_video_analysis": {
+          "story_arc": "Beginning with the introduction of an Asian Elephant, the video captures the viewer's attention with a playful reveal style. The middle section shifts to a Bonobo, mimicking the first reveal while maintaining excitement. Each animal's introduction is concise, effectively keeping the audience engaged with quick transitions. The end wraps up with the Bonobo fully revealed, encouraging a sense of connection with the characters introduced. Overall, the tempo encourages swift yet impactful storytelling.",
+          "visual_timeline": [
+            "Beat 1 [0-3s]: The screen shows a partially revealed Asian Elephant outlined in yellow, creating intrigue about its identity.",
+            "Beat 2 [3-7s]: Transitioning, the elephant is fully revealed alongside the label 'Asian Elephant', enhancing clarity.",
+            "Beat 3 [7-12s]: A shift to the Bonobo, outlined in yellow, draws direct comparison while sustaining viewer interest.",
+            "Beat 4 [12-20s]: The Bonobo is fully displayed and labeled, concluding with a playful completion to the introductions."
+          ],
+          "shot_composition": "The animation uses static framing with slight movement. The main subjects (Asian Elephant and Bonobo) are placed centrally, allowing close-up details while engaging the audience visually. The simplicity in composition supports clarity of information presented.",
+          "editing_and_pacing": "The cut rhythm is fast, transitioning between animal reveals within 3 to 5 seconds to maintain viewer interest. Quick cuts and smooth transitions help sustain excitement and capture attention throughout the clip.",
+          "on_screen_text_and_graphics": "On-screen text appears prominently, labeling each animal ('Asian Elephant' and 'Bonobo') in clear, colorful fonts. The yellow outlines serve as graphics to prompt viewers to guess the identity of the animals.",
+          "audio_and_voice_pattern": "The upbeat music is paired with friendly voiceovers, delivering a playful cadence that matches the animations. The pacing of the audio syncs well with visual shifts, creating an engaging experience.",
+          "recreation_blueprint": [
+            "1. Develop colorful, engaging animal animations suitable for an educational audience.",
+            "2. Introduce animals with playful outlines or shapes to create intrigue.",
+            "3. Use bright, clear fonts for on-screen text to enhance readability.",
+            "4. Pair lively music with friendly voiceovers to create a cheerful atmosphere.",
+            "5. Maintain a quick editing rhythm to keep audience attention throughout.",
+            "6. Conclude with a clear reveal of each character, encouraging engagement and emotional connection."
+          ]
+        },
+        "hook": "Guess the identity of this mysterious animal!",
+        "hook_style": "question",
+        "niche": "education",
+        "format": "animation",
+        "primary_emotion": "curiosity",
+        "pacing": "fast",
+        "has_trending_audio": false,
+        "cta_present": false,
+        "estimated_retention": "85%",
+        "strengths": [
+          "Engaging visual layers that maintain interest.",
+          "Clear educational value for young viewers.",
+          "Fast-paced editing keeps attention high."
+        ],
+        "weaknesses": [
+          "No explicit call-to-action could limit engagement.",
+          "Lack of deeper content might reduce educational impact."
+        ],
+        "replication_tips": "Incorporate interactive elements to mimic engagement; use vibrant visuals to enhance appeal.",
+        "transcript": "It's an Asian Elephant.\nIt's a Pinobo.",
+        "transcript_source": "whisper",
+        "transcript_available": true,
+        "transcript_char_count": 38,
+        "viral_score": 6125000.0,
+        "engagement_rate": 0.0
+      }
+    ],
+    "niche_groups": {
+      "education": {
+        "count": 10,
+        "total_views": 4674000000,
+        "avg_viral_score": 6491666.67,
+        "top_short": {
+          "video_id": "y8kneKeNyCI",
+          "title": "Belly Button Song Dance! Learn about the Body! CoComelon #Shorts",
+          "url": "https://www.youtube.com/watch?v=y8kneKeNyCI",
+          "channel": "@Cocomelon",
+          "views": 1200000000,
+          "likes": 0,
+          "comments": 0,
+          "duration": 0,
+          "upload_date": null,
+          "upload_datetime": null,
+          "thumbnail": null,
+          "description": "",
+          "views_per_hour": 16666666.6667,
+          "scene_description": "The video features animated baby characters on a beach setting, dancing joyfully while singing about belly buttons. The vibrant colors and cheerful expressions maintain a playful tone. The animation style is bright and colorful, appealing to a young audience. Each character exhibits specific movements that reflect the lyrics, adding to the engagement. The backdrop transitions from a beach scene with clouds to playful animations, enhancing visual interest. The overall progression keeps the focus on the fun, educational theme surrounding body awareness.",
+          "detailed_video_analysis": {
+            "story_arc": "The short opens with a catchy and rhythmic introduction focusing on a belly button, engaging the audience immediately. In the middle, the characters dance and move in sync with the lyrics, emphasizing the song's playful nature. As the song continues, the visuals escalate with more character interactions, creating a sense of excitement. The engaging choreography and smiling faces keep the viewer invested throughout. The payoff comes when the characters all express joy and fun surrounding a common theme, leaving the audience with a light-hearted feeling. The structure reinforces a simple, educational message through entertaining visuals.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: Bright beach backdrop with animated characters introduced, setting a joyful tone.",
+              "Beat 2 [3-7s]: Characters perform synchronized movements, enhancing engagement and visual appeal.",
+              "Beat 3 [7-12s]: Escalation with rhythmic dancing, capturing audience focus and building excitement.",
+              "Beat 4 [12-20s]: Characters express joy, concluding with an emphasis on fun and education around body awareness."
+            ],
+            "shot_composition": "The animation employs mid-shots of characters with a consistent framing focus on their playful actions, enhancing viewer connection. Frequent use of wide shots captures the beach setting, while close-ups on characters emphasize their expressions and interactions.",
+            "editing_and_pacing": "The pacing is medium, allowing for rhythmic transitions that match the upbeat song. Cuts synchronize with lyrical emphasis, maintaining a steady flow that aids retention. The movements have a bouncy quality, enhancing the playful tone.",
+            "on_screen_text_and_graphics": "No text overlays are present, allowing the visuals and music to carry the narrative. Graphics include vibrant colors and animated features instead.",
+            "audio_and_voice_pattern": "The upbeat music is lively and catchy, synchronized with the characters' movements. The vocal rhythm matches the visual tempo, creating an engaging auditory experience.",
+            "recreation_blueprint": [
+              "1. Create a catchy educational song with simple, relatable lyrics.",
+              "2. Develop colorful, animated characters that embody joy and playfulness.",
+              "3. Set the animation in an appealing backdrop (e.g., beach) to enhance visuals.",
+              "4. Align character movements with lyrics for engagement during the chorus.",
+              "5. Use a catchy melody to ensure easy recall and sing-along potential.",
+              "6. Maintain a steady pacing that matches the rhythm of the song for retention."
+            ]
+          },
+          "hook": "On my belly, on my belly, there's a belly butchin'",
+          "hook_style": "comedy",
+          "niche": "education",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "medium",
+          "has_trending_audio": true,
+          "cta_present": false,
+          "estimated_retention": "80%",
+          "strengths": [
+            "Engaging and catchy educational content for young audiences.",
+            "Bright, colorful animation that captures attention.",
+            "Simple, rhythmic lyrics enhance recall and participation."
+          ],
+          "weaknesses": [
+            "Lack of text on screen for additional engagement.",
+            "No direct call to action for audience interaction."
+          ],
+          "replication_tips": "1. Ensure catchy and relatable content for the target age group. 2. Maintain vibrant visuals to keep the audience's attention throughout.",
+          "transcript": "On my belly, on my belly, there's a belly butchin'\nOn my belly, on my belly, there's a belly butchin'\nOh, I don't know how we got there but I'm what I got\nWhat? On my belly, on my belly, there's a belly butchin'",
+          "transcript_source": "whisper",
+          "transcript_available": true,
+          "transcript_char_count": 211,
+          "viral_score": 16666666.67,
+          "engagement_rate": 0.0
+        }
+      },
+      "other": {
+        "count": 5,
+        "total_views": 2339000000,
+        "avg_viral_score": 6497222.22,
+        "top_short": {
+          "video_id": "tbxVSEBdnrQ",
+          "title": "Sharing Is Caring with Johny and Monica #loolookids #shorts",
+          "url": "https://www.youtube.com/watch?v=tbxVSEBdnrQ",
+          "channel": "@LooLooKids",
+          "views": 768000000,
+          "likes": 0,
+          "comments": 0,
+          "duration": 0,
+          "upload_date": null,
+          "upload_datetime": null,
+          "thumbnail": null,
+          "description": "",
+          "views_per_hour": 10666666.6667,
+          "scene_description": "Animated short likely centered around: Sharing Is Caring with Johny and Monica #loolookids #shorts. Full visual scene description was unavailable in this run.",
+          "detailed_video_analysis": {
+            "story_arc": "Unable to generate full scene analysis for this video in this run.",
+            "visual_timeline": [
+              "Beat 1: Metadata-only fallback, frame timeline unavailable."
+            ],
+            "shot_composition": "",
+            "editing_and_pacing": "",
+            "on_screen_text_and_graphics": "",
+            "audio_and_voice_pattern": "",
+            "recreation_blueprint": "Retry processing when video/captions/OpenAI are available."
+          },
+          "hook": "Watch this short's key moment.",
+          "hook_style": "unknown",
+          "niche": "other",
+          "format": "unknown",
+          "primary_emotion": "unknown",
+          "pacing": "medium",
+          "has_trending_audio": false,
+          "cta_present": false,
+          "estimated_retention": "0%",
+          "strengths": [],
+          "weaknesses": [],
+          "replication_tips": "",
+          "transcript": "See you next time.",
+          "transcript_source": "whisper",
+          "transcript_available": true,
+          "transcript_char_count": 18,
+          "viral_score": 10666666.67,
+          "engagement_rate": 0.0
+        }
+      },
+      "comedy": {
+        "count": 2,
+        "total_views": 2063000000,
+        "avg_viral_score": 14326388.89,
+        "top_short": {
+          "video_id": "zpqmF24SjaU",
+          "title": "Bubble Gum Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+          "url": "https://www.youtube.com/watch?v=zpqmF24SjaU",
+          "channel": "@videogyanshows",
+          "views": 1700000000,
+          "likes": 0,
+          "comments": 0,
+          "duration": 0,
+          "upload_date": null,
+          "upload_datetime": null,
+          "thumbnail": null,
+          "description": "",
+          "views_per_hour": 23611111.1111,
+          "scene_description": "The animation features two characters: a boy with spiky hair and a toddler-like character with large eyes. The scene opens with the boy blowing a bubble with gum against a brick wall. The background alternates between a bright, colorful world and a setting defined by a solid brick color scheme. The toddler character displays excitement through exaggerated facial expressions and body movements, drawing the audience into a playful interaction focused on gum. As the narrative progresses, the toddler engages with the bubble gum, leading to a comedic moment revolving around the boy's experience and reactions.",
+          "detailed_video_analysis": {
+            "story_arc": "The short begins with a boy joyfully chewing gum and blowing a bubble, establishing the playful tone. The middle features the toddler character marveling at the boy's gum, creating intrigue. Tension builds as the toddler contemplates joining in on the fun, leading to an interaction where he expresses excitement and curiosity about the gum. Finally, the climax arrives when the gum's reveal and humorous exchanges lead to a playful conclusion, reflecting the joyful theme of childhood exploration.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: The boy is seen blowing a bubble, setting up the main activity of the video. The color palette is bright, engaging viewers immediately.",
+              "Beat 2 [3-7s]: The toddler appears, showing an excited expression, which shifts the focus from the boy to the interaction, creating anticipation.",
+              "Beat 3 [7-12s]: The tension escalates as the toddler contemplates trying the gum, introducing an element of curiosity that holds viewer attention.",
+              "Beat 4 [12-20s]: The final reveal showcases the gum's packaging, leading to a comedic expression by the toddler, creating an emotional payoff and laughter."
+            ],
+            "shot_composition": "Animation utilizes dynamic angles with fast cuts between the main characters. Close-ups highlight facial expressions while mid-shots encompass both characters in their interactions. The framing aligns with comedic timing, enhancing engagement.",
+            "editing_and_pacing": "Quick cuts maintain a fast rhythm, aligning with energetic visuals. The pacing creates urgency and anticipation, keeping viewers engaged. Transitioning between characters is seamless, enhancing story flow.",
+            "on_screen_text_and_graphics": "Text overlays appear subtly at the beginning and end, reinforcing the playful tone. No emojis or graphics distract from the characters, allowing their expressions to be the focal point.",
+            "audio_and_voice_pattern": "The upbeat, playful background music complements the animated visuals. Voiceovers reflect the excitement and expressions of the characters, synchronized with their actions.",
+            "recreation_blueprint": "1. Conceptualize a storyline focusing on a common childhood activity. 2. Create playful character designs with exaggerated features. 3. Utilize bright, engaging colors in animation. 4. Plan quick, dynamic editing to enhance comedic timing. 5. Incorporate lively background music and voiceovers for character engagement. 6. Strategically add text overlays to reinforce key themes without distractions."
+          },
+          "hook": "A boy blows a bubble while a toddler observes in awe.",
+          "hook_style": "story",
+          "niche": "comedy",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": true,
+          "cta_present": false,
+          "estimated_retention": "85%",
+          "strengths": [
+            "Engaging character dynamics that attract young audiences.",
+            "High energy and quick pacing sustain interest throughout.",
+            "Visually appealing animation style enhances relatability."
+          ],
+          "weaknesses": [
+            "Limited diversity in plot elements may reduce replay value.",
+            "Characters' interactions could benefit from deeper dialogue."
+          ],
+          "replication_tips": "1. Utilize relatable childhood themes to connect with audiences. 2. Ensure fast pacing with engaging visuals to maintain viewer interest.",
+          "transcript": "Oh\nOh",
+          "transcript_source": "whisper",
+          "transcript_available": true,
+          "transcript_char_count": 5,
+          "viral_score": 23611111.11,
+          "engagement_rate": 0.0
+        }
+      },
+      "lifestyle": {
+        "count": 2,
+        "total_views": 1126000000,
+        "avg_viral_score": 7819444.44,
+        "top_short": {
+          "video_id": "dtqjilCM4ec",
+          "title": "#Share if this also happens to you 😂 #momLife",
+          "url": "https://www.youtube.com/watch?v=dtqjilCM4ec",
+          "channel": "@LooLooKids",
+          "views": 662000000,
+          "likes": 0,
+          "comments": 0,
+          "duration": 0,
+          "upload_date": null,
+          "upload_datetime": null,
+          "thumbnail": null,
+          "description": "",
+          "views_per_hour": 9194444.4444,
+          "scene_description": "The video features animated scenes in a colorful children's bedroom. A toddler and a caregiver, likely a mother, engage in playful interactions centered around bedtime routines. The atmosphere is warm and inviting, adorned with children's drawings on the walls and cheerful bedding. The visuals exhibit a light-hearted tone and create an emotionally engaging environment. As the scenes progress, the toddler's facial expressions change from innocent curiosity to contentment, culminating in a cozy ending with toys.",
+          "detailed_video_analysis": {
+            "story_arc": "The short opens with a nurturing moment, establishing a bedtime setting where a mother figure affectionately interacts with the toddler, creating a sense of warmth. The middle sequence escalates the interaction, with humorous exchanges that depict typical 'mom life' scenarios, resonating with parents. The ending reveals a cozy and satisfied child, encapsulating the joy of such everyday moments. This simplistic yet relatable narrative captures the essence of family life, allowing viewers to reflect on their own experiences.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: The mother leans down to kiss the toddler, setting a loving tone. This connection engages the audience immediately.",
+              "Beat 2 [3-7s]: The toddler is shown smiling and awake, with a quick camera zoom enhancing the anticipation of playful interactions and drawing viewer attention.",
+              "Beat 3 [7-12s]: The toddler reacts with excitement as the caregiver presents toys or snacks, escalating the playful atmosphere and viewer expectations.",
+              "Beat 4 [12-20s]: The toddler is finally depicted snuggled in bed with a toy, showcasing a peaceful ending that evokes warmth and emotional satisfaction."
+            ],
+            "shot_composition": "The short employs a mix of close-ups and medium shots to capture the interactions, emphasizing emotional expressions. The camera maintains a steady framing, allowing for a smooth flow between scenes. The bright colors and dynamic angles help hold attention.",
+            "editing_and_pacing": "The editing rhythm is quick yet smooth, with sharp cuts between scenes that maintain high energy. The pacing allows for moments of comedic timing while creating a flowing narrative that keeps audiences engaged.",
+            "on_screen_text_and_graphics": "There is no explicit on-screen text or graphics used in this short, relying solely on visual storytelling to convey the narrative.",
+            "audio_and_voice_pattern": "The background music is upbeat and cheerful, complementing the playful visuals. The audio syncs well with each visual transition, enhancing viewers' emotional engagement through rhythmic beats that underscore key moments.",
+            "recreation_blueprint": [
+              "1. Begin with a relatable scenario for parents, focusing on a family routine.",
+              "2. Use engaging animated characters with exaggerated facial expressions.",
+              "3. Incorporate warm, colorful settings filled with family-friendly visuals.",
+              "4. Maintain quick editing rhythms to enhance comedic effects.",
+              "5. Use upbeat background music to create a lively atmosphere.",
+              "6. End with a satisfying resolution that resonates emotionally with viewers."
+            ]
+          },
+          "hook": "Relatable funny moments of bedtime with kids.",
+          "hook_style": "comedy",
+          "niche": "lifestyle",
+          "format": "animation",
+          "primary_emotion": "humor",
+          "pacing": "fast",
+          "has_trending_audio": false,
+          "cta_present": false,
+          "estimated_retention": "82%",
+          "strengths": [
+            "Engaging and relatable content for parents.",
+            "High-quality animation that draws viewer attention.",
+            "Quick pacing that maintains audience engagement."
+          ],
+          "weaknesses": [
+            "Lacks explicit call-to-action.",
+            "No text or captions may limit understanding for some viewers."
+          ],
+          "replication_tips": "1. Focus on common family experiences to resonate with a broad audience. 2. Use vibrant visuals and effective pacing to maintain viewer interest.",
+          "transcript": "foreign [Music] [Music]",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 23,
+          "viral_score": 9194444.44,
+          "engagement_rate": 0.0
+        }
+      },
+      "children's content": {
+        "count": 1,
+        "total_views": 297000000,
+        "avg_viral_score": 4125000.0,
+        "top_short": {
+          "video_id": "Gs6bQyvxBo8",
+          "title": "SuperMasha is in a hurry to help! 🦸‍♀️ @MashaBearRUSSIAN #SelfMadeHero #Shorts #cartoonforkids",
+          "url": "https://www.youtube.com/watch?v=Gs6bQyvxBo8",
+          "channel": "@MashaBearEN",
+          "views": 297000000,
+          "likes": 0,
+          "comments": 0,
+          "duration": 0,
+          "upload_date": null,
+          "upload_datetime": null,
+          "thumbnail": null,
+          "description": "",
+          "views_per_hour": 4125000.0,
+          "scene_description": "The short begins with Masha, an animated character with bright green eyes and a pink scarf, animatedly proclaiming her superhero identity. She interacts with a doll and a plush animal, showcasing a colorful children's room filled with toys. The animation style is vibrant and playful, emphasizing Masha's emotions as she expresses urgency. The setting shifts primarily between Masha's lively movement and her imaginative rescue mission, underscoring the fantastical elements of the narrative. The closing frames reveal Masha confidently displaying her saved toys, culminating in playful celebration.",
+          "detailed_video_analysis": {
+            "story_arc": "The short opens with Masha excitedly introducing herself as 'Super Masha,' drawing viewers into her superhero persona. In the middle, she enthusiastically engages with her toys, preparing for a whimsical rescue mission that creates anticipation. As she proclaims her success in saving everyone, the narrative builds momentum, making the audience root for Masha. Finally, the ending showcases Masha's triumph as she joyfully celebrates her accomplishments, delivering a satisfying closure that reinforces her character's charm and heroism.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: Masha exclaims 'no no I'm super Masha!' in a bright room filled with toys and a train track, establishing character and setting excitement.",
+              "Beat 2 [3-7s]: The visuals shift to Masha in a superhero outfit, intensifying engagement as children resonate with her playful demeanor.",
+              "Beat 3 [7-12s]: Masha showcases her determination to save her toys, escalating audience expectations of a fun and adventurous resolution.",
+              "Beat 4 [12-20s]: Masha joyfully declares 'I have saved everyone!' while showcasing her toys, providing emotional pay-off and satisfaction."
+            ],
+            "shot_composition": "The animation predominantly uses medium shots focusing on Masha, capturing her expressions and movements. Close-ups are employed during emotional highlights, particularly when she celebrates her accomplishments, enhancing connection with the audience.",
+            "editing_and_pacing": "The editing rhythm is brisk, with quick cuts that match Masha's energetic movements and enthusiastic dialogue. This pacing maintains engagement and excitement, leading viewers from one action to the next seamlessly.",
+            "on_screen_text_and_graphics": "No significant text overlays or graphics are present; the focus remains on the characters and animated actions.",
+            "audio_and_voice_pattern": "The background music is upbeat and playful, aligning with Masha's vocal delivery. The pacing of her speech matches her animated expressions, effectively engaging young viewers.",
+            "recreation_blueprint": [
+              "1. Establish a vibrant, child-friendly setting with colorful props.",
+              "2. Develop a central character with distinct personality traits (energetic and playful).",
+              "3. Use animation software to create expressive character movements.",
+              "4. Design a simple storyline focused on a problem and its joyful resolution.",
+              "5. Employ upbeat audio to enhance the emotional tone of the short.",
+              "6. Edit the video with quick cuts to maintain a fast-paced rhythm."
+            ]
+          },
+          "hook": "Masha enthusiastically declares herself 'Super Masha'!",
+          "hook_style": "story",
+          "niche": "children's content",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": true,
+          "cta_present": false,
+          "estimated_retention": "80%",
+          "strengths": [
+            "Engaging character with strong personality appeal.",
+            "Vibrant animation style captures children's attention.",
+            "Quick pacing maintains viewer interest throughout."
+          ],
+          "weaknesses": [
+            "Limited storyline depth may reduce repeat viewership.",
+            "No explicit call-to-action for further engagement."
+          ],
+          "replication_tips": "1. Focus on creating vibrant, relatable characters. 2. Maintain a fast editing rhythm to keep engagement high.",
+          "transcript": "no no I'm super Masha I'll see you all [Music] I have saved you I have saved everyone",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 85,
+          "viral_score": 4125000.0,
+          "engagement_rate": 0.0
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 16
+      },
+      {
+        "format": "unknown",
+        "count": 3
+      },
+      {
+        "format": "tutorial",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "story",
+        "count": 8
+      },
+      {
+        "style": "question",
+        "count": 5
+      },
+      {
+        "style": "comedy",
+        "count": 3
+      },
+      {
+        "style": "unknown",
+        "count": 3
+      },
+      {
+        "style": "tutorial",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "joy",
+        "count": 12
+      },
+      {
+        "emotion": "humor",
+        "count": 4
+      },
+      {
+        "emotion": "unknown",
+        "count": 3
+      },
+      {
+        "emotion": "curiosity",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "zpqmF24SjaU",
+      "title": "Bubble Gum Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+      "url": "https://www.youtube.com/watch?v=zpqmF24SjaU",
+      "channel": "@videogyanshows",
+      "views": 1700000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 23611111.1111,
+      "scene_description": "The animation features two characters: a boy with spiky hair and a toddler-like character with large eyes. The scene opens with the boy blowing a bubble with gum against a brick wall. The background alternates between a bright, colorful world and a setting defined by a solid brick color scheme. The toddler character displays excitement through exaggerated facial expressions and body movements, drawing the audience into a playful interaction focused on gum. As the narrative progresses, the toddler engages with the bubble gum, leading to a comedic moment revolving around the boy's experience and reactions.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with a boy joyfully chewing gum and blowing a bubble, establishing the playful tone. The middle features the toddler character marveling at the boy's gum, creating intrigue. Tension builds as the toddler contemplates joining in on the fun, leading to an interaction where he expresses excitement and curiosity about the gum. Finally, the climax arrives when the gum's reveal and humorous exchanges lead to a playful conclusion, reflecting the joyful theme of childhood exploration.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The boy is seen blowing a bubble, setting up the main activity of the video. The color palette is bright, engaging viewers immediately.",
+          "Beat 2 [3-7s]: The toddler appears, showing an excited expression, which shifts the focus from the boy to the interaction, creating anticipation.",
+          "Beat 3 [7-12s]: The tension escalates as the toddler contemplates trying the gum, introducing an element of curiosity that holds viewer attention.",
+          "Beat 4 [12-20s]: The final reveal showcases the gum's packaging, leading to a comedic expression by the toddler, creating an emotional payoff and laughter."
+        ],
+        "shot_composition": "Animation utilizes dynamic angles with fast cuts between the main characters. Close-ups highlight facial expressions while mid-shots encompass both characters in their interactions. The framing aligns with comedic timing, enhancing engagement.",
+        "editing_and_pacing": "Quick cuts maintain a fast rhythm, aligning with energetic visuals. The pacing creates urgency and anticipation, keeping viewers engaged. Transitioning between characters is seamless, enhancing story flow.",
+        "on_screen_text_and_graphics": "Text overlays appear subtly at the beginning and end, reinforcing the playful tone. No emojis or graphics distract from the characters, allowing their expressions to be the focal point.",
+        "audio_and_voice_pattern": "The upbeat, playful background music complements the animated visuals. Voiceovers reflect the excitement and expressions of the characters, synchronized with their actions.",
+        "recreation_blueprint": "1. Conceptualize a storyline focusing on a common childhood activity. 2. Create playful character designs with exaggerated features. 3. Utilize bright, engaging colors in animation. 4. Plan quick, dynamic editing to enhance comedic timing. 5. Incorporate lively background music and voiceovers for character engagement. 6. Strategically add text overlays to reinforce key themes without distractions."
+      },
+      "hook": "A boy blows a bubble while a toddler observes in awe.",
+      "hook_style": "story",
+      "niche": "comedy",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": false,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Engaging character dynamics that attract young audiences.",
+        "High energy and quick pacing sustain interest throughout.",
+        "Visually appealing animation style enhances relatability."
+      ],
+      "weaknesses": [
+        "Limited diversity in plot elements may reduce replay value.",
+        "Characters' interactions could benefit from deeper dialogue."
+      ],
+      "replication_tips": "1. Utilize relatable childhood themes to connect with audiences. 2. Ensure fast pacing with engaging visuals to maintain viewer interest.",
+      "transcript": "Oh\nOh",
+      "transcript_source": "whisper",
+      "transcript_available": true,
+      "transcript_char_count": 5,
+      "viral_score": 23611111.11,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "y8kneKeNyCI",
+      "title": "Belly Button Song Dance! Learn about the Body! CoComelon #Shorts",
+      "url": "https://www.youtube.com/watch?v=y8kneKeNyCI",
+      "channel": "@Cocomelon",
+      "views": 1200000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 16666666.6667,
+      "scene_description": "The video features animated baby characters on a beach setting, dancing joyfully while singing about belly buttons. The vibrant colors and cheerful expressions maintain a playful tone. The animation style is bright and colorful, appealing to a young audience. Each character exhibits specific movements that reflect the lyrics, adding to the engagement. The backdrop transitions from a beach scene with clouds to playful animations, enhancing visual interest. The overall progression keeps the focus on the fun, educational theme surrounding body awareness.",
+      "detailed_video_analysis": {
+        "story_arc": "The short opens with a catchy and rhythmic introduction focusing on a belly button, engaging the audience immediately. In the middle, the characters dance and move in sync with the lyrics, emphasizing the song's playful nature. As the song continues, the visuals escalate with more character interactions, creating a sense of excitement. The engaging choreography and smiling faces keep the viewer invested throughout. The payoff comes when the characters all express joy and fun surrounding a common theme, leaving the audience with a light-hearted feeling. The structure reinforces a simple, educational message through entertaining visuals.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: Bright beach backdrop with animated characters introduced, setting a joyful tone.",
+          "Beat 2 [3-7s]: Characters perform synchronized movements, enhancing engagement and visual appeal.",
+          "Beat 3 [7-12s]: Escalation with rhythmic dancing, capturing audience focus and building excitement.",
+          "Beat 4 [12-20s]: Characters express joy, concluding with an emphasis on fun and education around body awareness."
+        ],
+        "shot_composition": "The animation employs mid-shots of characters with a consistent framing focus on their playful actions, enhancing viewer connection. Frequent use of wide shots captures the beach setting, while close-ups on characters emphasize their expressions and interactions.",
+        "editing_and_pacing": "The pacing is medium, allowing for rhythmic transitions that match the upbeat song. Cuts synchronize with lyrical emphasis, maintaining a steady flow that aids retention. The movements have a bouncy quality, enhancing the playful tone.",
+        "on_screen_text_and_graphics": "No text overlays are present, allowing the visuals and music to carry the narrative. Graphics include vibrant colors and animated features instead.",
+        "audio_and_voice_pattern": "The upbeat music is lively and catchy, synchronized with the characters' movements. The vocal rhythm matches the visual tempo, creating an engaging auditory experience.",
+        "recreation_blueprint": [
+          "1. Create a catchy educational song with simple, relatable lyrics.",
+          "2. Develop colorful, animated characters that embody joy and playfulness.",
+          "3. Set the animation in an appealing backdrop (e.g., beach) to enhance visuals.",
+          "4. Align character movements with lyrics for engagement during the chorus.",
+          "5. Use a catchy melody to ensure easy recall and sing-along potential.",
+          "6. Maintain a steady pacing that matches the rhythm of the song for retention."
+        ]
+      },
+      "hook": "On my belly, on my belly, there's a belly butchin'",
+      "hook_style": "comedy",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "medium",
+      "has_trending_audio": true,
+      "cta_present": false,
+      "estimated_retention": "80%",
+      "strengths": [
+        "Engaging and catchy educational content for young audiences.",
+        "Bright, colorful animation that captures attention.",
+        "Simple, rhythmic lyrics enhance recall and participation."
+      ],
+      "weaknesses": [
+        "Lack of text on screen for additional engagement.",
+        "No direct call to action for audience interaction."
+      ],
+      "replication_tips": "1. Ensure catchy and relatable content for the target age group. 2. Maintain vibrant visuals to keep the audience's attention throughout.",
+      "transcript": "On my belly, on my belly, there's a belly butchin'\nOn my belly, on my belly, there's a belly butchin'\nOh, I don't know how we got there but I'm what I got\nWhat? On my belly, on my belly, there's a belly butchin'",
+      "transcript_source": "whisper",
+      "transcript_available": true,
+      "transcript_char_count": 211,
+      "viral_score": 16666666.67,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "tbxVSEBdnrQ",
+      "title": "Sharing Is Caring with Johny and Monica #loolookids #shorts",
+      "url": "https://www.youtube.com/watch?v=tbxVSEBdnrQ",
+      "channel": "@LooLooKids",
+      "views": 768000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 10666666.6667,
+      "scene_description": "Animated short likely centered around: Sharing Is Caring with Johny and Monica #loolookids #shorts. Full visual scene description was unavailable in this run.",
+      "detailed_video_analysis": {
+        "story_arc": "Unable to generate full scene analysis for this video in this run.",
+        "visual_timeline": [
+          "Beat 1: Metadata-only fallback, frame timeline unavailable."
+        ],
+        "shot_composition": "",
+        "editing_and_pacing": "",
+        "on_screen_text_and_graphics": "",
+        "audio_and_voice_pattern": "",
+        "recreation_blueprint": "Retry processing when video/captions/OpenAI are available."
+      },
+      "hook": "Watch this short's key moment.",
+      "hook_style": "unknown",
+      "niche": "other",
+      "format": "unknown",
+      "primary_emotion": "unknown",
+      "pacing": "medium",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "0%",
+      "strengths": [],
+      "weaknesses": [],
+      "replication_tips": "",
+      "transcript": "See you next time.",
+      "transcript_source": "whisper",
+      "transcript_available": true,
+      "transcript_char_count": 18,
+      "viral_score": 10666666.67,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "dtqjilCM4ec",
+      "title": "#Share if this also happens to you 😂 #momLife",
+      "url": "https://www.youtube.com/watch?v=dtqjilCM4ec",
+      "channel": "@LooLooKids",
+      "views": 662000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 9194444.4444,
+      "scene_description": "The video features animated scenes in a colorful children's bedroom. A toddler and a caregiver, likely a mother, engage in playful interactions centered around bedtime routines. The atmosphere is warm and inviting, adorned with children's drawings on the walls and cheerful bedding. The visuals exhibit a light-hearted tone and create an emotionally engaging environment. As the scenes progress, the toddler's facial expressions change from innocent curiosity to contentment, culminating in a cozy ending with toys.",
+      "detailed_video_analysis": {
+        "story_arc": "The short opens with a nurturing moment, establishing a bedtime setting where a mother figure affectionately interacts with the toddler, creating a sense of warmth. The middle sequence escalates the interaction, with humorous exchanges that depict typical 'mom life' scenarios, resonating with parents. The ending reveals a cozy and satisfied child, encapsulating the joy of such everyday moments. This simplistic yet relatable narrative captures the essence of family life, allowing viewers to reflect on their own experiences.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The mother leans down to kiss the toddler, setting a loving tone. This connection engages the audience immediately.",
+          "Beat 2 [3-7s]: The toddler is shown smiling and awake, with a quick camera zoom enhancing the anticipation of playful interactions and drawing viewer attention.",
+          "Beat 3 [7-12s]: The toddler reacts with excitement as the caregiver presents toys or snacks, escalating the playful atmosphere and viewer expectations.",
+          "Beat 4 [12-20s]: The toddler is finally depicted snuggled in bed with a toy, showcasing a peaceful ending that evokes warmth and emotional satisfaction."
+        ],
+        "shot_composition": "The short employs a mix of close-ups and medium shots to capture the interactions, emphasizing emotional expressions. The camera maintains a steady framing, allowing for a smooth flow between scenes. The bright colors and dynamic angles help hold attention.",
+        "editing_and_pacing": "The editing rhythm is quick yet smooth, with sharp cuts between scenes that maintain high energy. The pacing allows for moments of comedic timing while creating a flowing narrative that keeps audiences engaged.",
+        "on_screen_text_and_graphics": "There is no explicit on-screen text or graphics used in this short, relying solely on visual storytelling to convey the narrative.",
+        "audio_and_voice_pattern": "The background music is upbeat and cheerful, complementing the playful visuals. The audio syncs well with each visual transition, enhancing viewers' emotional engagement through rhythmic beats that underscore key moments.",
+        "recreation_blueprint": [
+          "1. Begin with a relatable scenario for parents, focusing on a family routine.",
+          "2. Use engaging animated characters with exaggerated facial expressions.",
+          "3. Incorporate warm, colorful settings filled with family-friendly visuals.",
+          "4. Maintain quick editing rhythms to enhance comedic effects.",
+          "5. Use upbeat background music to create a lively atmosphere.",
+          "6. End with a satisfying resolution that resonates emotionally with viewers."
+        ]
+      },
+      "hook": "Relatable funny moments of bedtime with kids.",
+      "hook_style": "comedy",
+      "niche": "lifestyle",
+      "format": "animation",
+      "primary_emotion": "humor",
+      "pacing": "fast",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "82%",
+      "strengths": [
+        "Engaging and relatable content for parents.",
+        "High-quality animation that draws viewer attention.",
+        "Quick pacing that maintains audience engagement."
+      ],
+      "weaknesses": [
+        "Lacks explicit call-to-action.",
+        "No text or captions may limit understanding for some viewers."
+      ],
+      "replication_tips": "1. Focus on common family experiences to resonate with a broad audience. 2. Use vibrant visuals and effective pacing to maintain viewer interest.",
+      "transcript": "foreign [Music] [Music]",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 23,
+      "viral_score": 9194444.44,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "MYymQoWYb4w",
+      "title": "Learn Colors! 🍦🌈 Education for Kids!",
+      "url": "https://www.youtube.com/watch?v=MYymQoWYb4w",
+      "channel": "@Cocomelon",
+      "views": 620000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 8611111.1111,
+      "scene_description": "The video begins with an empty ice cream cone against a bright blue background. Gradually, colorful scoops of ice cream are added, starting with red and moving through yellow, green, blue, purple, and pink. Each color is visually distinct, promoting a sense of excitement and anticipation. The animated ice cream becomes more elaborate, culminating in a tall, vibrant tower of ice cream. This progression keeps the viewer intrigued while highlighting color learning for kids.",
+      "detailed_video_analysis": {
+        "story_arc": "The video starts with a question about ice cream color, immediately engaging the audience. As colors are introduced, the ice cream cone fills with vibrant scoops, showcasing color variety. The central section builds excitement as multiple colors are stacked, emphasizing a sense of fun and creativity. The ending reveals the full, colorful ice cream cone, evoking a feeling of joy and satisfaction. The final prompt about making another encourages interaction, completing a positive story cycle.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: An empty cone appears, bright blue background sets a cheerful tone; introduces the theme.",
+          "Beat 2 [3-7s]: The first scoop (red) is added, reinforcing engagement through immediate color acknowledgment.",
+          "Beat 3 [7-12s]: Additional colors (yellow, green) are stacked, creating visual escalation and anticipation for the next reveal.",
+          "Beat 4 [12-20s]: The complete colorful cone is shown, evoking joy, ending with an invitation to recreate the fun."
+        ],
+        "shot_composition": "The animation maintains a centered, straightforward perspective, utilizing close-ups during color reveals and maintaining continuity with a consistent aesthetic. The layering of ice cream scoops is evident, emphasizing verticality and vibrancy.",
+        "editing_and_pacing": "The cuts are quick and rhythmic, aligning closely with the voiceover and music, fostering an energetic flow. The pacing is medium-fast, helping to maintain viewer interest throughout the rapid color revelations.",
+        "on_screen_text_and_graphics": "The video includes playful text labels for each color as they are introduced, contributing to the educational aspect. Fun emojis and the channel logo appear in the corners for branding.",
+        "audio_and_voice_pattern": "Upbeat music complements the visuals, coupled with a lively voiceover that matches the playful nature of the animation. The cadence is engaging, inviting young viewers to learn along.",
+        "recreation_blueprint": [
+          "1. Choose a vibrant and simple theme relevant to kids.",
+          "2. Create a basic but colorful animation of an object (e.g., ice cream).",
+          "3. Develop a script that includes engaging questions about colors.",
+          "4. Utilize quick cuts to keep the pacing lively and engaging.",
+          "5. Add fun graphics and text overlays for educational reinforcement.",
+          "6. Incorporate cheerful background music and sync voiceovers with the visual flow."
+        ]
+      },
+      "hook": "What color is the fruit ice cream?",
+      "hook_style": "question",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "medium",
+      "has_trending_audio": true,
+      "cta_present": true,
+      "estimated_retention": "82%",
+      "strengths": [
+        "Engaging visual progression keeps young viewers captivated.",
+        "Educational content is seamlessly integrated with fun visuals.",
+        "Bright colors and animation evoke a positive emotional response."
+      ],
+      "weaknesses": [
+        "Limited narrative complexity may not engage older audiences.",
+        "Lack of character interaction could affect emotional engagement."
+      ],
+      "replication_tips": "Focus on vibrant visuals and pacing; use questions to engage young audiences.",
+      "transcript": "What color is the fruit ice cream?\nRed.\nYellow.\nGreen.\nBlue.\nPurple.\nAnd pink.\nRight.\nI can't wait to eat my fruit ice cream.\nLet's make another one.",
+      "transcript_source": "whisper",
+      "transcript_available": true,
+      "transcript_char_count": 149,
+      "viral_score": 8611111.11,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "_uVJ89IcYJ4",
+      "title": "Coconut Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+      "url": "https://www.youtube.com/watch?v=_uVJ89IcYJ4",
+      "channel": "@videogyanshows",
+      "views": 488000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 6777777.7778,
+      "scene_description": "The animation centers around two playful characters, a young boy and a baby, in a colorful outdoor setting. The boy is shown engaging in various activities like jumping and playing with a ball, while the baby character observes and interacts with the environment. Lush green grass and bright flowers create a vibrant backdrop, enhancing the playful mood. The visuals transition through different expressions and actions, maintaining a lighthearted and youthful tone. The consistent star theme, evident in both backgrounds and character attire, ties the scenes together and appeals to a young audience.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with playful energy, introducing the boy jumping and enjoying the outdoors. As he plays with a ball, the focus shifts to creative expressions from the baby character, establishing a fun interaction. The middle section builds excitement with the various playful actions and cheerful engagement of the characters. The climax showcases heightened emotions such as joy and surprise, leading to the characters discovering something interesting. Ultimately, the short concludes with a light, celebratory moment, leaving viewers feeling happy and entertained.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The boy jumps energetically near a tree, setting a joyful tone and capturing attention immediately.",
+          "Beat 2 [3-7s]: A visual shift occurs as the boy holds a green ball, which introduces a new element to the play, maintaining viewer engagement.",
+          "Beat 3 [7-12s]: The boy's contemplative expression adds depth, hinting at an upcoming playful action, building suspense.",
+          "Beat 4 [12-20s]: The baby character's delighted interactions culminate in an expressive moment, providing a strong emotional payoff."
+        ],
+        "shot_composition": "The animation employs a mixture of medium shots and close-ups. The camera remains focused on the characters, enhancing their emotions and actions. Backgrounds are colorful and animated, contributing to an immersive experience.",
+        "editing_and_pacing": "The cut rhythm is quick, with transitions that match the upbeat music, maintaining a lively pace. Scenes shift smoothly to keep viewer attention, encouraging continuous engagement through fast-paced actions and reactions.",
+        "on_screen_text_and_graphics": "Text such as the show's title 'Too Too Boy' is displayed at the beginning and end, along with playful star graphics throughout the video, enhancing the visual appeal for children.",
+        "audio_and_voice_pattern": "The background music is cheerful and rhythmic, designed to enhance the playful mood without overpowering the visual elements. The cadence is upbeat, syncing well with the animations.",
+        "recreation_blueprint": "1. Conceptualize a simple narrative featuring two playful characters. 2. Create colorful outdoor settings filled with vibrant elements. 3. Design expressive character animations that convey joy and surprise. 4. Incorporate rhythmical background music to match visual energy. 5. Use quick cuts to maintain an engaging pace. 6. Add playful graphics and text to enhance visual storytelling."
+      },
+      "hook": "Playful characters in a vibrant world engage in joyful activities.",
+      "hook_style": "story",
+      "niche": "other",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Engaging colorful visuals that attract children's attention.",
+        "Fast-paced editing keeps the narrative lively and fun.",
+        "Strong emotional expressions encourage empathy and connection."
+      ],
+      "weaknesses": [
+        "Lack of dialogue may limit deeper engagement.",
+        "No clear educational or moral takeaway could reduce retention for some audiences."
+      ],
+      "replication_tips": "1. Utilize vibrant colors and dynamic characters to appeal to young viewers. 2. Focus on fast-paced edits that keep the energy high and maintain engagement.",
+      "transcript": "foreign [Music] [Music] [Music] [Music]",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 39,
+      "viral_score": 6777777.78,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "a7DUUTfIOb4",
+      "title": "Alien Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+      "url": "https://www.youtube.com/watch?v=a7DUUTfIOb4",
+      "channel": "@videogyanshows",
+      "views": 473000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 6569444.4444,
+      "scene_description": "The video follows an animated character, a small boy, who interacts with a green alien mask. It opens in a colorful room, predominantly pink, emphasizing a playful and bright atmosphere. The animation features vibrant colors and exaggerated expressions. As the boy wears the alien mask, he transitions from curious to surprised, capturing the audience’s attention. The story unfolds with the character trying on the mask and exploring his new alien look in a mirror. The setting and character actions exhibit a lighthearted tone suitable for children.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with the boy peeking with intrigue, introducing curiosity. In the middle, he displays joy while wearing an alien mask, followed by surprise and mild confusion as he explores his new appearance. The setting transitions to a mirror where the boy examines himself in the alien guise. The short ends with a humorous reaction as he embraces his alien identity, cultivating a playful emotional response. The pacing builds suspense leading to the comedic reveal, fully engaging young viewers throughout.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The boy's face appears, peeking over an object, creating intrigue and curiosity.",
+          "Beat 2 [3-7s]: The boy dons a green alien mask, enhancing visual engagement with bright colors and laughter.",
+          "Beat 3 [7-12s]: The boy’s curiosity escalates as he observes his reflection, building anticipation for the comedic reveal.",
+          "Beat 4 [12-20s]: He fully embraces the alien persona with exaggerated expressions, evoking laughter and joy."
+        ],
+        "shot_composition": "The short features close-up shots, emphasizing the boy’s facial expressions. The animation utilizes dynamic angles as he moves closer to the mirror, enhancing the sense of exploration and surprise. Common framing incorporates the character centrally to maintain focus.",
+        "editing_and_pacing": "The cuts are quick, aligning with the upbeat music, which keeps the energy high and the audience engaged. Transitions occur sharply, with movements timed to musical beats, reinforcing the playful rhythm.",
+        "on_screen_text_and_graphics": "No specific on-screen text or graphics are used, relying on animation and character expressions to convey humor and engagement.",
+        "audio_and_voice_pattern": "The background music is cheerful and rhythmic, matching the visuals. Sound effects, such as laughter, punctuate key moments, enhancing the comedic tone without spoken dialogue.",
+        "recreation_blueprint": [
+          "1. Develop a simple script focusing on a central comedic idea.",
+          "2. Create vibrant character designs appealing to children.",
+          "3. Use upbeat music to maintain a lively atmosphere.",
+          "4. Incorporate quick cuts and dynamic camera angles for visual interest.",
+          "5. Focus on exaggerated expressions to convey emotions effectively.",
+          "6. Ensure the pacing is quick to align with energetic music, sustaining viewer engagement."
+        ]
+      },
+      "hook": "A boy transforms into a green alien with a funny mask.",
+      "hook_style": "comedy",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "humor",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": false,
+      "estimated_retention": "82%",
+      "strengths": [
+        "High energy and vibrant visuals enhance viewer engagement.",
+        "Relatable humor appeals strongly to a young audience.",
+        "Simple plot encourages imagination and creativity."
+      ],
+      "weaknesses": [
+        "Lacks dialogue, which may limit accessibility for some viewers.",
+        "Absence of a clear educational takeaway."
+      ],
+      "replication_tips": "1. Use relatable themes that resonate with children. 2. Maintain a quick editing style to preserve viewer interest.",
+      "transcript": "[Music] [Applause] thank you [Music] [Music] [Music] hahaha huh [Music] [Music]",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 79,
+      "viral_score": 6569444.44,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "Q4BuU5prBdk",
+      "title": "Pop The Bubbles | wheels on the bus | Play Outside Bubbles Song | Nursery rhymes & kids song #shorts",
+      "url": "https://www.youtube.com/watch?v=Q4BuU5prBdk",
+      "channel": "@JugnuKidsVideos",
+      "views": 464000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 6444444.4444,
+      "scene_description": "The video opens with a vibrant garden setting featuring blooming flowers and cartoon characters. A purple container labeled 'WASH' is seen, and a child’s hand scoops out bubble solution. As the bubbles begin to appear, the cheerful atmosphere enhances with bright colors and playful sounds. A young child plays with bubbles, laughing and interacting joyfully with the scene. The animation emphasizes emotions through expressive character faces and their glee with bubbles floating all around.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with a playful setup in a colorful outdoor scene where bubble making is introduced. The middle section showcases children excitedly playing and engaging with the bubbles, setting a joyful tone. As the video progresses, the characters show increasing delight as bubbles float higher and pop, leading to communal laughter. The conclusion delivers an emotional payoff as the enjoyment solidifies with catchy lines about the bubbles and their playful essence, leaving viewers with a sense of carefree joy.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The video opens with the brightly colored garden and a 'WASH' container, capturing attention with its vibrant visuals and hinting at bubble-making.",
+          "Beat 2 [3-7s]: A hand scoops bubble solution, shifting focus to a child, enhancing viewer engagement through relatable childhood activities.",
+          "Beat 3 [7-12s]: Characters express delight watching bubbles float, escalating excitement with viewer anticipation for fun and laughter.",
+          "Beat 4 [12-20s]: The climax features children amidst floating bubbles, showcasing their glee, leading to emotional satisfaction as they celebrate the playful moment."
+        ],
+        "shot_composition": "The style is animated with strong colors in a wide-shot format to encompass the entire garden setting. Close-ups of character actions (like bubble scooping) create intimacy, while medium shots show interactions among characters.",
+        "editing_and_pacing": "The editing features quick cuts between scenes of bubble-making and children playing, maintaining a fast cadence that aligns with the upbeat music, enhancing viewer engagement throughout.",
+        "on_screen_text_and_graphics": "Text appears with key phrases like 'my bubbles', reinforcing the theme. Generally, the style is playful, complementing the cheerful animation theme.",
+        "audio_and_voice_pattern": "Cheerful, upbeat music runs throughout, syncing seamlessly with character actions. The upbeat voiceover captures children's excitement, with a rhythm that matches the playful visuals.",
+        "recreation_blueprint": "1. Choose a bright, cheerful garden setting for visuals. 2. Create engaging and expressive characters that resonate with children. 3. Utilize fast-paced editing with cheerful background music. 4. Focus on relatable themes like bubble play to evoke emotions. 5. Ensure characters have moments of joy and involvement. 6. End with a strong emotional payoff that resonates with the primary audience."
+      },
+      "hook": "Joyful bubbles floating all around in a colorful garden setting!",
+      "hook_style": "story",
+      "niche": "lifestyle",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": false,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Bright, colorful visuals that attract children.",
+        "Emotional engagement through relatable content.",
+        "High-paced editing keeps viewer attention."
+      ],
+      "weaknesses": [
+        "Lack of direct call-to-action.",
+        "Limited narrative complexity could reduce appeal for older audiences."
+      ],
+      "replication_tips": "Focus on creating colorful, engaging visuals and characters that evoke joy. Utilize fast pacing and upbeat music to maintain viewer interest.",
+      "transcript": "[Music] bubbles my bubbles my bubbles I just can't stop all my pretty bubbles floating by all my pretty bubbles in the sky pretty bubbles to the top of the Treetops bubbles my bubbles go pop bubbles my bubbles go pop ples my bubbles my bubbles I just can't stop all my pretty bubbles in the air all my pretty bubbles everywhere [Music] go pop thank you",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 352,
+      "viral_score": 6444444.44,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "9I1Q_VurwF4",
+      "title": "Easy CoComelon Crafts! DIY Baby Cody 1-2-3! #shorts #cocomelon",
+      "url": "https://www.youtube.com/watch?v=9I1Q_VurwF4",
+      "channel": "@Cocomelon",
+      "views": 462000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 6416666.6667,
+      "scene_description": "The video begins with a silhouette of a child figure against a bright turquoise background, signifying the start of a crafts project. A hand appears to place the outline down, transitioning to layers and adding color. The child character is built up in stages, with vivid hues for clothing and playful details like shoe designs, culminating in a fully animated character with big eyes and a smile. The progression showcases creativity and step-by-step crafting, appealing visually through its bright colors and engaging character design.",
+      "detailed_video_analysis": {
+        "story_arc": "The beginning focuses on initiating the craft with a simple silhouette, engaging viewers with anticipation of transformation. As layers of color and details are added, it showcases a crafting process, each segment highlights improvement and completion, building excitement. The middle emphasizes the assembled character's features and expressions, enhancing viewer engagement. Finally, the conclusion reveals a fully animated character who performs a joyful action, providing a satisfying payoff and emotional connection to the built creation.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: A silhouette of a child appears, generating intrigue about the crafting process. This sets the stage for creativity.",
+          "Beat 2 [3-7s]: The silhouette transitions as layers of color and clothing are added, creating visual depth and engaging the audience.",
+          "Beat 3 [7-12s]: The character is finalized with animated features and playful expressions, escalating viewer interest through visual enhancement.",
+          "Beat 4 [12-20s]: The fully animated character dances joyfully, offering a thrilling payoff that evokes happiness and satisfaction."
+        ],
+        "shot_composition": "The video employs close-up shots of the character assembly process, transitioning from static silhouettes to dynamic, animated features, enhancing engagement through visual clarity.",
+        "editing_and_pacing": "Cuts are quick and rhythmic, maintaining a medium pace that supports retention without overwhelming viewers. Each segment flows naturally into the next, ensuring a smooth viewing experience.",
+        "on_screen_text_and_graphics": "No text overlays are present, allowing visuals to communicate the crafting story fully. Emphasis remains on the character’s progression and animations.",
+        "audio_and_voice_pattern": "The audio consists of cheerful, upbeat music that syncs well with the building excitement of the crafting process, enhancing the playful atmosphere.",
+        "recreation_blueprint": [
+          "1. Start with a bright colored backdrop.",
+          "2. Use a silhouette or basic shape as a starting point.",
+          "3. Layer colors and designs gradually to show progression.",
+          "4. Animate the final character with engaging movements.",
+          "5. Sync background music to match the video’s rhythm.",
+          "6. Maintain a quick editing style for dynamic visual appeal."
+        ]
+      },
+      "hook": "Watch as we create Baby Cody step by step!",
+      "hook_style": "tutorial",
+      "niche": "other",
+      "format": "tutorial",
+      "primary_emotion": "joy",
+      "pacing": "medium",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "82%",
+      "strengths": [
+        "Visually engaging and colorful craft processes.",
+        "Clear step-by-step progression holds viewer attention.",
+        "Emotional payoff with animated character brings joy."
+      ],
+      "weaknesses": [
+        "Lack of narrative voice can limit engagement.",
+        "No explicit call-to-action may reduce viewer interaction."
+      ],
+      "replication_tips": "1. Utilize vibrant colors and clear visuals to maintain interest. 2. Keep editing brisk to enhance engagement without losing clarity.",
+      "transcript": "",
+      "transcript_source": "whisper",
+      "transcript_available": false,
+      "transcript_char_count": 0,
+      "viral_score": 6416666.67,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "t4j8JWKGjVY",
+      "title": "Endangered Animals Part-1 #animalshorts #kidsshorts #kidslearning #elephant #animals #kidsfun #funny",
+      "url": "https://www.youtube.com/watch?v=t4j8JWKGjVY",
+      "channel": "@ChuChuTV",
+      "views": 441000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 6125000.0,
+      "scene_description": "The video opens with a colorful jungle setting featuring an Asian Elephant partially obscured by a yellow shape. As the sequence progresses, the elephant is visually revealed alongside key information identifying it as an Asian Elephant. Transitioning to a Bonobo, the scene changes to a close-up of the primate climbing a stick, again with a yellow outline before revealing the name 'Bonobo'. The vibrant animations and clear, engaging visuals maintain a playful tone throughout.",
+      "detailed_video_analysis": {
+        "story_arc": "Beginning with the introduction of an Asian Elephant, the video captures the viewer's attention with a playful reveal style. The middle section shifts to a Bonobo, mimicking the first reveal while maintaining excitement. Each animal's introduction is concise, effectively keeping the audience engaged with quick transitions. The end wraps up with the Bonobo fully revealed, encouraging a sense of connection with the characters introduced. Overall, the tempo encourages swift yet impactful storytelling.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The screen shows a partially revealed Asian Elephant outlined in yellow, creating intrigue about its identity.",
+          "Beat 2 [3-7s]: Transitioning, the elephant is fully revealed alongside the label 'Asian Elephant', enhancing clarity.",
+          "Beat 3 [7-12s]: A shift to the Bonobo, outlined in yellow, draws direct comparison while sustaining viewer interest.",
+          "Beat 4 [12-20s]: The Bonobo is fully displayed and labeled, concluding with a playful completion to the introductions."
+        ],
+        "shot_composition": "The animation uses static framing with slight movement. The main subjects (Asian Elephant and Bonobo) are placed centrally, allowing close-up details while engaging the audience visually. The simplicity in composition supports clarity of information presented.",
+        "editing_and_pacing": "The cut rhythm is fast, transitioning between animal reveals within 3 to 5 seconds to maintain viewer interest. Quick cuts and smooth transitions help sustain excitement and capture attention throughout the clip.",
+        "on_screen_text_and_graphics": "On-screen text appears prominently, labeling each animal ('Asian Elephant' and 'Bonobo') in clear, colorful fonts. The yellow outlines serve as graphics to prompt viewers to guess the identity of the animals.",
+        "audio_and_voice_pattern": "The upbeat music is paired with friendly voiceovers, delivering a playful cadence that matches the animations. The pacing of the audio syncs well with visual shifts, creating an engaging experience.",
+        "recreation_blueprint": [
+          "1. Develop colorful, engaging animal animations suitable for an educational audience.",
+          "2. Introduce animals with playful outlines or shapes to create intrigue.",
+          "3. Use bright, clear fonts for on-screen text to enhance readability.",
+          "4. Pair lively music with friendly voiceovers to create a cheerful atmosphere.",
+          "5. Maintain a quick editing rhythm to keep audience attention throughout.",
+          "6. Conclude with a clear reveal of each character, encouraging engagement and emotional connection."
+        ]
+      },
+      "hook": "Guess the identity of this mysterious animal!",
+      "hook_style": "question",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "curiosity",
+      "pacing": "fast",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Engaging visual layers that maintain interest.",
+        "Clear educational value for young viewers.",
+        "Fast-paced editing keeps attention high."
+      ],
+      "weaknesses": [
+        "No explicit call-to-action could limit engagement.",
+        "Lack of deeper content might reduce educational impact."
+      ],
+      "replication_tips": "Incorporate interactive elements to mimic engagement; use vibrant visuals to enhance appeal.",
+      "transcript": "It's an Asian Elephant.\nIt's a Pinobo.",
+      "transcript_source": "whisper",
+      "transcript_available": true,
+      "transcript_char_count": 38,
+      "viral_score": 6125000.0,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "mnhGlNfZU6w",
+      "title": "ABC Vehicles: Learn & Play!🚂 #LBB #KidsLearning #EducationalFun",
+      "url": "https://www.youtube.com/watch?v=mnhGlNfZU6w",
+      "channel": "@LittleBabyBum",
+      "views": 396000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 5500000.0,
+      "scene_description": "The video features a colorful animated world where various vehicles, including a train and trucks, transport oversized letters of the alphabet. The initial scene introduces a vibrant red train chugging along train tracks, pulling a cargo of letters. As the train progresses, the scene transitions smoothly to trucks featuring abstractly shaped letters on their beds. The environment is bright and playful, with a cityscape in the background filled with cheerful colors and stylized buildings. The visual journey from the train to trucks creates a sense of movement and fun, engaging young audiences.",
+      "detailed_video_analysis": {
+        "story_arc": "The video starts with a simple premise of showcasing a train that carries the letter 'A'. As the train moves, it introduces subsequent letters from the alphabet through different vehicles, including trucks. The middle section escalates with the appearance of new vehicles carrying longer sequences of letters. This progressive revelation keeps the audience engaged, building a sense of anticipation. By the end, all letters from A to O are revealed in a playful manner, reinforcing educational content while maintaining a fun atmosphere. The animated characters interact with the vehicles, adding to the storytelling.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The video opens with a red train displaying the letter 'A', engaging viewers with its bright colors and animation.",
+          "Beat 2 [3-7s]: Transition to a purple and blue truck carrying letters 'B' and 'C'; the visual shift keeps interest alive with new elements.",
+          "Beat 3 [7-12s]: The focus moves to letters 'D', 'E', and 'F', showcasing more vehicles and colors, creating an escalation in excitement.",
+          "Beat 4 [12-20s]: Trucks reveal letters 'H', 'I', 'J', 'K', and 'L', creating a satisfying pattern that intensifies viewer engagement."
+        ],
+        "shot_composition": "Animation employs a dynamic camera with a mix of wide shots to capture vehicles and close-ups on letters. The focus alternates between different characters and their respective vehicles, maintaining a playful perspective.",
+        "editing_and_pacing": "The cut rhythm is quick, aligning with the upbeat music, keeping segments brief and engaging. Transitions are smooth, maintaining a steady pace to prevent lulls.",
+        "on_screen_text_and_graphics": "There is no explicit on-screen text, but vibrant graphics of letters and animated vehicles appear, emphasizing the learning theme visually.",
+        "audio_and_voice_pattern": "Upbeat children’s music drives the video, with vocals syncing seamlessly to the visuals; the cadence is cheerful, matching the letter reveals.",
+        "recreation_blueprint": "1. Create colorful animated characters such as vehicles meant for children. 2. Use a bright and engaging color palette throughout the video. 3. Develop a catchy educational song that matches the visuals. 4. Plan transitions between characters and letters to maintain a dynamic video flow. 5. Integrate a clear educational theme focused on the alphabet. 6. Keep scenes short to maintain viewer engagement."
+      },
+      "hook": "Join the fun and learn the alphabet with colorful vehicles!",
+      "hook_style": "story",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": true,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Engaging visuals and vibrant colors.",
+        "Educational content presented in an entertaining way.",
+        "Quick pacing maintains interest for young audiences."
+      ],
+      "weaknesses": [
+        "Lack of explicit instructional narration.",
+        "Limited character development reduces narrative depth."
+      ],
+      "replication_tips": "Use bright animations and catchy music to engage children, and keep segments short for higher retention.",
+      "transcript": "[Music] a b c d e f g h i j k l m n o p q r s t u v w",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 53,
+      "viral_score": 5500000.0,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "eR1uGkBxKiM",
+      "title": "Learn Colors 🔴🟠🟡🟢🔵🟣 by Stacking the Rainbow Ring TOYS! #shorts #cocomelon",
+      "url": "https://www.youtube.com/watch?v=eR1uGkBxKiM",
+      "channel": "@Cocomelon",
+      "views": 376000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 5222222.2222,
+      "scene_description": "The video showcases colorful ring toys being stacked on a cone-shaped base, featuring vivid colors like pink, blue, orange, green, yellow, purple, and red. An animated backdrop of wavy turquoise enhances the playful atmosphere. The sequence begins with a basic stack and progresses to a full, vibrant rainbow structure. Each frame highlights the addition of rings in a rhythmic and visually captivating manner, encouraging engagement. The colors and shapes are simple yet striking, making it appealing to young audiences.",
+      "detailed_video_analysis": {
+        "story_arc": "The short opens with the introduction of colors, immediately engaging the audience. As each individual ring is added, there is a progressive buildup of visual appeal, creating a sense of excitement. The middle section escalates with the layering of rings, keeping viewers intrigued. In the final moments, the complete rainbow formation is revealed, leading to a celebratory tone. The simple yet effective visuals cater to young viewers and enhance retention through the familiarity of learning colors.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The video starts with a single orange cone and a pink ring, introducing the first color; the simplicity engages viewers instantly.",
+          "Beat 2 [3-7s]: Additional rings in blue and layers appear, accompanied by the voiceover emphasizing the colors; this visual addition increases excitement and color recognition.",
+          "Beat 3 [7-12s]: The stack continues escalating with the addition of green and yellow rings, building anticipation for the final colorful arrangement.",
+          "Beat 4 [12-20s]: The stacking culminates in a full rainbow formation, providing a satisfying visual payoff while the voiceover encourages playful learning."
+        ],
+        "shot_composition": "The animation is framed centrally around the cone and rings, ensuring the colorful elements are the focal point. The camera may utilize slight zoom effects to enhance engagement as rings are added and colors introduced.",
+        "editing_and_pacing": "The quick cuts between each ring addition maintain a rapid pace, likely enhancing viewer retention. The rhythmic overlapping of voiceover syncs closely with the stacking action, complementing the colorful transitions visually.",
+        "on_screen_text_and_graphics": "No on-screen text appears, but the use of bright colors serves as an engaging graphic element. The simplicity keeps focus on the learning aspect.",
+        "audio_and_voice_pattern": "The audio features an upbeat, playful melody alongside a cheerful, clear voiceover introducing colors with a steady cadence, keeping energy high throughout the video.",
+        "recreation_blueprint": [
+          "1. Create colorful animated ring toys with a cone base.",
+          "2. Plan a straightforward stacking sequence focusing on color introduction.",
+          "3. Use a vibrant background that enhances visual appeal.",
+          "4. Maintain a rapid cut rhythm that aligns with audio cues.",
+          "5. Incorporate clear and cheerful voiceovers to engage young viewers.",
+          "6. Conclude with a rewarding visual payoff that showcases the complete stack."
+        ]
+      },
+      "hook": "Learn colors with fun rainbow stacking!",
+      "hook_style": "question",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": true,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Bright, engaging visuals appeal to young audiences.",
+        "Rapid pacing maintains attention and interest.",
+        "Educational theme supports skill development in children."
+      ],
+      "weaknesses": [
+        "Lacks interactive elements that could enhance engagement.",
+        "Limited storyline might not appeal to older audiences."
+      ],
+      "replication_tips": "Utilize vibrant colors in educational content and maintain a fast pace to keep viewer interest.",
+      "transcript": "Pink, blue, orange, green, yellow, purple, red!\nLearn the colors is so much fun! Wanna play again?",
+      "transcript_source": "whisper",
+      "transcript_available": true,
+      "transcript_char_count": 98,
+      "viral_score": 5222222.22,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "f7u9wWy7WPA",
+      "title": "Washroom Shorts | TooToo Boy | Cartoon Animation #animation #youtubeshorts #cartoon",
+      "url": "https://www.youtube.com/watch?v=f7u9wWy7WPA",
+      "channel": "@videogyanshows",
+      "views": 363000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 5041666.6667,
+      "scene_description": "The animation depicts a colorful and whimsical washroom setting, filled with vibrant colors like bright blue and green tiles. The central character, the TooToo Boy, is dressed in playful attire and interacts with strange washroom props that come to life, such as talking toilet paper and singing soap dispensers. The camera shifts angles to capture the comedic expressions and antics of the TooToo Boy as he navigates humorous challenges in this animated washroom world. The visuals maintain a cartoonish style with exaggerated features that enhance comedic moments, culminating in an unexpected twist involving an unexpected washroom mishap.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with the TooToo Boy entering a colorful washroom, setting the stage for comedic mishaps. As he interacts with the animated props, the plot thickens with escalating absurdities in the washroom environment. The middle adds tension as he faces increasingly ridiculous challenges, such as a talking toilet paper roll that unravels unexpectedly. The climax occurs when a climax of chaos ensues, leading to a humorous yet unexpected punchline concerning the washroom's quirks. The resolution provides a light-hearted conclusion with the TooToo Boy navigating the mishap with laughter, leaving the audience amused.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The TooToo Boy enters the washroom, characterized by bright colors and playful props that engage the viewer immediately.",
+          "Beat 2 [3-7s]: The boy interacts with a singing soap dispenser, creating a whimsical audio-visual connection that enhances viewer engagement.",
+          "Beat 3 [7-12s]: The tension escalates as the toilet paper rolls itself around the boy, building anticipation and an expectation of comedic chaos.",
+          "Beat 4 [12-20s]: A final reveal shows the TooToo Boy in a humorous predicament, resulting in laughter and a memorable conclusion."
+        ],
+        "shot_composition": "The animation employs a mix of close-ups and wide shots to capture the expressions of the TooToo Boy alongside mid-shots of the playful props. The camera transitions smoothly between static frames and dynamic movements, emphasizing actions within the animated environment.",
+        "editing_and_pacing": "The cut rhythm is fast-paced with quick transitions between moments to maintain high energy and engagement. Each beat is punctuated by sudden shifts, ensuring a lively cadence that keeps the viewer hooked.",
+        "on_screen_text_and_graphics": "No specific text overlays or graphics are mentioned, implying a focus on visuals and audio without supplementary text to distract from the animated storytelling.",
+        "audio_and_voice_pattern": "The background music is upbeat and cheerful, aligning well with the comedic antics. Any vocals or sound effects are synchronized with visual gags, enhancing the overall comedic effect.",
+        "recreation_blueprint": "1. Conceptualize a humorous scenario set in a common environment like a washroom. 2. Design engaging characters with exaggerated features for comedic impact. 3. Script a series of funny interactions between the central character and environment props. 4. Use bright and colorful animation styles to appeal to a broad audience. 5. Ensure quick pacing in editing to maintain high energy and engagement. 6. Sync audio and sound effects closely with visuals to enhance comedic timing."
+      },
+      "hook": "What happens when your washroom supplies come to life?",
+      "hook_style": "question",
+      "niche": "comedy",
+      "format": "animation",
+      "primary_emotion": "humor",
+      "pacing": "fast",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "80%",
+      "strengths": [
+        "High-energy animation that captivates viewers.",
+        "Relatable humor with everyday washroom scenarios.",
+        "Creative character interactions that enhance comedic moments."
+      ],
+      "weaknesses": [
+        "Lacks character dialogue for deeper storytelling.",
+        "No clear call-to-action may reduce audience engagement."
+      ],
+      "replication_tips": "1. Incorporate relatable and humorous scenarios in familiar settings to resonate with a broader audience. 2. Focus on quick pacing and lively animation to retain viewer attention.",
+      "transcript": "",
+      "transcript_source": "none",
+      "transcript_available": false,
+      "transcript_char_count": 0,
+      "viral_score": 5041666.67,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "o0bc3OLxBEw",
+      "title": "Asian Elephant Song #Shorts #ChuChuTV #KidsSongs #Learningsongs #animalshorts #endangeredanimals",
+      "url": "https://www.youtube.com/watch?v=o0bc3OLxBEw",
+      "channel": "@ChuChuTV",
+      "views": 345000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 4791666.6667,
+      "scene_description": "The video opens with an animated depiction of an Asian elephant in a vibrant, colorful jungle setting. The elephant is shown in various playful postures, engaging in activities like eating and marching. Bright greens dominate the color palette alongside colorful flowers, enhancing its appeal to children. The animation features two child characters who interact joyfully, emphasizing the elephant's traits through their expressions. The progression from excitement to admiration keeps viewers engaged throughout.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with an energetic introduction to the Asian elephant, capturing attention with lively sounds and a rhythmic beat. In the middle, the focus shifts to the elephant's features, showcasing its size and trunk, while children express wonder through song. The climax features the elephant munching and interacting with the environment, which builds an emotional connection. Finally, the video ends with reiterations of love for the elephant, solidifying the theme of admiration for this gentle giant.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: An animated Asian elephant is introduced, setting a joyful tone; the visual stakes are clear with vivid colors.",
+          "Beat 2 [3-7s]: The music intensifies as the elephant begins to march; this rhythmic action engages children and creates anticipation.",
+          "Beat 3 [7-12s]: The elephant's actions escalate with visuals of eating, enhancing audience engagement through relatable behavior.",
+          "Beat 4 [12-20s]: The child characters cheer for the elephant, creating a satisfying emotional peak that resonates with viewers."
+        ],
+        "shot_composition": "The short utilizes wide shots to establish the elephant's grandeur, punctuated with medium shots of the children. The animation is fluid, with dynamic movements that complement the rhythm of the music, keeping the viewer's focus on the character interactions.",
+        "editing_and_pacing": "The video employs quick cuts between the elephant's actions and the children’s reactions, maintaining a lively pace. The overall rhythm is fast, optimized for capturing children's attention with frequent visual shifts and engaging action sequences.",
+        "on_screen_text_and_graphics": "Text overlays highlight key phrases, such as 'Asian Elephant,' appearing at key moments to reinforce learning; the graphics are playful and colorful.",
+        "audio_and_voice_pattern": "The audio features upbeat, catchy music with a rhythmic quality, supported by children's voices that sing in harmony, creating an engaging auditory experience synchronized with the visuals.",
+        "recreation_blueprint": [
+          "1. Create an engaging script focusing on an animal's characteristics.",
+          "2. Develop colorful, fun animations of the animal and characters.",
+          "3. Use vibrant music to set an upbeat tone throughout the video.",
+          "4. Incorporate educational elements seamlessly into the narrative.",
+          "5. Ensure quick cuts and dynamic shot compositions to maintain pace.",
+          "6. Utilize catchy phrases and songs to enhance memorability."
+        ]
+      },
+      "hook": "Discover the fascinating Asian elephant in a delightful song!",
+      "hook_style": "story",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": true,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Engaging and educational content appeals to children.",
+        "Vibrant visuals and upbeat music maintain viewer interest.",
+        "Positive reinforcement through repeated affirmations of love for the elephant."
+      ],
+      "weaknesses": [
+        "Lacks variety in content, focusing solely on one animal.",
+        "Short duration may limit in-depth learning opportunities."
+      ],
+      "replication_tips": "1. Focus on creating a catchy tune that children can easily learn and sing along to. 2. Incorporate visual storytelling elements that keep children engaged and promote emotional connections.",
+      "transcript": "it's an Asian elephant [Music] stop stomp stomp stomp stomp there is someone coming there is someone marching we love the elephant the elephant the big strong Asian elephant hi Asian elephant you're so tall and your trunk is so long I'll use it to pick up things and the sponge water [Music] see the elephant eating see the elephant munching we love the elephant the elephant the big strong Asian elephant we love the elephant the elephant the big strong Asian elephant let's",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 475,
+      "viral_score": 4791666.67,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "ULTaZABEAe8",
+      "title": "लकड़ी की काठी | Lakdi ki kathi #shorts",
+      "url": "https://www.youtube.com/watch?v=ULTaZABEAe8",
+      "channel": "@JugnuKidsVideos",
+      "views": 341000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 4736111.1111,
+      "scene_description": "Animated short likely centered around: लकड़ी की काठी | Lakdi ki kathi #shorts. Full visual scene description was unavailable in this run.",
+      "detailed_video_analysis": {
+        "story_arc": "Unable to generate full scene analysis for this video in this run.",
+        "visual_timeline": [
+          "Beat 1: Metadata-only fallback, frame timeline unavailable."
+        ],
+        "shot_composition": "",
+        "editing_and_pacing": "",
+        "on_screen_text_and_graphics": "",
+        "audio_and_voice_pattern": "",
+        "recreation_blueprint": "Retry processing when video/captions/OpenAI are available."
+      },
+      "hook": "Watch this short's key moment.",
+      "hook_style": "unknown",
+      "niche": "other",
+      "format": "unknown",
+      "primary_emotion": "unknown",
+      "pacing": "medium",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "0%",
+      "strengths": [],
+      "weaknesses": [],
+      "replication_tips": "",
+      "transcript": "",
+      "transcript_source": "none",
+      "transcript_available": false,
+      "transcript_char_count": 0,
+      "viral_score": 4736111.11,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "Gs6bQyvxBo8",
+      "title": "SuperMasha is in a hurry to help! 🦸‍♀️ @MashaBearRUSSIAN #SelfMadeHero #Shorts #cartoonforkids",
+      "url": "https://www.youtube.com/watch?v=Gs6bQyvxBo8",
+      "channel": "@MashaBearEN",
+      "views": 297000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 4125000.0,
+      "scene_description": "The short begins with Masha, an animated character with bright green eyes and a pink scarf, animatedly proclaiming her superhero identity. She interacts with a doll and a plush animal, showcasing a colorful children's room filled with toys. The animation style is vibrant and playful, emphasizing Masha's emotions as she expresses urgency. The setting shifts primarily between Masha's lively movement and her imaginative rescue mission, underscoring the fantastical elements of the narrative. The closing frames reveal Masha confidently displaying her saved toys, culminating in playful celebration.",
+      "detailed_video_analysis": {
+        "story_arc": "The short opens with Masha excitedly introducing herself as 'Super Masha,' drawing viewers into her superhero persona. In the middle, she enthusiastically engages with her toys, preparing for a whimsical rescue mission that creates anticipation. As she proclaims her success in saving everyone, the narrative builds momentum, making the audience root for Masha. Finally, the ending showcases Masha's triumph as she joyfully celebrates her accomplishments, delivering a satisfying closure that reinforces her character's charm and heroism.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: Masha exclaims 'no no I'm super Masha!' in a bright room filled with toys and a train track, establishing character and setting excitement.",
+          "Beat 2 [3-7s]: The visuals shift to Masha in a superhero outfit, intensifying engagement as children resonate with her playful demeanor.",
+          "Beat 3 [7-12s]: Masha showcases her determination to save her toys, escalating audience expectations of a fun and adventurous resolution.",
+          "Beat 4 [12-20s]: Masha joyfully declares 'I have saved everyone!' while showcasing her toys, providing emotional pay-off and satisfaction."
+        ],
+        "shot_composition": "The animation predominantly uses medium shots focusing on Masha, capturing her expressions and movements. Close-ups are employed during emotional highlights, particularly when she celebrates her accomplishments, enhancing connection with the audience.",
+        "editing_and_pacing": "The editing rhythm is brisk, with quick cuts that match Masha's energetic movements and enthusiastic dialogue. This pacing maintains engagement and excitement, leading viewers from one action to the next seamlessly.",
+        "on_screen_text_and_graphics": "No significant text overlays or graphics are present; the focus remains on the characters and animated actions.",
+        "audio_and_voice_pattern": "The background music is upbeat and playful, aligning with Masha's vocal delivery. The pacing of her speech matches her animated expressions, effectively engaging young viewers.",
+        "recreation_blueprint": [
+          "1. Establish a vibrant, child-friendly setting with colorful props.",
+          "2. Develop a central character with distinct personality traits (energetic and playful).",
+          "3. Use animation software to create expressive character movements.",
+          "4. Design a simple storyline focused on a problem and its joyful resolution.",
+          "5. Employ upbeat audio to enhance the emotional tone of the short.",
+          "6. Edit the video with quick cuts to maintain a fast-paced rhythm."
+        ]
+      },
+      "hook": "Masha enthusiastically declares herself 'Super Masha'!",
+      "hook_style": "story",
+      "niche": "children's content",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": false,
+      "estimated_retention": "80%",
+      "strengths": [
+        "Engaging character with strong personality appeal.",
+        "Vibrant animation style captures children's attention.",
+        "Quick pacing maintains viewer interest throughout."
+      ],
+      "weaknesses": [
+        "Limited storyline depth may reduce repeat viewership.",
+        "No explicit call-to-action for further engagement."
+      ],
+      "replication_tips": "1. Focus on creating vibrant, relatable characters. 2. Maintain a fast editing rhythm to keep engagement high.",
+      "transcript": "no no I'm super Masha I'll see you all [Music] I have saved you I have saved everyone",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 85,
+      "viral_score": 4125000.0,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "m3mOW0d1WzY",
+      "title": "Scary Fangs Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy",
+      "url": "https://www.youtube.com/watch?v=m3mOW0d1WzY",
+      "channel": "@videogyanshows",
+      "views": 280000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 3888888.8889,
+      "scene_description": "Animated short likely centered around: Scary Fangs Episode | Animation Shorts For Children | Cartoons For Kids |#youtubeshorts #tootooboy. Full visual scene description was unavailable in this run.",
+      "detailed_video_analysis": {
+        "story_arc": "Unable to generate full scene analysis for this video in this run.",
+        "visual_timeline": [
+          "Beat 1: Metadata-only fallback, frame timeline unavailable."
+        ],
+        "shot_composition": "",
+        "editing_and_pacing": "",
+        "on_screen_text_and_graphics": "",
+        "audio_and_voice_pattern": "",
+        "recreation_blueprint": "Retry processing when video/captions/OpenAI are available."
+      },
+      "hook": "Watch this short's key moment.",
+      "hook_style": "unknown",
+      "niche": "other",
+      "format": "unknown",
+      "primary_emotion": "unknown",
+      "pacing": "medium",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "0%",
+      "strengths": [],
+      "weaknesses": [],
+      "replication_tips": "",
+      "transcript": "hmm [Music] [Music] [Applause] thank you [Music]",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 48,
+      "viral_score": 3888888.89,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "ubuQbbzvPHQ",
+      "title": "The Wheels On the Train, Taxi & More Vehicle Songs & Rhymes for Kids #shorts #trending #viral",
+      "url": "https://www.youtube.com/watch?v=ubuQbbzvPHQ",
+      "channel": "@JugnuKidsVideos",
+      "views": 277000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 3847222.2222,
+      "scene_description": "The video features colorful animated characters, primarily two young children, engaging with a train toy in a bright, playful room adorned with cheerful decorations. As the children play, various toys are scattered across a vibrant rug with floral patterns. The bald child is seen initially focused on toys, while the other child plays on a toy train, creating a lively atmosphere with excitement and movement. The animation style is bright and appealing, with exaggerated facial expressions reflecting joy and fun.",
+      "detailed_video_analysis": {
+        "story_arc": "The short opens with the bald child placing toys on the floor, setting an innocent and playful scene. The focus quickly shifts to the child riding a toy train, introducing movement and excitement. As the train begins to chug faster, the visuals and sounds intensify, creating a sense of fun and urgency. The action builds with each line of the song emphasizing the train's speed, leading to a lively emotional climax where both characters exhibit joy and excitement. The short concludes on a high note, leaving viewers with a sense of happiness and energy from the playful interaction.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: The bald child is introduced, focusing on toys around a colorful rug, establishing a playful environment.",
+          "Beat 2 [3-7s]: The second child appears riding a toy train; the visuals shift to include more dynamic movement and the sound of a train chugging, increasing energy.",
+          "Beat 3 [7-12s]: The rhythm of the song accelerates in sync with the child playing, which builds anticipation and excitement among viewers.",
+          "Beat 4 [12-20s]: The children express joy while engaging with the train, creating an emotional high point as they enjoy their playtime together."
+        ],
+        "shot_composition": "The animation primarily uses medium shots to capture both characters, allowing for expressions of joy. There are occasional close-ups of the characters' faces to highlight emotions, maintaining an engaging viewer experience.",
+        "editing_and_pacing": "The cuts are quick and rhythmic, aligning with the fast-paced music to maintain viewer engagement. Each beat match with visual changes keeps the story lively and dynamic, enhancing retention.",
+        "on_screen_text_and_graphics": "Text overlay appears with song lyrics, enhancing engagement and encouraging participation. The text is vibrant and matches the playful theme of the video.",
+        "audio_and_voice_pattern": "The music is upbeat and rhythmic, synchronizing perfectly with the visuals; children’s voices are cheerful and energetic, adding to the lively atmosphere.",
+        "recreation_blueprint": [
+          "1. Create a bright and colorful animated setting to appeal to children.",
+          "2. Design engaging characters that exhibit fun and joy in a play scenario.",
+          "3. Incorporate catchy, rhythmic songs that align with the visuals to enhance engagement.",
+          "4. Utilize quick cuts and dynamic shot compositions to maintain viewer interest.",
+          "5. Add on-screen text that matches the song for interactive participation.",
+          "6. Conclude with a joyful moment to evoke emotional satisfaction among viewers."
+        ]
+      },
+      "hook": "Join the playful adventure of a train ride!",
+      "hook_style": "story",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": false,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Bright and colorful visuals attract children's attention.",
+        "Engaging song makes it memorable and encourages participation.",
+        "Lively interactions foster a sense of joy and playfulness."
+      ],
+      "weaknesses": [
+        "Lacks a strong narrative structure; primarily a musical experience.",
+        "Limited character development may not hold attention long-term."
+      ],
+      "replication_tips": "Use cheerful visuals and catchy songs to create an engaging atmosphere.",
+      "transcript": "[Music] CH wo woo ch ch ch ch ch ch ch ch woo woo faster faster faster faster fast fast fast fast go my little train at last last last my train can go so fast oh my train stays on the track my train just keeps on going oh my train doesn't look [Music] back chug chug chug chug chug chug chug chug woo woo",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 304,
+      "viral_score": 3847222.22,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "poWI4n59mwc",
+      "title": "Hello Airplane Song #Shorts | CoComelon Nursery Rhymes and Kids Songs",
+      "url": "https://www.youtube.com/watch?v=poWI4n59mwc",
+      "channel": "@Cocomelon",
+      "views": 274000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 3805555.5556,
+      "scene_description": "The video features animated children engaging in playful activities centered around flying airplanes. The characters are vibrant, with the main child adorning an aviator hat and glasses, riding a pink toy airplane. The setting is sunny, with green fields and a clear blue sky, evoking a joyful and cheerful atmosphere. The characters interact amusingly with their surroundings, showing enthusiasm and excitement as they mimic flying. The imagery shifts smoothly between scenes of action and flight, maintaining high energy throughout.",
+      "detailed_video_analysis": {
+        "story_arc": "The short opens with children playing on the field and interacting excitedly. The main character, wearing aviator gear, begins to ride a pink toy airplane. As the child gains confidence, the focus shifts to their imaginative flight, creating a sense of adventure. The middle section elevates to a celebration of flight, with the character exuberantly singing about airplanes. The narrative culminates in a joyful expression of freedom in the sky, reinforcing the theme of imagination and exploration.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: Children are introduced, engaging in play; their laughter indicates enjoyment, setting a positive tone.",
+          "Beat 2 [3-7s]: The main character takes the lead, shifting focus on their toy airplane, which builds anticipation for flight.",
+          "Beat 3 [7-12s]: Vibrant visuals of imaginary flying culminate excitement, expecting joyful actions and singing.",
+          "Beat 4 [12-20s]: The final reveal showcases the child soaring happily in the sky, evoking feelings of joy and freedom."
+        ],
+        "shot_composition": "The animation employs dynamic angles, focusing on close-ups of the characters' expressions and wide shots of the playful setting. The camera smoothly transitions between action sequences and still frames, enhancing engagement with fast-paced movements.",
+        "editing_and_pacing": "The quick cuts between playful interactions and soaring moments maintain a brisk pacing, fostering excitement. Transitions are seamless, reinforcing the fluidity of the story's imagination-driven theme.",
+        "on_screen_text_and_graphics": "Colorful text appears to match the sung phrases, enhancing engagement; it flows with the upbeat tone and visuals, prominently displayed at the bottom of the screen.",
+        "audio_and_voice_pattern": "The music is lively and whimsical, syncing perfectly with visuals and the children's actions. The vocal cadence is cheerful, matching the rhythm of the animations.",
+        "recreation_blueprint": [
+          "1. Create vibrant animations of children engaged in imaginative play.",
+          "2. Focus on dynamic character design with appealing outfits and expressions.",
+          "3. Set scenes in bright, cheerful environments to evoke happiness.",
+          "4. Integrate an upbeat and catchy musical track that complements the visuals.",
+          "5. Use engaging text overlays that sync with lyrical content to enhance viewer interaction.",
+          "6. Maintain quick pacing through seamless transitions and lively interactions."
+        ]
+      },
+      "hook": "Children soar with imagination while singing about airplanes.",
+      "hook_style": "story",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": false,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Engaging and colorful animation captures children's imagination.",
+        "Fast-paced music and visuals maintain viewer interest.",
+        "Simple, relatable themes of play and adventure."
+      ],
+      "weaknesses": [
+        "Lack of a discernible narrative structure may confuse some viewers.",
+        "Absence of character dialogue limits deeper engagement."
+      ],
+      "replication_tips": "1. Incorporate cheerful, lively music that aligns with children's interests. 2. Use vibrant visual storytelling with relatable characters and imaginative scenarios.",
+      "transcript": "",
+      "transcript_source": "whisper",
+      "transcript_available": false,
+      "transcript_char_count": 0,
+      "viral_score": 3805555.56,
+      "engagement_rate": 0.0
+    },
+    {
+      "video_id": "zFs0Ix7zpRg",
+      "title": "Johny Johny Yes Papa - Grandparents #Shorts #ChuChuTV #NurseryRhymes #KidsSongs #learningsongs",
+      "url": "https://www.youtube.com/watch?v=zFs0Ix7zpRg",
+      "channel": "@ChuChuTV",
+      "views": 272000000,
+      "likes": 0,
+      "comments": 0,
+      "duration": 0,
+      "upload_date": null,
+      "upload_datetime": null,
+      "thumbnail": null,
+      "description": "",
+      "views_per_hour": 3777777.7778,
+      "scene_description": "The animation features a grandpa character with a distinctive white mustache and children in a colorful room filled with props like chocolates and muffins. The grandpa is engaged with the kids, asking playful questions about eating various treats. The setting shifts from a table laden with sweets to a focus on the children's expressive faces, showcasing a mix of joy and uncertainty. The vibrant colors and whimsical style contribute to a cheerful atmosphere, enhancing the playful tone of the dialogue.",
+      "detailed_video_analysis": {
+        "story_arc": "The video opens with grandpa addressing the children, creating a playful back-and-forth dynamic. In the middle, the tension escalates as the children respond with excitement, but grandpa's repeated questions add an element of doubt. As the narrative progresses, the playful reveal that the children may have something in their mouths creates anticipation. The short concludes humorously with grandpa’s playful insistence, leading to a lighthearted resolution, which elicits an emotional response of laughter.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: Grandfather engages with children, asking if they are eating chocolate; the colorful setting establishes a playful atmosphere.",
+          "Beat 2 [3-7s]: The children react enthusiastically, and the quick transitions between their smiles and grandpa's skeptical expressions maintain viewer engagement.",
+          "Beat 3 [7-12s]: Tension builds as each reveal about treats creates anticipation for the next question, enhancing audience expectation.",
+          "Beat 4 [12-20s]: The humorous climax is revealed as grandpa playfully checks the children's mouths, invoking laughter and surprise."
+        ],
+        "shot_composition": "The animation utilizes medium shots that focus on the characters’ facial expressions and body language, enhancing the emotional connection. The framing alternates between close-ups of grandpa and the children, allowing for visually engaging interactions.",
+        "editing_and_pacing": "Fast-paced cuts between the grandpa and children create a lively rhythm, emphasizing the playful dialogue. The quick transitions maintain engagement and enhance comedic timing.",
+        "on_screen_text_and_graphics": "No notable on-screen text; the emphasis is on character dialogue, promoting a narrative-driven experience.",
+        "audio_and_voice_pattern": "The background music is upbeat and cheerful, synchronized with the characters’ dialogue. The tone of the voices is playful, which complements the humorous nature of the content.",
+        "recreation_blueprint": [
+          "1. Create a storyboard outlining key interactions between characters.",
+          "2. Use vibrant colors and whimsical designs typical of children's animation.",
+          "3. Record playful voiceovers for character interactions, emphasizing humor.",
+          "4. Edit with fast-paced cuts to enhance comedic timing and engagement.",
+          "5. Incorporate upbeat music that aligns with the tone of the dialogue.",
+          "6. Test audience reactions through screenings to adjust pacing and humor."
+        ]
+      },
+      "hook": "Is grandpa really checking if the kids are eating sweets?",
+      "hook_style": "question",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "humor",
+      "pacing": "fast",
+      "has_trending_audio": false,
+      "cta_present": false,
+      "estimated_retention": "85%",
+      "strengths": [
+        "High engagement through humor and interaction.",
+        "Bright visuals attract children's attention.",
+        "Effective use of rhythm to maintain viewer interest."
+      ],
+      "weaknesses": [
+        "Limited depth in narrative progression.",
+        "Potentially repetitive content may affect replay value."
+      ],
+      "replication_tips": "Focus on quick dialogue exchanges and vibrant animations to maintain viewer engagement.",
+      "transcript": "Grandpa Grandpa yes children eating chocolate no children I usually yes children open your mouth [Music] yes children eating jelly no children are you sure yes children open your mouth daddy daddy yes children eating a muffin no children are you sure yes children poop in your mouth [Music] children no children are you sure yes children open your mouth [Music]",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 361,
+      "viral_score": 3777777.78,
+      "engagement_rate": 0.0
+    }
+  ]
+}

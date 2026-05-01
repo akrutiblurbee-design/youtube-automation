@@ -1,0 +1,20 @@
+Video ID: poWI4n59mwc
+Title: Hello Airplane Song #Shorts | CoComelon Nursery Rhymes and Kids Songs
+Source JSON: outputs/pipeline_output_20260420_170837.json
+Generated At: 2026-04-22T09:42:08.396748
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Bright and playful animation style with vibrant colors.
+Global Negative Constraints: Avoid dark or gloomy themes.
+
+Scene-wise prompts:
+
+[SCENE 1]
+Children play joyfully in a sunny park, surrounded by green trees and blue skies. The mood is cheerful as one child prepares to ride a colorful toy airplane, setting a playful atmosphere. Style continuity: Bright and playful animation style with vibrant colors.. Avoid: Avoid dark or gloomy themes..
+
+[SCENE 2]
+The child takes off on the toy airplane, soaring through the bright sky while singing the 'Hello Airplane' song. The camera captures energetic close-ups of the child's joyful expression, enhancing the excitement. Style continuity: Bright and playful animation style with vibrant colors.. Avoid: Avoid dark or gloomy themes..
+
+[SCENE 3]
+The child continues to fly the airplane, interacting with friends below who cheer and smile. The scene is filled with vibrant colors and playful animations, concluding the song with a joyful atmosphere. Style continuity: Bright and playful animation style with vibrant colors.. Avoid: Avoid dark or gloomy themes..

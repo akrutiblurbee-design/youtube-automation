@@ -1,0 +1,23 @@
+Video ID: tbxVSEBdnrQ
+Title: Sharing Is Caring with Johny and Monica #loolookids #shorts
+Source JSON: outputs/pipeline_output_20260423_142753.json
+Generated At: 2026-04-23T14:35:45.928977
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.
+Global Negative Constraints: Avoid dark themes, violence, or adult concepts.
+
+Scene-wise prompts:
+
+[SCENE 1]
+Liya and her friend excitedly place their hands on a large, colorful button on a pastel background. The camera captures a wide shot, showcasing their enthusiasm and the vibrant setting, filled with playful shapes and colors. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes, violence, or adult concepts..
+
+[SCENE 2]
+Close-up of Liya's surprised expression as she looks at her friend. The background remains colorful and whimsical, enhancing the emotional connection. The framing focuses on their faces, highlighting their joyful curiosity. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes, violence, or adult concepts..
+
+[SCENE 3]
+Medium shot of Liya and her friend sharing pieces from the colorful button. Their hands reach out towards each other, emphasizing the theme of sharing. The background remains bright and playful, reinforcing the joyful atmosphere. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes, violence, or adult concepts..
+
+[SCENE 4]
+Wide shot of Liya and her friend smiling as they enjoy their colorful treats. The camera captures their delight against a backdrop of vibrant colors, showcasing a playful environment filled with fun shapes. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark themes, violence, or adult concepts..

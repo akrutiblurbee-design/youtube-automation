@@ -1,0 +1,26 @@
+Video ID: bVIKeqtzhWA
+Title: Baby on The Bus Go Wa Wa Wa | #Short | Kidsberry Nursery Rhymes & Baby Songs
+Source JSON: outputs/pipeline_output_20260423_150654.json
+Generated At: 2026-04-23T15:07:06.031847
+Character: Liya (fixed via reference image chaining)
+Chaining: Scene 1 uses master reference image; Scene N uses Scene N-1 output as reference
+
+Style Lock: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.
+Global Negative Constraints: Avoid dark or scary elements.
+
+Scene-wise prompts:
+
+[SCENE 1]
+A bright blue and green bus filled with animated babies rolls into a vibrant park, surrounded by colorful autumn trees. The sun shines brightly, setting a joyful tone as the bus comes to a stop. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark or scary elements..
+
+[SCENE 2]
+The babies inside the bus start singing energetically, their exaggerated expressions radiating joy. The camera zooms in on their faces, capturing their excitement and playful gestures as they sway to the music. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark or scary elements..
+
+[SCENE 3]
+Close-ups of the babies’ faces show wide smiles and laughter, with their hands waving in the air. The background blurs slightly, emphasizing their joyful expressions and the vibrant colors of the bus. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark or scary elements..
+
+[SCENE 4]
+The camera pulls back to show all the babies in the bus singing together, their movements synchronized. The park setting remains colorful and lively, enhancing the feeling of togetherness. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark or scary elements..
+
+[SCENE 5]
+The babies begin to dance in their seats, bouncing and clapping along to the rhythm. The bus shakes slightly, and the camera captures this playful movement from a medium shot. Style continuity: Cheerful preschool 3D nursery-rhyme aesthetic with vibrant colors.. Avoid: Avoid dark or scary elements..

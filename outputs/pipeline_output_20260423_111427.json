@@ -1,0 +1,228 @@
+{
+  "generated_at": "2026-04-23T11:14:27.937688",
+  "config": {
+    "channels": [
+      "@Cocomelon",
+      "@ChuChuTV",
+      "@LittleBabyBum",
+      "@MashaBearEN",
+      "@videogyanshows",
+      "@LooLooKids",
+      "@JugnuKidsVideos"
+    ],
+    "days_back": 3,
+    "max_duration_seconds": 60,
+    "top_n": 20,
+    "openai_model": "gpt-4o-mini",
+    "openai_vision_model": "gpt-4o-mini"
+  },
+  "counts": {
+    "raw_shorts": 1,
+    "filtered_shorts": 1,
+    "processed_shorts": 1,
+    "top_ranked_shorts": 1
+  },
+  "summary": {
+    "total_shorts": 1,
+    "total_views": 73609,
+    "total_likes": 699,
+    "avg_engagement_rate": 0.0095,
+    "empty": false
+  },
+  "ranked": {
+    "top_shorts": [
+        {
+          "video_id": "M-2s9xVTIcY",
+          "title": "Learn Colors with Cars 🟢🔴🔵🟡 | Cars Cartoon for Kids #shorts #cartoon #baby",
+          "url": "https://www.youtube.com/watch?v=M-2s9xVTIcY",
+          "channel": "@ToonsWonderland-p1b",
+          "views": 73609,
+          "likes": 699,
+          "comments": 0,
+          "duration": 19,
+          "upload_date": "20260421",
+          "upload_datetime": "2026-04-21T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/M-2s9xVTIcY/maxresdefault.jpg",
+          "description": "Watch this fun cars cartoon for kids where baby learns colors in a playful way! This cars cartoon is full of cheerful moments that help children learn colors for kids easily. Enjoy this exciting colors song and join us to learn colors with cute cars for kids in this joyful adventure!\n \nSubscribe For New Kids Songs Every Week----\nhttps://youtube.com/@ToonsWonderland-p1b?feature=shared\n\nPopular Preschool Nursery Song for Kids:\nNursery Rhymes Collection: https://youtu.be/7h7MWMNOb1g?si=70DtxU3bCLsQ",
+          "views_per_hour": 1369.6967,
+          "scene_description": "The video opens with a cheerful animated character driving a bright red car through a colorful neighborhood. Each car introduced showcases a distinct color, emphasizing a playful and educational theme. The setting shifts smoothly between different color garages, engaging young viewers visually. Upbeat music accompanies each segment, enhancing the lighthearted atmosphere. The transitions between cars create a fast-paced rhythmic flow, helping maintain attention. As different characters drive colorful cars, the visual storytelling is straightforward but lively, encouraging interaction.",
+          "detailed_video_analysis": {
+            "story_arc": "The short begins with a vibrant red car being driven by a smiling character, immediately engaging viewers with a strong visual. The middle introduces yellow, blue, and purple cars, each associated with distinct characters, creating variety. The upbeat music complements each car, maintaining a joyful vibe throughout. The climax features a quick series of transitions that build excitement, followed by a final display of colorful vehicles. This pattern effectively reinforces the learning aspect while keeping viewers entertained. The structure encourages anticipated reactions to each new color and character.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: A character drives a red car through a neighborhood, setting a light-hearted tone. On-screen text reads 'RED', providing immediate context for young viewers.",
+              "Beat 2 [3-7s]: The scene transitions to a yellow car with the text 'YELLOW CAR', reinforcing color recognition through repetition. The character's cheerful expression enhances engagement.",
+              "Beat 3 [7-12s]: Introduction of a blue car with corresponding text creates a progression in color learning, maintaining the viewer's interest with upbeat music.",
+              "Beat 4 [12-20s]: The final car, a purple one, wraps up the segment. Each car drives into their matching colored garage, providing a satisfying conclusion and emotional fulfillment."
+            ],
+            "shot_composition": "The camera uses bright, colorful animation with a focus on close-ups of the characters and their cars. Each shot transitions quickly between cars, maintaining energy and engagement. The use of a consistent style for each vehicle reinforces the educational theme. Animation gives a playful feel, with characters animated to show expressions of joy.",
+            "editing_and_pacing": "The cuts are rapid, with each color segment lasting just a few seconds. The speedy transitions keep the energy high and maintain retention, as children are prompted to recognize colors quickly. Each beat aligns with musical cues, reinforcing the learning component rhythmically.",
+            "on_screen_text_and_graphics": "Each color is highlighted with bold, colorful text overlays appearing at the top of the screen. Emojis and playful graphics enhance engagement without detracting from the educational focus. The text is clear and easy to read, catering to young viewers.",
+            "audio_and_voice_pattern": "The background music is upbeat and energetic, maintaining a joyful atmosphere throughout. The voiceover is cheerful and rhythmic, matching the visuals and emphasizing the colors being presented. This pattern of audio and visual sync keeps the content dynamic.",
+            "recreation_blueprint": "1. Develop a colorful script focusing on color recognition through characters and cars. 2. Create engaging animated characters representative of each color. 3. Use energetic, child-friendly music to maintain an upbeat tempo. 4. Add clear on-screen text with each color for educational purposes. 5. Design rapid transitions to keep viewer interest high. 6. Test the video with a young audience for feedback on engaging elements."
+          },
+          "hook": "Explore colorful cars while learning about colors in a fun way!",
+          "hook_style": "tutorial",
+          "niche": "education",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": true,
+          "cta_present": true,
+          "estimated_retention": "85%",
+          "strengths": [
+            "Colorful visuals enhance engagement for young audiences.",
+            "Fast-paced structure retains viewer attention effectively.",
+            "Educational content presented in a fun, entertaining manner."
+          ],
+          "weaknesses": [
+            "Limited complex content may reduce retention for older children.",
+            "Repetitive structure might become predictable."
+          ],
+          "replication_tips": "Incorporate familiar themes with educational elements, and ensure vibrant visuals to captivate young viewers.",
+          "transcript": "Red car. >> [music] >> Yellow car. Blue car. Purple car. >> [music]",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 67,
+          "viral_score": 1369.7,
+          "engagement_rate": 0.009496
+        }
+    ],
+    "niche_groups": {
+      "education": {
+        "count": 1,
+        "total_views": 73609,
+        "avg_viral_score": 1369.7,
+        "top_short": {
+          "video_id": "M-2s9xVTIcY",
+          "title": "Learn Colors with Cars 🟢🔴🔵🟡 | Cars Cartoon for Kids #shorts #cartoon #baby",
+          "url": "https://www.youtube.com/watch?v=M-2s9xVTIcY",
+          "channel": "@ToonsWonderland-p1b",
+          "views": 73609,
+          "likes": 699,
+          "comments": 0,
+          "duration": 19,
+          "upload_date": "20260421",
+          "upload_datetime": "2026-04-21T00:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/M-2s9xVTIcY/maxresdefault.jpg",
+          "description": "Watch this fun cars cartoon for kids where baby learns colors in a playful way! This cars cartoon is full of cheerful moments that help children learn colors for kids easily. Enjoy this exciting colors song and join us to learn colors with cute cars for kids in this joyful adventure!\n \nSubscribe For New Kids Songs Every Week----\nhttps://youtube.com/@ToonsWonderland-p1b?feature=shared\n\nPopular Preschool Nursery Song for Kids:\nNursery Rhymes Collection: https://youtu.be/7h7MWMNOb1g?si=70DtxU3bCLsQ",
+          "views_per_hour": 1369.6967,
+          "scene_description": "The video opens with a cheerful animated character driving a bright red car through a colorful neighborhood. Each car introduced showcases a distinct color, emphasizing a playful and educational theme. The setting shifts smoothly between different color garages, engaging young viewers visually. Upbeat music accompanies each segment, enhancing the lighthearted atmosphere. The transitions between cars create a fast-paced rhythmic flow, helping maintain attention. As different characters drive colorful cars, the visual storytelling is straightforward but lively, encouraging interaction.",
+          "detailed_video_analysis": {
+            "story_arc": "The short begins with a vibrant red car being driven by a smiling character, immediately engaging viewers with a strong visual. The middle introduces yellow, blue, and purple cars, each associated with distinct characters, creating variety. The upbeat music complements each car, maintaining a joyful vibe throughout. The climax features a quick series of transitions that build excitement, followed by a final display of colorful vehicles. This pattern effectively reinforces the learning aspect while keeping viewers entertained. The structure encourages anticipated reactions to each new color and character.",
+            "visual_timeline": [
+              "Beat 1 [0-3s]: A character drives a red car through a neighborhood, setting a light-hearted tone. On-screen text reads 'RED', providing immediate context for young viewers.",
+              "Beat 2 [3-7s]: The scene transitions to a yellow car with the text 'YELLOW CAR', reinforcing color recognition through repetition. The character's cheerful expression enhances engagement.",
+              "Beat 3 [7-12s]: Introduction of a blue car with corresponding text creates a progression in color learning, maintaining the viewer's interest with upbeat music.",
+              "Beat 4 [12-20s]: The final car, a purple one, wraps up the segment. Each car drives into their matching colored garage, providing a satisfying conclusion and emotional fulfillment."
+            ],
+            "shot_composition": "The camera uses bright, colorful animation with a focus on close-ups of the characters and their cars. Each shot transitions quickly between cars, maintaining energy and engagement. The use of a consistent style for each vehicle reinforces the educational theme. Animation gives a playful feel, with characters animated to show expressions of joy.",
+            "editing_and_pacing": "The cuts are rapid, with each color segment lasting just a few seconds. The speedy transitions keep the energy high and maintain retention, as children are prompted to recognize colors quickly. Each beat aligns with musical cues, reinforcing the learning component rhythmically.",
+            "on_screen_text_and_graphics": "Each color is highlighted with bold, colorful text overlays appearing at the top of the screen. Emojis and playful graphics enhance engagement without detracting from the educational focus. The text is clear and easy to read, catering to young viewers.",
+            "audio_and_voice_pattern": "The background music is upbeat and energetic, maintaining a joyful atmosphere throughout. The voiceover is cheerful and rhythmic, matching the visuals and emphasizing the colors being presented. This pattern of audio and visual sync keeps the content dynamic.",
+            "recreation_blueprint": "1. Develop a colorful script focusing on color recognition through characters and cars. 2. Create engaging animated characters representative of each color. 3. Use energetic, child-friendly music to maintain an upbeat tempo. 4. Add clear on-screen text with each color for educational purposes. 5. Design rapid transitions to keep viewer interest high. 6. Test the video with a young audience for feedback on engaging elements."
+          },
+          "hook": "Explore colorful cars while learning about colors in a fun way!",
+          "hook_style": "tutorial",
+          "niche": "education",
+          "format": "animation",
+          "primary_emotion": "joy",
+          "pacing": "fast",
+          "has_trending_audio": true,
+          "cta_present": true,
+          "estimated_retention": "85%",
+          "strengths": [
+            "Colorful visuals enhance engagement for young audiences.",
+            "Fast-paced structure retains viewer attention effectively.",
+            "Educational content presented in a fun, entertaining manner."
+          ],
+          "weaknesses": [
+            "Limited complex content may reduce retention for older children.",
+            "Repetitive structure might become predictable."
+          ],
+          "replication_tips": "Incorporate familiar themes with educational elements, and ensure vibrant visuals to captivate young viewers.",
+          "transcript": "Red car. >> [music] >> Yellow car. Blue car. Purple car. >> [music]",
+          "transcript_source": "captions",
+          "transcript_available": true,
+          "transcript_char_count": 67,
+          "viral_score": 1369.7,
+          "engagement_rate": 0.009496
+        }
+      }
+    },
+    "top_formats": [
+      {
+        "format": "animation",
+        "count": 1
+      }
+    ],
+    "top_hook_styles": [
+      {
+        "style": "tutorial",
+        "count": 1
+      }
+    ],
+    "top_emotions": [
+      {
+        "emotion": "joy",
+        "count": 1
+      }
+    ]
+  },
+  "processed_shorts": [
+    {
+      "video_id": "M-2s9xVTIcY",
+      "title": "Learn Colors with Cars 🟢🔴🔵🟡 | Cars Cartoon for Kids #shorts #cartoon #baby",
+      "url": "https://www.youtube.com/watch?v=M-2s9xVTIcY",
+      "channel": "@ToonsWonderland-p1b",
+      "views": 73609,
+      "likes": 699,
+      "comments": 0,
+      "duration": 19,
+      "upload_date": "20260421",
+      "upload_datetime": "2026-04-21T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/M-2s9xVTIcY/maxresdefault.jpg",
+      "description": "Watch this fun cars cartoon for kids where baby learns colors in a playful way! This cars cartoon is full of cheerful moments that help children learn colors for kids easily. Enjoy this exciting colors song and join us to learn colors with cute cars for kids in this joyful adventure!\n \nSubscribe For New Kids Songs Every Week----\nhttps://youtube.com/@ToonsWonderland-p1b?feature=shared\n\nPopular Preschool Nursery Song for Kids:\nNursery Rhymes Collection: https://youtu.be/7h7MWMNOb1g?si=70DtxU3bCLsQ",
+      "views_per_hour": 1369.6967,
+      "scene_description": "The video opens with a cheerful animated character driving a bright red car through a colorful neighborhood. Each car introduced showcases a distinct color, emphasizing a playful and educational theme. The setting shifts smoothly between different color garages, engaging young viewers visually. Upbeat music accompanies each segment, enhancing the lighthearted atmosphere. The transitions between cars create a fast-paced rhythmic flow, helping maintain attention. As different characters drive colorful cars, the visual storytelling is straightforward but lively, encouraging interaction.",
+      "detailed_video_analysis": {
+        "story_arc": "The short begins with a vibrant red car being driven by a smiling character, immediately engaging viewers with a strong visual. The middle introduces yellow, blue, and purple cars, each associated with distinct characters, creating variety. The upbeat music complements each car, maintaining a joyful vibe throughout. The climax features a quick series of transitions that build excitement, followed by a final display of colorful vehicles. This pattern effectively reinforces the learning aspect while keeping viewers entertained. The structure encourages anticipated reactions to each new color and character.",
+        "visual_timeline": [
+          "Beat 1 [0-3s]: A character drives a red car through a neighborhood, setting a light-hearted tone. On-screen text reads 'RED', providing immediate context for young viewers.",
+          "Beat 2 [3-7s]: The scene transitions to a yellow car with the text 'YELLOW CAR', reinforcing color recognition through repetition. The character's cheerful expression enhances engagement.",
+          "Beat 3 [7-12s]: Introduction of a blue car with corresponding text creates a progression in color learning, maintaining the viewer's interest with upbeat music.",
+          "Beat 4 [12-20s]: The final car, a purple one, wraps up the segment. Each car drives into their matching colored garage, providing a satisfying conclusion and emotional fulfillment."
+        ],
+        "shot_composition": "The camera uses bright, colorful animation with a focus on close-ups of the characters and their cars. Each shot transitions quickly between cars, maintaining energy and engagement. The use of a consistent style for each vehicle reinforces the educational theme. Animation gives a playful feel, with characters animated to show expressions of joy.",
+        "editing_and_pacing": "The cuts are rapid, with each color segment lasting just a few seconds. The speedy transitions keep the energy high and maintain retention, as children are prompted to recognize colors quickly. Each beat aligns with musical cues, reinforcing the learning component rhythmically.",
+        "on_screen_text_and_graphics": "Each color is highlighted with bold, colorful text overlays appearing at the top of the screen. Emojis and playful graphics enhance engagement without detracting from the educational focus. The text is clear and easy to read, catering to young viewers.",
+        "audio_and_voice_pattern": "The background music is upbeat and energetic, maintaining a joyful atmosphere throughout. The voiceover is cheerful and rhythmic, matching the visuals and emphasizing the colors being presented. This pattern of audio and visual sync keeps the content dynamic.",
+        "recreation_blueprint": "1. Develop a colorful script focusing on color recognition through characters and cars. 2. Create engaging animated characters representative of each color. 3. Use energetic, child-friendly music to maintain an upbeat tempo. 4. Add clear on-screen text with each color for educational purposes. 5. Design rapid transitions to keep viewer interest high. 6. Test the video with a young audience for feedback on engaging elements."
+      },
+      "hook": "Explore colorful cars while learning about colors in a fun way!",
+      "hook_style": "tutorial",
+      "niche": "education",
+      "format": "animation",
+      "primary_emotion": "joy",
+      "pacing": "fast",
+      "has_trending_audio": true,
+      "cta_present": true,
+      "estimated_retention": "85%",
+      "strengths": [
+        "Colorful visuals enhance engagement for young audiences.",
+        "Fast-paced structure retains viewer attention effectively.",
+        "Educational content presented in a fun, entertaining manner."
+      ],
+      "weaknesses": [
+        "Limited complex content may reduce retention for older children.",
+        "Repetitive structure might become predictable."
+      ],
+      "replication_tips": "Incorporate familiar themes with educational elements, and ensure vibrant visuals to captivate young viewers.",
+      "transcript": "Red car. >> [music] >> Yellow car. Blue car. Purple car. >> [music]",
+      "transcript_source": "captions",
+      "transcript_available": true,
+      "transcript_char_count": 67,
+      "viral_score": 1369.7,
+      "engagement_rate": 0.009496
+    }
+  ]
+}
